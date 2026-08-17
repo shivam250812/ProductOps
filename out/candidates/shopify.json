@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://shopify.dev/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://shopify.dev/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://shopify.dev/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://shopify.dev/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://shopify.dev/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://shopify.dev/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://shopify.dev/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://shopify.dev/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://shopify.dev/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://shopify.dev"
+    }
+  ],
+  "name": "Shopify",
+  "search_backend": "tavily",
+  "slug": "shopify"
+}

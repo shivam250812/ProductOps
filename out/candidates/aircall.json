@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://aircall.io/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://aircall.io/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://aircall.io/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://aircall.io/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://aircall.io/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://aircall.io/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://aircall.io/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://aircall.io/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://aircall.io/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://aircall.io"
+    }
+  ],
+  "name": "Aircall",
+  "search_backend": "tavily",
+  "slug": "aircall"
+}

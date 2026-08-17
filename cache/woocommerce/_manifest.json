@@ -1,0 +1,76 @@
+{
+  "https://woocommerce.com/document/woocommerce-rest-api": {
+    "bytes": 4751,
+    "fetched_at": "2026-08-17T12:50:22Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "c39e22c34ab626c1",
+    "status": 200
+  },
+  "https://woocommerce.com/document/woocommerce-rest-api/api": {
+    "bytes": 715,
+    "fetched_at": "2026-08-17T12:50:22Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "6d2ead5b4f486434",
+    "status": 200
+  },
+  "https://woocommerce.com/document/woocommerce-rest-api/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://woocommerce.com/document/woocommerce-rest-api/developer": {
+    "bytes": 2265,
+    "fetched_at": "2026-08-17T12:50:21Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "c9cfcf8e05814092",
+    "status": 200
+  },
+  "https://woocommerce.com/document/woocommerce-rest-api/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://woocommerce.com/document/woocommerce-rest-api/docs": {
+    "bytes": 1335,
+    "fetched_at": "2026-08-17T12:50:20Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "14ff67faadcf7b9f",
+    "status": 200
+  },
+  "https://woocommerce.com/document/woocommerce-rest-api/docs/api": {
+    "bytes": 715,
+    "fetched_at": "2026-08-17T12:50:20Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "a9fff3f85596720a",
+    "status": 200
+  },
+  "https://woocommerce.com/document/woocommerce-rest-api/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://woocommerce.com/document/woocommerce-rest-api/pricing": {
+    "bytes": 20409,
+    "fetched_at": "2026-08-17T12:50:23Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "e997ef5bc0f1322c",
+    "status": 200
+  },
+  "https://woocommerce.com/document/woocommerce-rest-api/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

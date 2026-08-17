@@ -1,0 +1,35 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Communications and Messaging",
+  "evidence": {
+    "access_quote": "You can access the Lark API without additional approval or tokens.",
+    "access_url": "https://open.larksuite.com/api",
+    "api_style_quote": "The API is RESTful and follows standard REST conventions.",
+    "api_style_url": "https://open.larksuite.com/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Lark API supports OAuth2 and API Key authentication.",
+    "auth_methods_url": "https://open.larksuite.com/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Lark provides a broad range of APIs for various functionalities.",
+    "surface_breadth_url": "https://open.larksuite.com/api"
+  },
+  "mcp": "unknown",
+  "name": "Lark (Larksuite)",
+  "notes": "This is for the international Larksuite, not Feishu.",
+  "one_liner": "Lark is a collaborative platform that integrates various communication and productivity tools.",
+  "slug": "lark",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

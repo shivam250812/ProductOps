@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer.monday.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer.monday.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer.monday.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.monday.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.monday.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.monday.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.monday.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.monday.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://developer.monday.com"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://developer.monday.com/developer"
+    }
+  ],
+  "name": "Monday.com",
+  "search_backend": "tavily",
+  "slug": "monday"
+}

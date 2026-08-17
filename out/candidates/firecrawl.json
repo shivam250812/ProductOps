@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://firecrawl.dev/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://firecrawl.dev/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://firecrawl.dev/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://firecrawl.dev/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://firecrawl.dev/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://firecrawl.dev/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://firecrawl.dev/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://firecrawl.dev/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://firecrawl.dev/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://firecrawl.dev"
+    }
+  ],
+  "name": "Firecrawl",
+  "search_backend": "tavily",
+  "slug": "firecrawl"
+}

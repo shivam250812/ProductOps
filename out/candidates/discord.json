@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://discord.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://discord.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://discord.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://discord.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://discord.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://discord.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://discord.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://discord.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://discord.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://discord.com"
+    }
+  ],
+  "name": "Discord",
+  "search_backend": "tavily",
+  "slug": "discord"
+}

@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://usepylon.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://usepylon.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://usepylon.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://usepylon.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://usepylon.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://usepylon.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://usepylon.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://usepylon.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://usepylon.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://usepylon.com"
+    }
+  ],
+  "name": "Pylon",
+  "search_backend": "tavily",
+  "slug": "pylon"
+}

@@ -1,0 +1,83 @@
+{
+  "_ndocs": 4,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "blocker": "",
+  "category": "CRM and Sales",
+  "evidence": {
+    "access_quote": "Full access. No credit card required. Used by over 100,000 companies.",
+    "access_url": "https://pipedrive.com",
+    "api_style_quote": "Pipedrive is an amazing tool! Their developer API, well-documented API reference page and easy use of webhooks allow developers to easily build solutions in the Pipedrive Developer Platform.",
+    "api_style_url": "https://pipedrive.com/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Easily build integrations with our API and developer platform to reach over 100,000 companies through the Pipedrive Marketplace",
+    "auth_methods_url": "https://pipedrive.com/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "gate": {
+    "access": {
+      "quote": "Full access. No credit card required. Used by over 100,000 companies.",
+      "reason": "",
+      "url": "https://pipedrive.com",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Pipedrive is an amazing tool! Their developer API, well-documented API reference page and easy use of webhooks allow developers to easily build solutions in the Pipedrive Developer Platform.",
+      "reason": "",
+      "url": "https://pipedrive.com/api",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Easily build integrations with our API and developer platform to reach over 100,000 companies through the Pipedrive Marketplace",
+      "reason": "",
+      "url": "https://pipedrive.com/api",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "",
+      "reason": "value asserted with no evidence",
+      "url": "",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 1,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "none",
+  "name": "Pipedrive",
+  "needs_human": [
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "Pipedrive is an easy-to-use CRM designed to help sales teams manage their pipeline and close deals effectively.",
+  "slug": "pipedrive",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

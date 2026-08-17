@@ -1,0 +1,79 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Ecommerce",
+  "evidence": {
+    "access_quote": "Get access to API with an app",
+    "access_url": "https://api-docs.ecwid.com",
+    "api_style_quote": "Explore our guides and examples to integrate Ecwid Ecommerce",
+    "api_style_url": "https://api-docs.ecwid.com",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Get access to API with an app",
+    "auth_methods_url": "https://api-docs.ecwid.com",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Explore our guides and examples to integrate Ecwid Ecommerce",
+    "surface_breadth_url": "https://api-docs.ecwid.com"
+  },
+  "gate": {
+    "access": {
+      "quote": "Get access to API with an app",
+      "reason": "",
+      "url": "https://api-docs.ecwid.com",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Explore our guides and examples to integrate Ecwid Ecommerce",
+      "reason": "",
+      "url": "https://api-docs.ecwid.com",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Get access to API with an app",
+      "reason": "",
+      "url": "https://api-docs.ecwid.com",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "Explore our guides and examples to integrate Ecwid Ecommerce",
+      "reason": "",
+      "url": "https://api-docs.ecwid.com",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 0,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "unknown",
+  "name": "Ecwid",
+  "needs_human": [],
+  "notes": "",
+  "one_liner": "Ecwid provides an API for integrating and customizing ecommerce solutions.",
+  "slug": "ecwid",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

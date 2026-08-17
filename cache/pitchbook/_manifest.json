@@ -1,0 +1,81 @@
+{
+  "https://pitchbook.com": {
+    "bytes": 286,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://pitchbook.com/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 500
+  },
+  "https://pitchbook.com/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://pitchbook.com/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 403
+  },
+  "https://pitchbook.com/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 403
+  },
+  "https://pitchbook.com/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 403
+  },
+  "https://pitchbook.com/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 403
+  },
+  "https://pitchbook.com/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://pitchbook.com/pricing": {
+    "bytes": 2751,
+    "fetched_at": "2026-08-17T12:51:45Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "423f2c6b6c4fe5e9",
+    "status": 200
+  },
+  "https://pitchbook.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

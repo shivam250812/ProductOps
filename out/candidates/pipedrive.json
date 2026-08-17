@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://pipedrive.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://pipedrive.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://pipedrive.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://pipedrive.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://pipedrive.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://pipedrive.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://pipedrive.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://pipedrive.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://pipedrive.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://pipedrive.com"
+    }
+  ],
+  "name": "Pipedrive",
+  "search_backend": "tavily",
+  "slug": "pipedrive"
+}

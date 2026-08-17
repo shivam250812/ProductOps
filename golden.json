@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "stripe",
+    "auth_methods": ["api_key", "bearer_token"],
+    "access": "self_serve",
+    "api_style": ["rest", "webhooks_only"],
+    "mcp": "none"
+  },
+  {
+    "slug": "slack",
+    "auth_methods": ["oauth2", "bearer_token"],
+    "access": "self_serve",
+    "api_style": ["rest", "webhooks_only"],
+    "mcp": "none"
+  },
+  {
+    "slug": "github",
+    "auth_methods": ["oauth2", "bearer_token"],
+    "access": "self_serve",
+    "api_style": ["rest", "graphql", "webhooks_only"],
+    "mcp": "official"
+  },
+  {
+    "slug": "notion",
+    "auth_methods": ["oauth2", "bearer_token"],
+    "access": "self_serve",
+    "api_style": ["rest"],
+    "mcp": "none"
+  },
+  {
+    "slug": "discord",
+    "auth_methods": ["oauth2", "bearer_token"],
+    "access": "self_serve",
+    "api_style": ["rest", "webhooks_only"],
+    "mcp": "none"
+  },
+  {
+    "slug": "twilio",
+    "auth_methods": ["basic"],
+    "access": "self_serve",
+    "api_style": ["rest", "webhooks_only"],
+    "mcp": "none"
+  },
+  {
+    "slug": "hubspot",
+    "auth_methods": ["oauth2", "bearer_token"],
+    "access": "self_serve",
+    "api_style": ["rest", "webhooks_only"],
+    "mcp": "none"
+  },
+  {
+    "slug": "shopify",
+    "auth_methods": ["oauth2", "api_key"],
+    "access": "self_serve",
+    "api_style": ["rest", "graphql", "webhooks_only"],
+    "mcp": "none"
+  },
+  {
+    "slug": "salesforce",
+    "auth_methods": ["oauth2", "bearer_token"],
+    "access": "self_serve",
+    "api_style": ["rest", "soap", "webhooks_only"],
+    "mcp": "none"
+  },
+  {
+    "slug": "plaid",
+    "auth_methods": ["api_key"],
+    "access": "partner_gated",
+    "api_style": ["rest", "webhooks_only"],
+    "mcp": "none"
+  },
+  {
+    "slug": "zendesk",
+    "auth_methods": ["oauth2", "basic", "bearer_token"],
+    "access": "self_serve",
+    "api_style": ["rest"],
+    "mcp": "none"
+  },
+  {
+    "slug": "mailchimp",
+    "auth_methods": ["oauth2", "api_key", "basic"],
+    "access": "self_serve",
+    "api_style": ["rest", "webhooks_only"],
+    "mcp": "none"
+  },
+  {
+    "slug": "datadog",
+    "auth_methods": ["api_key"],
+    "access": "self_serve",
+    "api_style": ["rest"],
+    "mcp": "none"
+  },
+  {
+    "slug": "sentry",
+    "auth_methods": ["oauth2", "bearer_token"],
+    "access": "self_serve",
+    "api_style": ["rest", "webhooks_only"],
+    "mcp": "none"
+  },
+  {
+    "slug": "cloudflare",
+    "auth_methods": ["bearer_token", "api_key"],
+    "access": "self_serve",
+    "api_style": ["rest"],
+    "mcp": "none"
+  },
+  {
+    "slug": "supabase",
+    "auth_methods": ["bearer_token", "api_key"],
+    "access": "self_serve",
+    "api_style": ["rest", "graphql"],
+    "mcp": "official"
+  },
+  {
+    "slug": "vercel",
+    "auth_methods": ["bearer_token"],
+    "access": "self_serve",
+    "api_style": ["rest", "webhooks_only"],
+    "mcp": "none"
+  },
+  {
+    "slug": "airtable",
+    "auth_methods": ["oauth2", "bearer_token"],
+    "access": "self_serve",
+    "api_style": ["rest", "webhooks_only"],
+    "mcp": "none"
+  },
+  {
+    "slug": "jira",
+    "auth_methods": ["oauth2", "basic"],
+    "access": "self_serve",
+    "api_style": ["rest", "webhooks_only"],
+    "mcp": "none"
+  },
+  {
+    "slug": "intercom",
+    "auth_methods": ["oauth2", "bearer_token"],
+    "access": "self_serve",
+    "api_style": ["rest", "webhooks_only"],
+    "mcp": "none"
+  }
+]

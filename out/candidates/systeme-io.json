@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://systeme.io/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://systeme.io/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://systeme.io/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://systeme.io/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://systeme.io/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://systeme.io/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://systeme.io/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://systeme.io/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://systeme.io/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://systeme.io"
+    }
+  ],
+  "name": "systeme.io",
+  "search_backend": "tavily",
+  "slug": "systeme-io"
+}

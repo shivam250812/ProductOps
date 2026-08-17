@@ -1,0 +1,120 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "none"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "none"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "The page provides installation instructions and usage details for the Sherlock project, which indicates that it can be installed and used by anyone without needing to contact sales or go through a review process."
+  },
+  "category": "Data, SEO and Scraping",
+  "disputes": [
+    {
+      "field": "auth_methods",
+      "new_value": "['pip', 'pipx', 'docker']",
+      "quote": "| pipx install sherlock-project | pip or[uv](https://docs.astral.sh/uv/) may be used in place ofpipx |",
+      "reason": "The researcher claimed that 'auth_methods' is ['none'], but the source mentions installation methods using 'pip', 'pipx', and 'docker'.",
+      "url": "https://github.com/sherlock-project/sherlock"
+    },
+    {
+      "field": "access",
+      "new_value": "community-maintained packages available",
+      "quote": "Community-maintained packages are available for Debian (>= 13), Ubuntu (>= 22.10), Homebrew, Kali, and BlackArch.",
+      "reason": "The researcher claimed 'access' is 'self_serve', but the source indicates that community-maintained packages are available, suggesting a broader access model.",
+      "url": "https://github.com/sherlock-project/sherlock"
+    },
+    {
+      "field": "api_style",
+      "new_value": "none, but installation methods exist",
+      "quote": "| pipx install sherlock-project | pip or[uv](https://docs.astral.sh/uv/) may be used in place ofpipx |",
+      "reason": "The researcher claimed 'api_style' is ['none'], but the source provides installation methods, indicating that there is a way to interact with the tool.",
+      "url": "https://github.com/sherlock-project/sherlock"
+    },
+    {
+      "field": "mcp",
+      "new_value": "not applicable",
+      "quote": "Packages for ParrotOS and Ubuntu 24.04, maintained by a third party, appear to be broken.",
+      "reason": "The researcher claimed 'mcp' is 'none', but the source implies that there are third-party packages, which suggests that there is some level of context or management protocol involved.",
+      "url": "https://github.com/sherlock-project/sherlock"
+    }
+  ],
+  "evidence": {
+    "access_quote": "To search for only one user:\nsherlock user123\nTo search for more than one user:\nsherlock user1 user2 user3\nAccounts found will be stored in an individual text file with the corresponding username (e.g user123.txt).",
+    "access_url": "https://github.com/sherlock-project/sherlock",
+    "api_style_quote": "",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Method | Notes | \n|---|---|\n| pipx install sherlock-project | pip or[uv](https://docs.astral.sh/uv/) may be used in place ofpipx | \n| docker run -it --rm sherlock/sherlock |  | \n| dnf install sherlock-project |  | \nCommunity-maintained packages are available for Debian (>= 13), Ubuntu (>= 22.10), Homebrew, Kali, and BlackArch. These packages are not directly supported or maintained by the Sherlock Project.",
+    "auth_methods_url": "https://github.com/sherlock-project/sherlock",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "gate": {
+    "access": {
+      "quote": "To search for only one user:\nsherlock user123\nTo search for more than one user:\nsherlock user1 user2 user3\nAccounts found will be stored in an individual text file with the corresponding username (e.g user123.txt).",
+      "reason": "",
+      "url": "https://github.com/sherlock-project/sherlock",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Method | Notes | \n|---|---|\n| pipx install sherlock-project | pip or[uv](https://docs.astral.sh/uv/) may be used in place ofpipx | \n| docker run -it --rm sherlock/sherlock |  | \n| dnf install sherlock-project |  | \nCommunity-maintained packages are available for Debian (>= 13), Ubuntu (>= 22.10), Homebrew, Kali, and BlackArch. These packages are not directly supported or maintained by the Sherlock Project.",
+      "reason": "",
+      "url": "https://github.com/sherlock-project/sherlock",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "",
+      "reason": "value asserted with no evidence",
+      "url": "",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 1,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "none",
+  "name": "Sherlock",
+  "needs_human": [
+    "surface_breadth",
+    "auth_methods",
+    "access",
+    "api_style",
+    "mcp"
+  ],
+  "notes": "This is an OSS CLI tool, not a hosted API.",
+  "one_liner": "Hunt down social media accounts by username across 400+ social networks.",
+  "slug": "sherlock",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

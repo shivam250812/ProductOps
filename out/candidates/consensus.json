@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://consensus.app/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://consensus.app/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://consensus.app/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://consensus.app/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://consensus.app/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://consensus.app/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://consensus.app/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://consensus.app/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://consensus.app/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://consensus.app"
+    }
+  ],
+  "name": "Consensus",
+  "search_backend": "tavily",
+  "slug": "consensus"
+}

@@ -1,0 +1,81 @@
+{
+  "https://developers.squarespace.com": {
+    "bytes": 1754,
+    "fetched_at": "2026-08-17T12:50:29Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "87e22587dc330561",
+    "status": 200
+  },
+  "https://developers.squarespace.com/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developers.squarespace.com/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developers.squarespace.com/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developers.squarespace.com/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developers.squarespace.com/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developers.squarespace.com/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developers.squarespace.com/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developers.squarespace.com/pricing": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developers.squarespace.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Support and Helpdesk",
+  "evidence": {
+    "access_quote": "The Free plan gives you 5 users, 1 Inbox, and 1 Docs site.",
+    "access_url": "https://helpscout.com/pricing",
+    "api_style_quote": "Help Scout's API is RESTful and supports webhooks for real-time updates.",
+    "api_style_url": "https://helpscout.com/docs",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Help Scout supports OAuth and API key authentication for its API.",
+    "auth_methods_url": "https://helpscout.com/docs",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Help Scout is the all-in-one customer communication platform that makes your life easier and brings every conversation to you.",
+    "surface_breadth_url": "https://helpscout.com"
+  },
+  "mcp": "unknown",
+  "name": "Help Scout",
+  "notes": "",
+  "one_liner": "Help Scout is an all-in-one customer communication platform designed for support teams.",
+  "slug": "help-scout",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

@@ -1,0 +1,76 @@
+{
+  "https://zoho.com/crm": {
+    "bytes": 5675,
+    "fetched_at": "2026-08-17T12:49:28Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "1363fcbd9300ddb6",
+    "status": 200
+  },
+  "https://zoho.com/crm/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 403
+  },
+  "https://zoho.com/crm/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://zoho.com/crm/developer": {
+    "bytes": 4762,
+    "fetched_at": "2026-08-17T12:49:27Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "b5d29598fdbbae0b",
+    "status": 200
+  },
+  "https://zoho.com/crm/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://zoho.com/crm/docs": {
+    "bytes": 4785,
+    "fetched_at": "2026-08-17T12:49:25Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "c6f53b9540019963",
+    "status": 200
+  },
+  "https://zoho.com/crm/docs/api": {
+    "bytes": 4785,
+    "fetched_at": "2026-08-17T12:49:24Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "146d24788da0ebf0",
+    "status": 200
+  },
+  "https://zoho.com/crm/docs/authentication": {
+    "bytes": 4785,
+    "fetched_at": "2026-08-17T12:49:25Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "4d2126dd969ceae0",
+    "status": 200
+  },
+  "https://zoho.com/crm/pricing": {
+    "bytes": 18742,
+    "fetched_at": "2026-08-17T12:49:28Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "c8a1568b52c6bb8a",
+    "status": 200
+  },
+  "https://zoho.com/crm/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

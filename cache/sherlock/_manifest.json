@@ -1,0 +1,81 @@
+{
+  "https://github.com/sherlock-project/sherlock": {
+    "bytes": 3763,
+    "fetched_at": "2026-08-17T12:50:44Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "3619c42254a93704",
+    "status": 200
+  },
+  "https://github.com/sherlock-project/sherlock/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://github.com/sherlock-project/sherlock/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://github.com/sherlock-project/sherlock/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://github.com/sherlock-project/sherlock/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://github.com/sherlock-project/sherlock/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://github.com/sherlock-project/sherlock/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://github.com/sherlock-project/sherlock/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://github.com/sherlock-project/sherlock/pricing": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://github.com/sherlock-project/sherlock/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

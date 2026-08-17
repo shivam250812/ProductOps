@@ -1,0 +1,38 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "graphql",
+    "none"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "none"
+  ],
+  "blocker": "",
+  "category": "Developer, Infra and Data platforms",
+  "evidence": {
+    "access_quote": "Start building for free, collaborate with your team, then scale to millions of users",
+    "access_url": "https://supabase.com/docs/pricing",
+    "api_style_quote": "Build with a complete backend platform, from your database to your application logic.",
+    "api_style_url": "https://supabase.com/docs/reference",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Use a client library\nUse Supabase from the language and framework your application is built with.",
+    "auth_methods_url": "https://supabase.com/docs",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Explore the tools, integrations, and guides that help you get more from Supabase.",
+    "surface_breadth_url": "https://supabase.com/docs"
+  },
+  "mcp": "none",
+  "name": "Supabase",
+  "notes": "",
+  "one_liner": "Supabase is an open-source backend as a service that provides a complete backend platform.",
+  "slug": "supabase",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

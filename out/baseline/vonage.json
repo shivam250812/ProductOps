@@ -1,0 +1,36 @@
+{
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "none"
+  ],
+  "blocker": "",
+  "category": "Communications and Messaging",
+  "evidence": {
+    "access_quote": "",
+    "access_url": "",
+    "api_style_quote": "",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "",
+    "auth_methods_url": "",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "official",
+  "name": "Vonage",
+  "notes": "Ensure to verify the latest API documentation for any updates.",
+  "one_liner": "Vonage provides cloud communications services for voice, messaging, and video.",
+  "slug": "vonage",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

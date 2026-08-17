@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://transcriptapi.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://transcriptapi.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://transcriptapi.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://transcriptapi.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://transcriptapi.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://transcriptapi.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://transcriptapi.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://transcriptapi.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://transcriptapi.com"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://transcriptapi.com/api"
+    }
+  ],
+  "name": "YouTube Transcript",
+  "search_backend": "tavily",
+  "slug": "youtube-transcript"
+}

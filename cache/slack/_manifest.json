@@ -1,0 +1,78 @@
+{
+  "https://slack.com": {
+    "bytes": 5111,
+    "fetched_at": "2026-08-17T12:49:49Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "6aa46af0eedd0016",
+    "status": 200
+  },
+  "https://slack.com/api": {
+    "bytes": 1121,
+    "fetched_at": "2026-08-17T12:49:48Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "d8ecc7d48d72dd18",
+    "status": 200
+  },
+  "https://slack.com/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://slack.com/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://slack.com/developers": {
+    "bytes": 1121,
+    "fetched_at": "2026-08-17T12:49:45Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "42b9986f31df0cdd",
+    "status": 200
+  },
+  "https://slack.com/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://slack.com/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://slack.com/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://slack.com/pricing": {
+    "bytes": 3559,
+    "fetched_at": "2026-08-17T12:49:48Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "8b6e674ed9a3afca",
+    "status": 200
+  },
+  "https://slack.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

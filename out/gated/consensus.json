@@ -1,0 +1,79 @@
+{
+  "_ndocs": 2,
+  "access": "unknown",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "unknown",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "AI, Research and Media-native",
+  "evidence": {
+    "access_quote": "",
+    "access_url": "",
+    "api_style_quote": "",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "",
+    "auth_methods_url": "",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "gate": {
+    "access": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "api_style": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "auth_methods": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 6,
+    "FAIL": 0,
+    "PARTIAL": 0,
+    "PASS": 0
+  },
+  "mcp": "unknown",
+  "name": "Consensus",
+  "needs_human": [],
+  "notes": "No information available on API access, authentication methods, or MCP.",
+  "one_liner": "Consensus is an AI tool designed to assist researchers, students, and clinicians in gathering and summarizing peer-reviewed sources.",
+  "slug": "consensus",
+  "surface_breadth": "unknown",
+  "verdict": "unknown"
+}

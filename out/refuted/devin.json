@@ -1,0 +1,131 @@
+{
+  "_ndocs": 2,
+  "access": "unknown",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "none"
+  ],
+  "blocker": "",
+  "category": "AI, Research and Media-native",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "enterprise customers",
+      "quote": "Available to enterprise customers.",
+      "reason": "The claim that access is 'unknown' is incorrect; it specifies that access is available to enterprise customers.",
+      "url": "https://docs.devin.ai/api-reference"
+    },
+    {
+      "field": "api_style",
+      "new_value": "two scopes",
+      "quote": "The API is organized into two scopes: Organization API and Enterprise API.",
+      "reason": "The claim that the API style is 'unknown' is incomplete; it clearly states that there are two scopes.",
+      "url": "https://docs.devin.ai/api-reference"
+    },
+    {
+      "field": "auth_extra_gate",
+      "new_value": "service user credentials",
+      "quote": "Both scopes use service user credentials (cog_ prefix).",
+      "reason": "The claim that there is 'none' for auth_extra_gate is incorrect; it mentions the use of service user credentials.",
+      "url": "https://docs.devin.ai/api-reference"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "Personal Access Token",
+      "quote": "You can also authenticate directly as your user with a Personal Access Token — no service user or create_as_user_id needed.",
+      "reason": "The claim that auth_methods are only ['api_key', 'none'] is incomplete; it also includes Personal Access Tokens.",
+      "url": "https://docs.devin.ai/api-reference"
+    },
+    {
+      "field": "mcp",
+      "new_value": "role-based access control",
+      "quote": "We recommend migrating to the current API for role-based access control, session attribution, and new capabilities.",
+      "reason": "The claim that mcp is 'unknown' is incorrect; it mentions role-based access control.",
+      "url": "https://docs.devin.ai/api-reference"
+    },
+    {
+      "field": "surface_breadth",
+      "new_value": "analytics, audit logs, user management, billing, and infrastructure",
+      "quote": "For cross-organization management — analytics, audit logs, user management, billing, and infrastructure.",
+      "reason": "The claim that surface_breadth is 'unknown' is incorrect; it specifies various management features.",
+      "url": "https://docs.devin.ai/api-reference"
+    }
+  ],
+  "evidence": {
+    "access_quote": "To access Devin, sign up at app.devin.ai. Individual and Teams plans are available.",
+    "access_url": "https://docs.devin.ai",
+    "api_style_quote": "The API is organized into two scopes: Organization API and Enterprise API.",
+    "api_style_url": "https://docs.devin.ai/api-reference",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Both scopes use service user credentials (cog_ prefix).",
+    "auth_methods_url": "https://docs.devin.ai/api-reference",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Here are the types of tasks where Devin excels: Tackling many tasks in parallel, before they end up in your backlog.",
+    "surface_breadth_url": "https://docs.devin.ai"
+  },
+  "gate": {
+    "access": {
+      "quote": "To access Devin, sign up at app.devin.ai. Individual and Teams plans are available.",
+      "reason": "7/8 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://docs.devin.ai",
+      "verdict": "PARTIAL"
+    },
+    "api_style": {
+      "quote": "The API is organized into two scopes: Organization API and Enterprise API.",
+      "reason": "6/6 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://docs.devin.ai/api-reference",
+      "verdict": "PARTIAL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Both scopes use service user credentials (cog_ prefix).",
+      "reason": "",
+      "url": "https://docs.devin.ai/api-reference",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "Here are the types of tasks where Devin excels: Tackling many tasks in parallel, before they end up in your backlog.",
+      "reason": "13/14 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://docs.devin.ai",
+      "verdict": "PARTIAL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 0,
+    "PARTIAL": 3,
+    "PASS": 2
+  },
+  "mcp": "unknown",
+  "name": "Devin",
+  "needs_human": [
+    "access",
+    "api_style",
+    "surface_breadth",
+    "auth_extra_gate",
+    "auth_methods",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Devin is an AI tool designed for parallel task management, code support, and integration building.",
+  "slug": "devin",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

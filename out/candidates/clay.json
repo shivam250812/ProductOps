@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://clay.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://clay.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://clay.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://clay.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://clay.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://clay.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://clay.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://clay.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://clay.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://clay.com"
+    }
+  ],
+  "name": "Clay",
+  "search_backend": "tavily",
+  "slug": "clay"
+}

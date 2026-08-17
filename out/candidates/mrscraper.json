@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.mrscraper.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.mrscraper.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.mrscraper.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.mrscraper.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.mrscraper.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.mrscraper.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.mrscraper.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.mrscraper.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://docs.mrscraper.com"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://docs.mrscraper.com/docs"
+    }
+  ],
+  "name": "MrScraper",
+  "search_backend": "tavily",
+  "slug": "mrscraper"
+}

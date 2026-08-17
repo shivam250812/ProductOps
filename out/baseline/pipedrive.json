@@ -1,0 +1,36 @@
+{
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "none"
+  ],
+  "blocker": "",
+  "category": "CRM and Sales",
+  "evidence": {
+    "access_quote": "",
+    "access_url": "",
+    "api_style_quote": "",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "",
+    "auth_methods_url": "",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "official",
+  "name": "Pipedrive",
+  "notes": "Pipedrive is well-known in the CRM space and has a robust API for integration.",
+  "one_liner": "Pipedrive is a sales management tool designed to help sales teams manage their pipelines and track deals.",
+  "slug": "pipedrive",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

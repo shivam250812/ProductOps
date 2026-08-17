@@ -1,0 +1,81 @@
+{
+  "https://developer.vonage.com": {
+    "bytes": 6849,
+    "fetched_at": "2026-08-17T12:50:00Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "dc9045587d7345c0",
+    "status": 200
+  },
+  "https://developer.vonage.com/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://developer.vonage.com/api-reference": {
+    "bytes": 307,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://developer.vonage.com/developer": {
+    "bytes": 307,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://developer.vonage.com/developers": {
+    "bytes": 307,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://developer.vonage.com/docs": {
+    "bytes": 307,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://developer.vonage.com/docs/api": {
+    "bytes": 307,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://developer.vonage.com/docs/authentication": {
+    "bytes": 307,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://developer.vonage.com/pricing": {
+    "bytes": 307,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://developer.vonage.com/reference": {
+    "bytes": 307,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  }
+}

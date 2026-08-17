@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer.atlassian.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer.atlassian.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer.atlassian.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.atlassian.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.atlassian.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.atlassian.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.atlassian.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.atlassian.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://developer.atlassian.com"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://developer.atlassian.com/developer"
+    }
+  ],
+  "name": "Jira",
+  "search_backend": "tavily",
+  "slug": "jira"
+}

@@ -1,0 +1,36 @@
+{
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "none"
+  ],
+  "blocker": "",
+  "category": "Marketing, Ads, Email and Social",
+  "evidence": {
+    "access_quote": "",
+    "access_url": "",
+    "api_style_quote": "",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "",
+    "auth_methods_url": "",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "official",
+  "name": "Klaviyo",
+  "notes": "Klaviyo is widely used for email marketing and has a robust API for integration.",
+  "one_liner": "Klaviyo is a marketing automation platform that helps businesses manage their email and SMS marketing campaigns.",
+  "slug": "klaviyo",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

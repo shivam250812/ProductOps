@@ -1,0 +1,36 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "graphql",
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "blocker": "",
+  "category": "Support and Helpdesk",
+  "evidence": {
+    "access_quote": "Start today, no credit card required",
+    "access_url": "https://plain.com/pricing",
+    "api_style_quote": "Our API is compatible with all common GraphQL clients with the following details:",
+    "api_style_url": "https://plain.com/docs",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Required headers:\n  - Content-Type: application/json\n  - Authorization: Bearer YOUR_TOKEN where the token is your API key.",
+    "auth_methods_url": "https://plain.com/docs",
+    "mcp_quote": "If you’re looking to access our GraphQL API from an Agent, try our MCP Server instead.",
+    "mcp_url": "https://plain.com/docs",
+    "surface_breadth_quote": "Plain isn’t just faster, it’s built to last.",
+    "surface_breadth_url": "https://plain.com"
+  },
+  "mcp": "official",
+  "name": "Plain",
+  "notes": "",
+  "one_liner": "Plain provides a support infrastructure that integrates various communication channels and AI assistance.",
+  "slug": "plain",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

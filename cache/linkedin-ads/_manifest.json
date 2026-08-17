@@ -1,0 +1,81 @@
+{
+  "https://learn.microsoft.com/linkedin/marketing": {
+    "bytes": 2325,
+    "fetched_at": "2026-08-17T12:50:05Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "2e73e4f126aab869",
+    "status": 200
+  },
+  "https://learn.microsoft.com/linkedin/marketing/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://learn.microsoft.com/linkedin/marketing/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://learn.microsoft.com/linkedin/marketing/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://learn.microsoft.com/linkedin/marketing/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://learn.microsoft.com/linkedin/marketing/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://learn.microsoft.com/linkedin/marketing/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://learn.microsoft.com/linkedin/marketing/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://learn.microsoft.com/linkedin/marketing/pricing": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://learn.microsoft.com/linkedin/marketing/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

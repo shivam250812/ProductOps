@@ -1,0 +1,78 @@
+{
+  "https://transcriptapi.com": {
+    "bytes": 11744,
+    "fetched_at": "2026-08-17T12:51:58Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "90cabe266dd1b16f",
+    "status": 200
+  },
+  "https://transcriptapi.com/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://transcriptapi.com/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://transcriptapi.com/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://transcriptapi.com/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://transcriptapi.com/docs": {
+    "bytes": 715,
+    "fetched_at": "2026-08-17T12:51:57Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "e33e61a9282b0317",
+    "status": 200
+  },
+  "https://transcriptapi.com/docs/api": {
+    "bytes": 18475,
+    "fetched_at": "2026-08-17T12:51:57Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "59406f25ad1310e3",
+    "status": 200
+  },
+  "https://transcriptapi.com/docs/authentication": {
+    "bytes": 559,
+    "fetched_at": "2026-08-17T12:51:56Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "41633210367eedd5",
+    "status": 200
+  },
+  "https://transcriptapi.com/pricing": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://transcriptapi.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://hubspot.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://hubspot.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://hubspot.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://hubspot.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://hubspot.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://hubspot.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://hubspot.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://hubspot.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://hubspot.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://hubspot.com"
+    }
+  ],
+  "name": "HubSpot",
+  "search_backend": "tavily",
+  "slug": "hubspot"
+}

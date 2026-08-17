@@ -1,0 +1,127 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "The text does not indicate any barriers to obtaining an API key or access token, suggesting that developers can sign up and access the API without needing human approval or a sales call."
+  },
+  "category": "Ecommerce",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "enterprise",
+      "quote": "Enterprise sellers make more money here.",
+      "reason": "The claim that access is 'self_serve' is incorrect as it indicates a focus on enterprise sellers.",
+      "url": "https://fanbasis.com"
+    },
+    {
+      "field": "auth_extra_gate",
+      "new_value": "qualifier",
+      "quote": "Qualifier Enriches every lead with income, credit and net worth",
+      "reason": "The claim that auth_extra_gate is 'none' is incorrect as it mentions a qualifier that enriches leads.",
+      "url": "https://fanbasis.com"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "cards, wallets and local methods",
+      "quote": "Every way to pay Cards, wallets and local methods, everywhere your buyers are.",
+      "reason": "The claim that auth_methods is only ['api_key'] is incomplete as it lists multiple payment methods.",
+      "url": "https://fanbasis.com"
+    },
+    {
+      "field": "mcp",
+      "new_value": "beta",
+      "quote": "MCP beta Run Commas from your AI assistant.",
+      "reason": "The claim that mcp is 'unknown' is incorrect as it explicitly states that MCP is in beta.",
+      "url": "https://fanbasis.com"
+    },
+    {
+      "field": "surface_breadth",
+      "new_value": "payments, webinars, funnel builder, studios",
+      "quote": "Everything you need to make money online. What used to take seven apps and a developer now takes one Commas account.",
+      "reason": "The claim that surface_breadth is 'broad' is incomplete as it lists specific features that contribute to its breadth.",
+      "url": "https://fanbasis.com"
+    }
+  ],
+  "evidence": {
+    "access_quote": "No third-party checkout. Ever.",
+    "access_url": "https://fanbasis.com",
+    "api_style_quote": "Everything you need to make money online.",
+    "api_style_url": "https://fanbasis.com",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Embedded checkouts, multi-rail payouts, APIs and SDKs. Everything you'd replace Stripe with, plus BNPL, recovery and lower effective rates.",
+    "auth_methods_url": "https://fanbasis.com",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "The first webinar platform with checkout and payments built in.",
+    "surface_breadth_url": "https://fanbasis.com"
+  },
+  "gate": {
+    "access": {
+      "quote": "No third-party checkout. Ever.",
+      "reason": "",
+      "url": "https://fanbasis.com",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Everything you need to make money online.",
+      "reason": "",
+      "url": "https://fanbasis.com",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Embedded checkouts, multi-rail payouts, APIs and SDKs. Everything you'd replace Stripe with, plus BNPL, recovery and lower effective rates.",
+      "reason": "",
+      "url": "https://fanbasis.com",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "The first webinar platform with checkout and payments built in.",
+      "reason": "",
+      "url": "https://fanbasis.com",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 0,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "unknown",
+  "name": "fanbasis",
+  "needs_human": [
+    "access",
+    "auth_extra_gate",
+    "auth_methods",
+    "mcp",
+    "surface_breadth"
+  ],
+  "notes": "Identity verified as FanBasis, a creator payments platform.",
+  "one_liner": "Creator payments platform with integrated checkout and payment solutions.",
+  "slug": "fanbasis",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

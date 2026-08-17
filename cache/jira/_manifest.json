@@ -1,0 +1,77 @@
+{
+  "https://developer.atlassian.com": {
+    "bytes": 3578,
+    "fetched_at": "2026-08-17T12:51:11Z",
+    "fetcher": "firecrawl",
+    "key": "e4c4979130370264",
+    "status": 200
+  },
+  "https://developer.atlassian.com/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developer.atlassian.com/api-reference": {
+    "bytes": 723,
+    "fetched_at": "2026-08-17T12:51:05Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "8562697fdc45fe10",
+    "status": 200
+  },
+  "https://developer.atlassian.com/developer": {
+    "bytes": 186,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "firecrawl",
+    "key": "",
+    "status": 200
+  },
+  "https://developer.atlassian.com/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developer.atlassian.com/docs": {
+    "bytes": 723,
+    "fetched_at": "2026-08-17T12:51:05Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "61c97ad0b7bf4d2f",
+    "status": 200
+  },
+  "https://developer.atlassian.com/docs/api": {
+    "bytes": 723,
+    "fetched_at": "2026-08-17T12:51:05Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "7aa205182e2c1f90",
+    "status": 200
+  },
+  "https://developer.atlassian.com/docs/authentication": {
+    "bytes": 723,
+    "fetched_at": "2026-08-17T12:51:05Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "fee3ca2a73448bd4",
+    "status": 200
+  },
+  "https://developer.atlassian.com/pricing": {
+    "bytes": 186,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "firecrawl",
+    "key": "",
+    "status": 200
+  },
+  "https://developer.atlassian.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

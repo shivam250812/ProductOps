@@ -1,0 +1,35 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Productivity and Project Management",
+  "evidence": {
+    "access_quote": "Explore API docs, connect to our MCP server, develop faster on SDKs, and join a thriving community building on Smartsheet.",
+    "access_url": "https://smartsheet.com/developers",
+    "api_style_quote": "Explore API docs, connect to our MCP server, develop faster on SDKs, and join a thriving community building on Smartsheet.",
+    "api_style_url": "https://smartsheet.com/developers",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Develop applications that request user authorization to access Smartsheet data.",
+    "auth_methods_url": "https://smartsheet.com/developers",
+    "mcp_quote": "Connect, collaborate, and innovate with fellow developers building on Smartsheet product APIs.",
+    "mcp_url": "https://smartsheet.com/developers",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "official",
+  "name": "Smartsheet",
+  "notes": "",
+  "one_liner": "Smartsheet provides APIs for productivity and project management, enabling developers to connect and innovate.",
+  "slug": "smartsheet",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

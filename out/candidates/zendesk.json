@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://zendesk.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://zendesk.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://zendesk.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://zendesk.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://zendesk.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://zendesk.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://zendesk.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://zendesk.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://zendesk.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://zendesk.com"
+    }
+  ],
+  "name": "Zendesk",
+  "search_backend": "tavily",
+  "slug": "zendesk"
+}

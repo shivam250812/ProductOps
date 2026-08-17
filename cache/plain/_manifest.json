@@ -1,0 +1,79 @@
+{
+  "https://plain.com": {
+    "bytes": 5168,
+    "fetched_at": "2026-08-17T12:49:43Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "c35d06a6d14d2f6c",
+    "status": 200
+  },
+  "https://plain.com/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://plain.com/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://plain.com/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://plain.com/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://plain.com/docs": {
+    "bytes": 1550,
+    "fetched_at": "2026-08-17T12:49:42Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "25048bd7701adfbe",
+    "status": 200
+  },
+  "https://plain.com/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://plain.com/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://plain.com/pricing": {
+    "bytes": 5324,
+    "fetched_at": "2026-08-17T12:49:43Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "4786cdb11d086110",
+    "status": 200
+  },
+  "https://plain.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

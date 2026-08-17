@@ -1,0 +1,83 @@
+{
+  "_ndocs": 2,
+  "access": "unknown",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Marketing, Ads, Email and Social",
+  "evidence": {
+    "access_quote": "Set up your environment and start building.",
+    "access_url": "https://developers.google.com/google-ads/api/docs/get-started",
+    "api_style_quote": "Save time by automating your Google Ads campaign management. Build an application to interact directly with the Google Ads platform or write programmatic scripts.",
+    "api_style_url": "https://developers.google.com/google-ads/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Learn how to authenticate with the Google Ads API to manage your Google Ads accounts.",
+    "auth_methods_url": "https://developers.google.com/google-ads/api",
+    "mcp_quote": "Learn how to authenticate with the Google Ads API to manage your Google Ads accounts.",
+    "mcp_url": "https://developers.google.com/google-ads/api",
+    "surface_breadth_quote": "Create and manage ads that reach users looking for your products or services on Google Search, Display, YouTube and more.",
+    "surface_breadth_url": "https://developers.google.com/google-ads"
+  },
+  "gate": {
+    "access": {
+      "quote": "Set up your environment and start building.",
+      "reason": "cited URL was never fetched with a 2xx: https://developers.google.com/google-ads/api/docs/get-started",
+      "url": "https://developers.google.com/google-ads/api/docs/get-started",
+      "verdict": "FAIL"
+    },
+    "api_style": {
+      "quote": "Save time by automating your Google Ads campaign management. Build an application to interact directly with the Google Ads platform or write programmatic scripts.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://developers.google.com/google-ads/api",
+      "verdict": "FAIL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Learn how to authenticate with the Google Ads API to manage your Google Ads accounts.",
+      "reason": "",
+      "url": "https://developers.google.com/google-ads/api",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "Learn how to authenticate with the Google Ads API to manage your Google Ads accounts.",
+      "reason": "",
+      "url": "https://developers.google.com/google-ads/api",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "Create and manage ads that reach users looking for your products or services on Google Search, Display, YouTube and more.",
+      "reason": "",
+      "url": "https://developers.google.com/google-ads",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 2,
+    "PARTIAL": 0,
+    "PASS": 4
+  },
+  "mcp": "official",
+  "name": "Google Ads",
+  "needs_human": [
+    "access",
+    "api_style"
+  ],
+  "notes": "",
+  "one_liner": "Google Ads API allows developers to create and manage ads across Google's platforms.",
+  "slug": "google-ads",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

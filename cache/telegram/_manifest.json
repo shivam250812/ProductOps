@@ -1,0 +1,80 @@
+{
+  "https://core.telegram.org": {
+    "bytes": 18348,
+    "fetched_at": "2026-08-17T12:49:57Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "f22920cccbf05803",
+    "status": 200
+  },
+  "https://core.telegram.org/api": {
+    "bytes": 18348,
+    "fetched_at": "2026-08-17T12:49:55Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "c1f840e0710621ad",
+    "status": 200
+  },
+  "https://core.telegram.org/api-reference": {
+    "bytes": 88,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://core.telegram.org/developer": {
+    "bytes": 88,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://core.telegram.org/developers": {
+    "bytes": 88,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://core.telegram.org/docs": {
+    "bytes": 88,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://core.telegram.org/docs/api": {
+    "bytes": 88,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://core.telegram.org/docs/authentication": {
+    "bytes": 88,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://core.telegram.org/pricing": {
+    "bytes": 88,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://core.telegram.org/reference": {
+    "bytes": 88,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  }
+}

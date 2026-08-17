@@ -1,0 +1,36 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "graphql"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Marketing, Ads, Email and Social",
+  "evidence": {
+    "access_quote": "Begin creating and managing Meta ad campaigns by following step-by-step guidance on setting up campaigns, ad sets, and creatives using the Marketing API",
+    "access_url": "https://developers.facebook.com/docs/marketing-apis",
+    "api_style_quote": "The Marketing API is a collection of [Graph API](https://developers.facebook.com/docs/graph-api) endpoints and other features that can be used to help you advertise across Meta technologies.",
+    "api_style_url": "https://developers.facebook.com/docs/marketing-apis",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "The Marketing API is a collection of [Graph API](https://developers.facebook.com/docs/graph-api) endpoints and other features that can be used to help you advertise across Meta technologies.",
+    "auth_methods_url": "https://developers.facebook.com/docs/marketing-apis",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Explore additional APIs to enhance ad targeting, manage catalogs, maintain business presence, and integrate commerce tools across Meta technologies.",
+    "surface_breadth_url": "https://developers.facebook.com/docs/marketing-apis"
+  },
+  "mcp": "unknown",
+  "name": "Meta Ads",
+  "notes": "",
+  "one_liner": "Meta Ads API for advertising across Meta technologies.",
+  "slug": "meta-ads",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

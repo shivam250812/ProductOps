@@ -1,0 +1,79 @@
+{
+  "https://gladly.com": {
+    "bytes": 3574,
+    "fetched_at": "2026-08-17T12:49:49Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "70452e5456600cdc",
+    "status": 200
+  },
+  "https://gladly.com/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://gladly.com/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://gladly.com/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://gladly.com/developers": {
+    "bytes": 2936,
+    "fetched_at": "2026-08-17T12:49:45Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "f23648be0e7b3b83",
+    "status": 200
+  },
+  "https://gladly.com/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://gladly.com/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://gladly.com/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://gladly.com/pricing": {
+    "bytes": 3574,
+    "fetched_at": "2026-08-17T12:49:50Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "8ec8779a5a44d898",
+    "status": 200
+  },
+  "https://gladly.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

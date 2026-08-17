@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://docs.apify.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.apify.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.apify.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.apify.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.apify.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.apify.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.apify.com"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.apify.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.apify.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.apify.com/api"
+    }
+  ],
+  "name": "Apify",
+  "search_backend": "tavily",
+  "slug": "apify"
+}

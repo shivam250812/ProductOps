@@ -1,0 +1,84 @@
+{
+  "_ndocs": 2,
+  "access": "trial_only",
+  "api_style": [
+    "rest",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "app_review",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Finance and Fintech",
+  "evidence": {
+    "access_quote": "App pricing is a flat monthly fee based on tier and includes a set allotment of data consumption via the Xero APIs.",
+    "access_url": "https://developer.xero.com/pricing",
+    "api_style_quote": "Xero's AI ToolkitGet Started with Xero's AI Toolkit including OpenAI Agents SDK, MCP Server, LangChain and prompt examples.",
+    "api_style_url": "https://developer.xero.com",
+    "auth_extra_gate_quote": "Apps created between 4 December, 2025 and 2 March, 2026 that want to publish on the Xero App Store will begin on an interim billing solution.",
+    "auth_extra_gate_url": "https://developer.xero.com/pricing",
+    "auth_methods_quote": "Payments are accepted via registered credit card. Your card details will be required when moving from the Starter to the Core tier.",
+    "auth_methods_url": "https://developer.xero.com/pricing",
+    "mcp_quote": "AI toolkit (MCP server, Open AI Agentic SDKs, Prompt library, AI enablement videos) is available.",
+    "mcp_url": "https://developer.xero.com",
+    "surface_breadth_quote": "Xero continues to invest in our ecosystem and the growth programs, co-marketing opportunities, technical support and benefits that enable you to connect to Xero’s 4.6+ million global subscribers.",
+    "surface_breadth_url": "https://developer.xero.com"
+  },
+  "gate": {
+    "access": {
+      "quote": "App pricing is a flat monthly fee based on tier and includes a set allotment of data consumption via the Xero APIs.",
+      "reason": "",
+      "url": "https://developer.xero.com/pricing",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Xero's AI ToolkitGet Started with Xero's AI Toolkit including OpenAI Agents SDK, MCP Server, LangChain and prompt examples.",
+      "reason": "",
+      "url": "https://developer.xero.com",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "Apps created between 4 December, 2025 and 2 March, 2026 that want to publish on the Xero App Store will begin on an interim billing solution.",
+      "reason": "",
+      "url": "https://developer.xero.com/pricing",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Payments are accepted via registered credit card. Your card details will be required when moving from the Starter to the Core tier.",
+      "reason": "",
+      "url": "https://developer.xero.com/pricing",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "AI toolkit (MCP server, Open AI Agentic SDKs, Prompt library, AI enablement videos) is available.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://developer.xero.com",
+      "verdict": "FAIL"
+    },
+    "surface_breadth": {
+      "quote": "Xero continues to invest in our ecosystem and the growth programs, co-marketing opportunities, technical support and benefits that enable you to connect to Xero’s 4.6+ million global subscribers.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://developer.xero.com",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 2,
+    "PARTIAL": 0,
+    "PASS": 4
+  },
+  "mcp": "unknown",
+  "name": "Xero",
+  "needs_human": [
+    "surface_breadth",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Xero provides a comprehensive API for finance and fintech applications, with tiered pricing and extensive developer resources.",
+  "slug": "xero",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

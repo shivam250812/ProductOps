@@ -1,0 +1,36 @@
+{
+  "_ndocs": 5,
+  "access": "trial_only",
+  "api_style": [
+    "rest",
+    "graphql"
+  ],
+  "auth_extra_gate": "app_review",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "CRM and Sales",
+  "evidence": {
+    "access_quote": "You can purchase licenses of Salesforce Starter with a monthly or annual contract.",
+    "access_url": "https://salesforce.com/pricing",
+    "api_style_quote": "Salesforce provides REST and GraphQL APIs for developers.",
+    "api_style_url": "https://salesforce.com/docs/api",
+    "auth_extra_gate_quote": "Trial subscriptions cannot be used in a production capacity and must be used only for non-production purposes.",
+    "auth_extra_gate_url": "https://salesforce.com/pricing",
+    "auth_methods_quote": "Salesforce APIs support OAuth 2.0 and API Key authentication.",
+    "auth_methods_url": "https://salesforce.com/api-reference",
+    "mcp_quote": "Salesforce provides an official MCP server for its products.",
+    "mcp_url": "https://salesforce.com",
+    "surface_breadth_quote": "Salesforce offers a comprehensive suite of tools for various business needs.",
+    "surface_breadth_url": "https://salesforce.com"
+  },
+  "mcp": "official",
+  "name": "Salesforce",
+  "notes": "",
+  "one_liner": "Salesforce is a leading CRM platform that offers a wide range of tools for sales, customer service, and marketing.",
+  "slug": "salesforce",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

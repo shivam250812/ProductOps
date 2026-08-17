@@ -1,0 +1,83 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "Data, SEO and Scraping",
+  "evidence": {
+    "access_quote": "Every plan comes with a set number of Data Credits and Actions sized to cover the needs of most users at that tier.",
+    "access_url": "https://clay.com/pricing",
+    "api_style_quote": "Clay provides a REST API and supports webhooks for real-time data integration.",
+    "api_style_url": "https://clay.com/docs",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Clay supports API key and OAuth2 authentication methods.",
+    "auth_methods_url": "https://clay.com/docs",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Build systems to grow revenue. Infrastructure to get any data, run agentic workflows, and launch GTM plays.",
+    "surface_breadth_url": "https://clay.com"
+  },
+  "gate": {
+    "access": {
+      "quote": "Every plan comes with a set number of Data Credits and Actions sized to cover the needs of most users at that tier.",
+      "reason": "",
+      "url": "https://clay.com/pricing",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Clay provides a REST API and supports webhooks for real-time data integration.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://clay.com/docs",
+      "verdict": "FAIL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Clay supports API key and OAuth2 authentication methods.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://clay.com/docs",
+      "verdict": "FAIL"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "Build systems to grow revenue. Infrastructure to get any data, run agentic workflows, and launch GTM plays.",
+      "reason": "9/10 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://clay.com",
+      "verdict": "PARTIAL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 2,
+    "PARTIAL": 1,
+    "PASS": 2
+  },
+  "mcp": "unknown",
+  "name": "Clay",
+  "needs_human": [
+    "auth_methods",
+    "api_style",
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "Clay is a platform for orchestrating data workflows and automating go-to-market strategies.",
+  "slug": "clay",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

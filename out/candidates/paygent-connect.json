@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://paygent/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://paygent/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://paygent/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://paygent/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://paygent/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://paygent/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://paygent/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://paygent/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://paygent/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://paygent"
+    }
+  ],
+  "name": "Paygent Connect",
+  "search_backend": "tavily",
+  "slug": "paygent-connect"
+}

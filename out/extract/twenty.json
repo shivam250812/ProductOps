@@ -1,0 +1,36 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "graphql"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "CRM and Sales",
+  "evidence": {
+    "access_quote": "Sign up for Cloud in under a minute and start your 30-day trial.",
+    "access_url": "https://twenty.com/pricing",
+    "api_style_quote": "Developers\nREST & GraphQL API\nYes.\n",
+    "api_style_url": "https://twenty.com/pricing",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Yes. Every Cloud workspace ships with a native MCP server. Connect your AI assistant via OAuth and it can read and write your CRM data in natural language.",
+    "auth_methods_url": "https://twenty.com/developers",
+    "mcp_quote": "Yes. Every Cloud workspace ships with a native MCP server.",
+    "mcp_url": "https://twenty.com/pricing",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "official",
+  "name": "Twenty",
+  "notes": "This is the open-source CRM, not the design tool.",
+  "one_liner": "Twenty is an open-source CRM that allows for extensive customization and self-hosting options.",
+  "slug": "twenty",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

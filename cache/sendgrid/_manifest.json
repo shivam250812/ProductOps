@@ -1,0 +1,75 @@
+{
+  "https://sendgrid.com": {
+    "bytes": 1747,
+    "fetched_at": "2026-08-17T12:50:21Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "af3910c7edbc090b",
+    "status": 200
+  },
+  "https://sendgrid.com/api": {
+    "bytes": 1747,
+    "fetched_at": "2026-08-17T12:50:17Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "93834a130846bdd0",
+    "status": 200
+  },
+  "https://sendgrid.com/api-reference": {
+    "bytes": 1747,
+    "fetched_at": "2026-08-17T12:50:15Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "b8a11cd9c1ebf520",
+    "status": 200
+  },
+  "https://sendgrid.com/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://sendgrid.com/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://sendgrid.com/docs": {
+    "bytes": 2475,
+    "fetched_at": "2026-08-17T12:50:15Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "57454aa9e7591930",
+    "status": 200
+  },
+  "https://sendgrid.com/docs/api": {
+    "bytes": 2475,
+    "fetched_at": "2026-08-17T12:50:14Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "e10ed4a4267a91c8",
+    "status": 200
+  },
+  "https://sendgrid.com/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://sendgrid.com/pricing": {
+    "bytes": 1747,
+    "fetched_at": "2026-08-17T12:50:20Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "f5e7de61acb91daa",
+    "status": 200
+  },
+  "https://sendgrid.com/reference": {
+    "bytes": 1747,
+    "fetched_at": "2026-08-17T12:50:17Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "94677400e6d06ff3",
+    "status": 200
+  }
+}

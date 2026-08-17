@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://twenty.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://twenty.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://twenty.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://twenty.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://twenty.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://twenty.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://twenty.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://twenty.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://twenty.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://twenty.com"
+    }
+  ],
+  "name": "Twenty",
+  "search_backend": "tavily",
+  "slug": "twenty"
+}

@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://highlevel.stoplight.io/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://highlevel.stoplight.io/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://highlevel.stoplight.io/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://highlevel.stoplight.io/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://highlevel.stoplight.io/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://highlevel.stoplight.io/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://highlevel.stoplight.io/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://highlevel.stoplight.io/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://highlevel.stoplight.io/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://highlevel.stoplight.io"
+    }
+  ],
+  "name": "GoHighLevel",
+  "search_backend": "tavily",
+  "slug": "gohighlevel"
+}

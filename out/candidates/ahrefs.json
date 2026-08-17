@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://ahrefs.com/api/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://ahrefs.com/api/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://ahrefs.com/api/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://ahrefs.com/api/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://ahrefs.com/api/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://ahrefs.com/api/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://ahrefs.com/api/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://ahrefs.com/api/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://ahrefs.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://ahrefs.com/api/api"
+    }
+  ],
+  "name": "Ahrefs",
+  "search_backend": "tavily",
+  "slug": "ahrefs"
+}

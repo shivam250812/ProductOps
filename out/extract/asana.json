@@ -1,0 +1,36 @@
+{
+  "_ndocs": 5,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "none"
+  ],
+  "blocker": "",
+  "category": "Productivity and Project Management",
+  "evidence": {
+    "access_quote": "If your app needs more access to data than you have in Asana, then you should consider using a Service Account.",
+    "access_url": "https://developers.asana.com/docs/authentication",
+    "api_style_quote": "The Asana API is a RESTful interface with predictable resource-oriented URLs, accepts JSON or form-encoded requests, returns JSON, and uses standard HTTP features.",
+    "api_style_url": "https://developers.asana.com/reference",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Asana’s API has several options for authenticating.",
+    "auth_methods_url": "https://developers.asana.com/docs/authentication",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "none",
+  "name": "Asana",
+  "notes": "",
+  "one_liner": "Asana provides a RESTful API for productivity and project management integrations.",
+  "slug": "asana",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

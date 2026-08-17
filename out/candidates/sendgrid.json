@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://sendgrid.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://sendgrid.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://sendgrid.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://sendgrid.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://sendgrid.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://sendgrid.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://sendgrid.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://sendgrid.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://sendgrid.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://sendgrid.com"
+    }
+  ],
+  "name": "SendGrid",
+  "search_backend": "tavily",
+  "slug": "sendgrid"
+}

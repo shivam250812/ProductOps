@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 0,
+      "url": "https://developers.facebook.com/docs/marketing-apis/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 0,
+      "url": "https://developers.facebook.com/docs/marketing-apis/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 0,
+      "url": "https://developers.facebook.com/docs/marketing-apis/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 0,
+      "url": "https://developers.facebook.com/docs/marketing-apis/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": -6,
+      "url": "https://developers.facebook.com/docs/marketing-apis"
+    },
+    {
+      "found_by": "guess",
+      "score": -6,
+      "url": "https://developers.facebook.com/docs/marketing-apis/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": -6,
+      "url": "https://developers.facebook.com/docs/marketing-apis/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": -6,
+      "url": "https://developers.facebook.com/docs/marketing-apis/api"
+    },
+    {
+      "found_by": "guess",
+      "score": -6,
+      "url": "https://developers.facebook.com/docs/marketing-apis/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": -6,
+      "url": "https://developers.facebook.com/docs/marketing-apis/developer"
+    }
+  ],
+  "name": "Meta Ads",
+  "search_backend": "tavily",
+  "slug": "meta-ads"
+}

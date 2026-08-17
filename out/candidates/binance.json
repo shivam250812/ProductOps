@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://binance-docs.github.io/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://binance-docs.github.io/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://binance-docs.github.io/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://binance-docs.github.io/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://binance-docs.github.io/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://binance-docs.github.io/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://binance-docs.github.io/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://binance-docs.github.io/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://binance-docs.github.io"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://binance-docs.github.io/docs"
+    }
+  ],
+  "name": "Binance",
+  "search_backend": "tavily",
+  "slug": "binance"
+}

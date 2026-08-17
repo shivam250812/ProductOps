@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer.adobe.com/commerce/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer.adobe.com/commerce/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer.adobe.com/commerce/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.adobe.com/commerce/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.adobe.com/commerce/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.adobe.com/commerce/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.adobe.com/commerce/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.adobe.com/commerce/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://developer.adobe.com/commerce"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://developer.adobe.com/commerce/developer"
+    }
+  ],
+  "name": "Magento (Adobe Commerce)",
+  "search_backend": "tavily",
+  "slug": "magento"
+}

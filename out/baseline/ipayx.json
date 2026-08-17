@@ -1,0 +1,36 @@
+{
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "Finance and Fintech",
+  "evidence": {
+    "access_quote": "",
+    "access_url": "",
+    "api_style_quote": "",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "",
+    "auth_methods_url": "",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "official",
+  "name": "iPayX",
+  "notes": "This platform is relatively obscure, and specific details may be limited.",
+  "one_liner": "iPayX is a financial technology platform that provides payment processing solutions.",
+  "slug": "ipayx",
+  "surface_breadth": "medium",
+  "verdict": "buildable"
+}

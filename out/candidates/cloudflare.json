@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 50,
+      "url": "https://developers.cloudflare.com/api/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developers.cloudflare.com/api/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developers.cloudflare.com/api/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developers.cloudflare.com/api/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developers.cloudflare.com/api/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developers.cloudflare.com/api/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.cloudflare.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.cloudflare.com/api/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.cloudflare.com/api/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.cloudflare.com/api/developer"
+    }
+  ],
+  "name": "Cloudflare",
+  "search_backend": "tavily",
+  "slug": "cloudflare"
+}

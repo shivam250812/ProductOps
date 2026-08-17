@@ -1,0 +1,37 @@
+{
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "graphql",
+    "unknown"
+  ],
+  "auth_extra_gate": "unknown",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "none"
+  ],
+  "blocker": "",
+  "category": "Marketing, Ads, Email and Social",
+  "evidence": {
+    "access_quote": "",
+    "access_url": "",
+    "api_style_quote": "",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "",
+    "auth_methods_url": "",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "official",
+  "name": "Threads (Meta)",
+  "notes": "Ensure to verify the latest API documentation as features may change.",
+  "one_liner": "Threads is a social media platform developed by Meta, focusing on text-based content sharing and interaction.",
+  "slug": "threads",
+  "surface_breadth": "medium",
+  "verdict": "buildable"
+}

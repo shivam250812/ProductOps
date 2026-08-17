@@ -1,0 +1,52 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://developer.brex.com"
+    },
+    {
+      "found_by": "guess",
+      "score": -12,
+      "url": "https://developer.brex.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": -12,
+      "url": "https://developer.brex.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": -12,
+      "url": "https://developer.brex.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": -18,
+      "url": "https://developer.brex.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": -18,
+      "url": "https://developer.brex.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": -18,
+      "url": "https://developer.brex.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": -18,
+      "url": "https://developer.brex.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": -18,
+      "url": "https://developer.brex.com/pricing"
+    }
+  ],
+  "name": "Brex",
+  "search_backend": "tavily",
+  "slug": "brex"
+}

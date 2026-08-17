@@ -1,0 +1,82 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Data, SEO and Scraping",
+  "evidence": {
+    "access_quote": "Pay only for what you actually use. No monthly commitments or short-term credit expiration - scale up or down whenever you need.",
+    "access_url": "https://waterfall.io",
+    "api_style_quote": "Everything you need to build reliable data pipelines - from flexible architecture to dedicated developer support.",
+    "api_style_url": "https://waterfall.io",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Waterfall Enrichment api, powered by 30+ data vendors",
+    "auth_methods_url": "https://waterfall.io",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "One Contract & Integration, Complete Access.",
+    "surface_breadth_url": "https://waterfall.io"
+  },
+  "gate": {
+    "access": {
+      "quote": "Pay only for what you actually use. No monthly commitments or short-term credit expiration - scale up or down whenever you need.",
+      "reason": "",
+      "url": "https://waterfall.io",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Everything you need to build reliable data pipelines - from flexible architecture to dedicated developer support.",
+      "reason": "11/12 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://waterfall.io",
+      "verdict": "PARTIAL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Waterfall Enrichment api, powered by 30+ data vendors",
+      "reason": "",
+      "url": "https://waterfall.io",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "One Contract & Integration, Complete Access.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://waterfall.io",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 1,
+    "PARTIAL": 1,
+    "PASS": 3
+  },
+  "mcp": "unknown",
+  "name": "Waterfall.io",
+  "needs_human": [
+    "api_style",
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "Waterfall.io provides a comprehensive data enrichment API powered by over 30 data vendors.",
+  "slug": "waterfall",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

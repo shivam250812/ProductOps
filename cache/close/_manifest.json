@@ -1,0 +1,79 @@
+{
+  "https://close.com": {
+    "bytes": 2537,
+    "fetched_at": "2026-08-17T12:49:27Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "1f6843a48478568d",
+    "status": 200
+  },
+  "https://close.com/api": {
+    "bytes": 1169,
+    "fetched_at": "2026-08-17T12:49:26Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "1abbc1368cda95c2",
+    "status": 200
+  },
+  "https://close.com/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://close.com/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://close.com/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://close.com/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://close.com/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://close.com/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://close.com/pricing": {
+    "bytes": 15693,
+    "fetched_at": "2026-08-17T12:49:27Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "81dad4ac688667dd",
+    "status": 200
+  },
+  "https://close.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

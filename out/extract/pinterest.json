@@ -1,0 +1,34 @@
+{
+  "_ndocs": 3,
+  "access": "trial_only",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "app_review",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "blocker": "App review is required before accessing the API.",
+  "category": "Marketing, Ads, Email and Social",
+  "evidence": {
+    "access_quote": "Create a developer account, tell us about your app, then submit it for review.",
+    "access_url": "https://developers.pinterest.com/docs/authentication",
+    "api_style_quote": "One API to seamlessly integrate with Pinterest",
+    "api_style_url": "https://developers.pinterest.com",
+    "auth_extra_gate_quote": "Create a developer account, tell us about your app, then submit it for review.",
+    "auth_extra_gate_url": "https://developers.pinterest.com/docs/authentication",
+    "auth_methods_quote": "Connect your app to the Pinterest API today. Create a developer account, tell us about your app, then submit it for review.",
+    "auth_methods_url": "https://developers.pinterest.com/docs/authentication",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Securely plan content, manage ads, upload product feeds, and more.",
+    "surface_breadth_url": "https://developers.pinterest.com"
+  },
+  "mcp": "unknown",
+  "name": "Pinterest",
+  "notes": "",
+  "one_liner": "Pinterest API allows developers to build experiences and apps for creators, advertisers, and merchants.",
+  "slug": "pinterest",
+  "surface_breadth": "broad",
+  "verdict": "buildable_with_caveat"
+}

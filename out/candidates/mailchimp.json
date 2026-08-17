@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://mailchimp.com/developer/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://mailchimp.com/developer/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://mailchimp.com/developer/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://mailchimp.com/developer/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://mailchimp.com/developer/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://mailchimp.com/developer/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://mailchimp.com/developer/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://mailchimp.com/developer/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://mailchimp.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://mailchimp.com/developer/developer"
+    }
+  ],
+  "name": "Mailchimp",
+  "search_backend": "tavily",
+  "slug": "mailchimp"
+}

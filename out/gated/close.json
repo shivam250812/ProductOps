@@ -1,0 +1,83 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "CRM and Sales",
+  "evidence": {
+    "access_quote": "No credit card required.",
+    "access_url": "https://close.com/pricing",
+    "api_style_quote": "REST API, webhooks, and MCP server.",
+    "api_style_url": "https://close.com/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Close connects to your favorite sales, marketing, and support tools. Out of the box.",
+    "auth_methods_url": "https://close.com/api",
+    "mcp_quote": "REST API, webhooks, and MCP server.",
+    "mcp_url": "https://close.com",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "gate": {
+    "access": {
+      "quote": "No credit card required.",
+      "reason": "",
+      "url": "https://close.com/pricing",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "REST API, webhooks, and MCP server.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://close.com/api",
+      "verdict": "FAIL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Close connects to your favorite sales, marketing, and support tools. Out of the box.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://close.com/api",
+      "verdict": "FAIL"
+    },
+    "mcp": {
+      "quote": "REST API, webhooks, and MCP server.",
+      "reason": "",
+      "url": "https://close.com",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "",
+      "reason": "value asserted with no evidence",
+      "url": "",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 3,
+    "PARTIAL": 0,
+    "PASS": 3
+  },
+  "mcp": "official",
+  "name": "Close",
+  "needs_human": [
+    "auth_methods",
+    "api_style",
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "Close is a CRM designed for sales teams, integrating calling, emailing, texting, and automation with an AI sales agent named Chloe.",
+  "slug": "close",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

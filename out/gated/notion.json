@@ -1,0 +1,83 @@
+{
+  "_ndocs": 2,
+  "access": "unknown",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "unknown",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "Productivity and Project Management",
+  "evidence": {
+    "access_quote": "If you’re not an admin in any of your workspaces, create a personal workspace for free or use a PAT where workspace policy allows it.",
+    "access_url": "https://developers.notion.com",
+    "api_style_quote": "The Notion API follows RESTful conventions when possible, with most operations performed via GET, POST, PATCH, and DELETE requests on page and database resources.",
+    "api_style_url": "https://developers.notion.com/reference",
+    "auth_extra_gate_quote": "Public connections must undergo a Notion security review before being listed on the Marketplace.",
+    "auth_extra_gate_url": "https://developers.notion.com",
+    "auth_methods_quote": "Notion supports three authentication models: Internal connections are scoped to a single workspace and use a static API token. Public connections use OAuth 2.0 for authentication. Personal access tokens (PATs) are user-scoped tokens for scripts, CLI workflows, Workers, and tools that should act as one Notion user.",
+    "auth_methods_url": "https://developers.notion.com",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Notion connections let you connect your workspace to external tools and automate workflows through code.",
+    "surface_breadth_url": "https://developers.notion.com"
+  },
+  "gate": {
+    "access": {
+      "quote": "If you’re not an admin in any of your workspaces, create a personal workspace for free or use a PAT where workspace policy allows it.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://developers.notion.com",
+      "verdict": "FAIL"
+    },
+    "api_style": {
+      "quote": "The Notion API follows RESTful conventions when possible, with most operations performed via GET, POST, PATCH, and DELETE requests on page and database resources.",
+      "reason": "",
+      "url": "https://developers.notion.com/reference",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "Public connections must undergo a Notion security review before being listed on the Marketplace.",
+      "reason": "10/11 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://developers.notion.com",
+      "verdict": "PARTIAL"
+    },
+    "auth_methods": {
+      "quote": "Notion supports three authentication models: Internal connections are scoped to a single workspace and use a static API token. Public connections use OAuth 2.0 for authentication. Personal access tokens (PATs) are user-scoped tokens for scripts, CLI workflows, Workers, and tools that should act as one Notion user.",
+      "reason": "30/30 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://developers.notion.com",
+      "verdict": "PARTIAL"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "Notion connections let you connect your workspace to external tools and automate workflows through code.",
+      "reason": "",
+      "url": "https://developers.notion.com",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 1,
+    "PARTIAL": 2,
+    "PASS": 3
+  },
+  "mcp": "none",
+  "name": "Notion",
+  "needs_human": [
+    "auth_methods",
+    "auth_extra_gate",
+    "access"
+  ],
+  "notes": "",
+  "one_liner": "Notion API allows integration with external tools using RESTful connections for automation and data management.",
+  "slug": "notion",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

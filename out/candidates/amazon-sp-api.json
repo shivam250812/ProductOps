@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developer-docs.amazon.com/sp-api/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developer-docs.amazon.com/sp-api/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developer-docs.amazon.com/sp-api/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developer-docs.amazon.com/sp-api/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developer-docs.amazon.com/sp-api/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer-docs.amazon.com/sp-api"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer-docs.amazon.com/sp-api/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer-docs.amazon.com/sp-api/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer-docs.amazon.com/sp-api/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer-docs.amazon.com/sp-api/developer"
+    }
+  ],
+  "name": "Amazon Selling Partner",
+  "search_backend": "tavily",
+  "slug": "amazon-sp-api"
+}

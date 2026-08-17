@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.devin.ai/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.devin.ai/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.devin.ai/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.devin.ai/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.devin.ai/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.devin.ai/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.devin.ai/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.devin.ai/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://docs.devin.ai"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://docs.devin.ai/docs"
+    }
+  ],
+  "name": "Devin",
+  "search_backend": "tavily",
+  "slug": "devin"
+}

@@ -1,0 +1,35 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "blocker": "",
+  "category": "Support and Helpdesk",
+  "evidence": {
+    "access_quote": "Gorgias offers a free trial, allowing developers to access the platform and its features without immediate payment.",
+    "access_url": "https://gorgias.com/pricing",
+    "api_style_quote": "One unified inbox across every channel, with live Shopify data and full customer context built into every conversation.",
+    "api_style_url": "https://gorgias.com",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Gorgias unifies AI and the inbox in a single platform, so agents and automation share context, resulting in faster, more accurate responses.",
+    "auth_methods_url": "https://gorgias.com",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Every feature based on how Shopify brands actually work.",
+    "surface_breadth_url": "https://gorgias.com"
+  },
+  "mcp": "unknown",
+  "name": "Gorgias",
+  "notes": "",
+  "one_liner": "Gorgias is a unified helpdesk and AI agent platform designed to enhance customer support and drive sales for ecommerce brands.",
+  "slug": "gorgias",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

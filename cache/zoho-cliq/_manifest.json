@@ -1,0 +1,80 @@
+{
+  "https://zoho.com/cliq": {
+    "bytes": 2434,
+    "fetched_at": "2026-08-17T12:49:53Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "fb368c1df34a42dc",
+    "status": 200
+  },
+  "https://zoho.com/cliq/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://zoho.com/cliq/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://zoho.com/cliq/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://zoho.com/cliq/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 403
+  },
+  "https://zoho.com/cliq/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://zoho.com/cliq/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://zoho.com/cliq/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://zoho.com/cliq/pricing": {
+    "bytes": 5085,
+    "fetched_at": "2026-08-17T12:49:53Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "d5b72faef0ee5c62",
+    "status": 200
+  },
+  "https://zoho.com/cliq/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

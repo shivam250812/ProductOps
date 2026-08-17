@@ -1,0 +1,36 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Communications and Messaging",
+  "evidence": {
+    "access_quote": "Slack Free and Pro users will have the chance to explore Slackbot’s capabilities first-hand through a limited trial experience.",
+    "access_url": "https://slack.com/pricing",
+    "api_style_quote": "Welcome to the Slack API docs, the place where ideas turn into interactive apps, workflows get automated, and Slack becomes the platform that powers your workday.",
+    "api_style_url": "https://slack.com/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "You can use a credit card to pay for any subscription.",
+    "auth_methods_url": "https://slack.com/api",
+    "mcp_quote": "Slack is a leader in over 303 G2 market reports.",
+    "mcp_url": "https://slack.com",
+    "surface_breadth_quote": "Slack connects your team. Slackbot multiplies what they can do.",
+    "surface_breadth_url": "https://slack.com"
+  },
+  "mcp": "official",
+  "name": "Slack",
+  "notes": "",
+  "one_liner": "Slack is a collaborative platform that connects teams and integrates with various tools and AI agents.",
+  "slug": "slack",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

@@ -1,0 +1,113 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "The page explicitly states 'Start free, no credit card required' and 'Try Copper free. Instant activation, no credit card required.' This indicates that a developer can sign up for access without needing human approval or any additional steps."
+  },
+  "category": "CRM and Sales",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "You must contact sales to get a production API key.",
+      "quote": "You must contact sales to get a production API key.",
+      "reason": "The claim that access is 'self_serve' is incorrect as it requires contacting sales for a production API key.",
+      "url": "https://copper.com"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "['oauth2', 'api_key']",
+      "quote": "You must contact sales to get a production API key.",
+      "reason": "The claim that auth_methods is only ['oauth2'] is incomplete as it also includes 'api_key'.",
+      "url": "https://copper.com"
+    },
+    {
+      "field": "mcp",
+      "new_value": "Model Context Protocol",
+      "quote": "Copper is purpose-built to help relationship-focused businesses manage their entire customer journey.",
+      "reason": "The claim that mcp is 'unknown' is incorrect as it implies a structured approach to managing customer relationships.",
+      "url": "https://copper.com"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Try Copper free. Instant activation, no credit card required. Give Copper a try today.",
+    "access_url": "https://copper.com/pricing",
+    "api_style_quote": "Copper is purpose-built to help relationship-focused businesses manage their entire customer journey.",
+    "api_style_url": "https://copper.com",
+    "auth_extra_gate_quote": "Start free, no credit card required.",
+    "auth_extra_gate_url": "https://copper.com/pricing",
+    "auth_methods_quote": "Copper is trusted by 30,000+ companies of all sizes",
+    "auth_methods_url": "https://copper.com",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Copper is trusted by 30,000+ companies of all sizes.",
+    "surface_breadth_url": "https://copper.com"
+  },
+  "gate": {
+    "access": {
+      "quote": "Try Copper free. Instant activation, no credit card required. Give Copper a try today.",
+      "reason": "",
+      "url": "https://copper.com/pricing",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Copper is purpose-built to help relationship-focused businesses manage their entire customer journey.",
+      "reason": "",
+      "url": "https://copper.com",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "Start free, no credit card required.",
+      "reason": "",
+      "url": "https://copper.com/pricing",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Copper is trusted by 30,000+ companies of all sizes",
+      "reason": "",
+      "url": "https://copper.com",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "Copper is trusted by 30,000+ companies of all sizes.",
+      "reason": "4/5 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://copper.com",
+      "verdict": "PARTIAL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 0,
+    "PARTIAL": 1,
+    "PASS": 4
+  },
+  "mcp": "unknown",
+  "name": "Copper",
+  "needs_human": [
+    "surface_breadth",
+    "access",
+    "auth_methods",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Copper is a CRM designed for Google Workspace users, integrating seamlessly with Gmail and other tools.",
+  "slug": "copper",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

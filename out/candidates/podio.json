@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://podio.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://podio.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://podio.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://podio.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://podio.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://podio.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://podio.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://podio.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://podio.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://podio.com"
+    }
+  ],
+  "name": "Podio",
+  "search_backend": "tavily",
+  "slug": "podio"
+}

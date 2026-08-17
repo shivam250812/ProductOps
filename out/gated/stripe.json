@@ -1,0 +1,81 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Finance and Fintech",
+  "evidence": {
+    "access_quote": "You can use the Stripe API in [sandboxes](https://stripe.com/sandboxes) without affecting your live data or interacting with banking networks.",
+    "access_url": "https://stripe.com/docs/api",
+    "api_style_quote": "The Stripe API is organized around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer).",
+    "api_style_url": "https://stripe.com/docs/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "The Stripe API uses [API keys](https://stripe.com/keys) to authenticate requests.",
+    "auth_methods_url": "https://stripe.com/docs/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "gate": {
+    "access": {
+      "quote": "You can use the Stripe API in [sandboxes](https://stripe.com/sandboxes) without affecting your live data or interacting with banking networks.",
+      "reason": "",
+      "url": "https://stripe.com/docs/api",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "The Stripe API is organized around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer).",
+      "reason": "",
+      "url": "https://stripe.com/docs/api",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "The Stripe API uses [API keys](https://stripe.com/keys) to authenticate requests.",
+      "reason": "",
+      "url": "https://stripe.com/docs/api",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "",
+      "reason": "value asserted with no evidence",
+      "url": "",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 1,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "none",
+  "name": "Stripe",
+  "needs_human": [
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "Stripe provides a REST API for payment processing and financial transactions.",
+  "slug": "stripe",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

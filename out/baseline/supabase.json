@@ -1,0 +1,36 @@
+{
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "graphql"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "none"
+  ],
+  "blocker": "",
+  "category": "Developer, Infra and Data platforms",
+  "evidence": {
+    "access_quote": "",
+    "access_url": "",
+    "api_style_quote": "",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "",
+    "auth_methods_url": "",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "official",
+  "name": "Supabase",
+  "notes": "Supabase is widely recognized in the developer community as a robust backend solution.",
+  "one_liner": "Supabase is an open-source Firebase alternative that provides a backend as a service with a PostgreSQL database.",
+  "slug": "supabase",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

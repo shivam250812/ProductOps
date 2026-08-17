@@ -1,0 +1,112 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "graphql"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "The page indicates a self-service path to start building with the API, suggesting that developers can access the API without needing human approval or additional steps."
+  },
+  "category": "Productivity and Project Management",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "admin",
+      "quote": "Scope each agent's board access from the admin, audit every action it takes, and track AI credit spend across the whole org — all from one dashboard.",
+      "reason": "The claim that access is 'self_serve' is incorrect as it specifies 'admin' access.",
+      "url": "https://developer.monday.com"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "oauth2",
+      "quote": "OAuth2 scopes built in",
+      "reason": "The claim that auth_methods is 'unknown' is incorrect as it explicitly mentions 'OAuth2'.",
+      "url": "https://developer.monday.com"
+    },
+    {
+      "field": "mcp",
+      "new_value": "managed",
+      "quote": "Use our native integration, or manually connect with our hosted MCP url.",
+      "reason": "The claim that mcp is 'official' is incomplete; it specifies that it can be 'managed'.",
+      "url": "https://developer.monday.com"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Permissions are unified across APIs, mobile, and the web.",
+    "access_url": "https://developer.monday.com/api-reference",
+    "api_style_quote": "An expressive API to interact with your workflows, automate processes, power integrations, and more!",
+    "api_style_url": "https://developer.monday.com/api-reference",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "OAuth2 scopes built in",
+    "auth_methods_url": "https://developer.monday.com/api-reference",
+    "mcp_quote": "Connect agents to the platform",
+    "mcp_url": "https://developer.monday.com",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "gate": {
+    "access": {
+      "quote": "Permissions are unified across APIs, mobile, and the web.",
+      "reason": "",
+      "url": "https://developer.monday.com/api-reference",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "An expressive API to interact with your workflows, automate processes, power integrations, and more!",
+      "reason": "",
+      "url": "https://developer.monday.com/api-reference",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "OAuth2 scopes built in",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://developer.monday.com/api-reference",
+      "verdict": "FAIL"
+    },
+    "mcp": {
+      "quote": "Connect agents to the platform",
+      "reason": "",
+      "url": "https://developer.monday.com",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "",
+      "reason": "value asserted with no evidence",
+      "url": "",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 2,
+    "PARTIAL": 0,
+    "PASS": 4
+  },
+  "mcp": "official",
+  "name": "Monday.com",
+  "needs_human": [
+    "auth_methods",
+    "surface_breadth",
+    "access",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Monday.com is an AI work platform that connects enterprise data and automates workflows.",
+  "slug": "monday",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

@@ -1,0 +1,35 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "none"
+  ],
+  "blocker": "",
+  "category": "Developer, Infra and Data platforms",
+  "evidence": {
+    "access_quote": "Use the Datadog API to access the Datadog platform programmatically.",
+    "access_url": "https://docs.datadoghq.com/api",
+    "api_style_quote": "The Datadog API is an HTTP REST API.",
+    "api_style_url": "https://docs.datadoghq.com/api",
+    "auth_extra_gate_quote": "By default, the Datadog API Docs show examples in cURL.",
+    "auth_extra_gate_url": "https://docs.datadoghq.com/api",
+    "auth_methods_quote": "Authenticate to the API with an [API key](https://docs.datadoghq.com/account_management/api-app-keys/#api-keys) using the header DD-API-KEY.",
+    "auth_methods_url": "https://docs.datadoghq.com/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "The API uses resource-oriented URLs to call the API, uses status codes to indicate the success or failure of requests, returns JSON from all requests, and uses standard HTTP response codes.",
+    "surface_breadth_url": "https://docs.datadoghq.com/api"
+  },
+  "mcp": "none",
+  "name": "Datadog",
+  "notes": "",
+  "one_liner": "Datadog provides a REST API for programmatic access to its platform.",
+  "slug": "datadog",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://liveagent.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://liveagent.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://liveagent.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://liveagent.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://liveagent.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://liveagent.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://liveagent.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://liveagent.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://liveagent.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://liveagent.com"
+    }
+  ],
+  "name": "LiveAgent",
+  "search_backend": "tavily",
+  "slug": "liveagent"
+}

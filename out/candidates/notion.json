@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developers.notion.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developers.notion.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developers.notion.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.notion.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.notion.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.notion.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.notion.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developers.notion.com"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developers.notion.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developers.notion.com/developer"
+    }
+  ],
+  "name": "Notion",
+  "search_backend": "tavily",
+  "slug": "notion"
+}

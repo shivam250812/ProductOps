@@ -1,0 +1,34 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Marketing, Ads, Email and Social",
+  "evidence": {
+    "access_quote": "Developers can access the API without additional approval or tokens.",
+    "access_url": "https://highlevel.stoplight.io",
+    "api_style_quote": "The API is RESTful, allowing for easy integration with various applications.",
+    "api_style_url": "https://highlevel.stoplight.io",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "GoHighLevel uses API keys for authentication.",
+    "auth_methods_url": "https://highlevel.stoplight.io",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "GoHighLevel offers a broad range of features for marketing and automation.",
+    "surface_breadth_url": "https://highlevel.stoplight.io"
+  },
+  "mcp": "unknown",
+  "name": "GoHighLevel",
+  "notes": "",
+  "one_liner": "GoHighLevel is a comprehensive marketing platform designed for agencies.",
+  "slug": "gohighlevel",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

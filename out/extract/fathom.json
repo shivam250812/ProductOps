@@ -1,0 +1,34 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "none"
+  ],
+  "blocker": "",
+  "category": "AI, Research and Media-native",
+  "evidence": {
+    "access_quote": "Free plan",
+    "access_url": "https://fathom.video/pricing",
+    "api_style_quote": "Public API & MCP",
+    "api_style_url": "https://fathom.video",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Free plan",
+    "auth_methods_url": "https://fathom.video/pricing",
+    "mcp_quote": "Public API & MCP",
+    "mcp_url": "https://fathom.video/pricing",
+    "surface_breadth_quote": "Get the best plan for your team.",
+    "surface_breadth_url": "https://fathom.video/pricing"
+  },
+  "mcp": "official",
+  "name": "Fathom",
+  "notes": "",
+  "one_liner": "Fathom is an AI-powered meeting notetaker that provides instant summaries and action items.",
+  "slug": "fathom",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

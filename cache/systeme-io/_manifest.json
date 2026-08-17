@@ -1,0 +1,80 @@
+{
+  "https://systeme.io": {
+    "bytes": 887,
+    "fetched_at": "2026-08-17T12:50:16Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "90a93774c2aaa0bb",
+    "status": 200
+  },
+  "https://systeme.io/api": {
+    "bytes": 197,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "firecrawl",
+    "key": "",
+    "status": 200
+  },
+  "https://systeme.io/api-reference": {
+    "bytes": 197,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "firecrawl",
+    "key": "",
+    "status": 200
+  },
+  "https://systeme.io/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://systeme.io/developers": {
+    "bytes": 197,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "firecrawl",
+    "key": "",
+    "status": 200
+  },
+  "https://systeme.io/docs": {
+    "bytes": 197,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "firecrawl",
+    "key": "",
+    "status": 200
+  },
+  "https://systeme.io/docs/api": {
+    "bytes": 197,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "firecrawl",
+    "key": "",
+    "status": 200
+  },
+  "https://systeme.io/docs/authentication": {
+    "bytes": 197,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "firecrawl",
+    "key": "",
+    "status": 200
+  },
+  "https://systeme.io/pricing": {
+    "bytes": 6296,
+    "fetched_at": "2026-08-17T12:50:16Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "01b399955dc9b0b8",
+    "status": 200
+  },
+  "https://systeme.io/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

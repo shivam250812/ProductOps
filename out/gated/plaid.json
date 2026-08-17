@@ -1,0 +1,82 @@
+{
+  "_ndocs": 2,
+  "access": "unknown",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Finance and Fintech",
+  "evidence": {
+    "access_quote": "To gain access to the Plaid API, create an account on the Plaid Dashboard.",
+    "access_url": "https://plaid.com/docs/api",
+    "api_style_quote": "The Plaid API is JSON over HTTP.",
+    "api_style_url": "https://plaid.com/docs/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Almost all Plaid API endpoints require a client_id and secret.",
+    "auth_methods_url": "https://plaid.com/docs/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "gate": {
+    "access": {
+      "quote": "To gain access to the Plaid API, create an account on the Plaid Dashboard.",
+      "reason": "8/8 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://plaid.com/docs/api",
+      "verdict": "PARTIAL"
+    },
+    "api_style": {
+      "quote": "The Plaid API is JSON over HTTP.",
+      "reason": "",
+      "url": "https://plaid.com/docs/api",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Almost all Plaid API endpoints require a client_id and secret.",
+      "reason": "",
+      "url": "https://plaid.com/docs/api",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "",
+      "reason": "value asserted with no evidence",
+      "url": "",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 1,
+    "PARTIAL": 1,
+    "PASS": 4
+  },
+  "mcp": "none",
+  "name": "Plaid",
+  "needs_human": [
+    "access",
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "Plaid provides a suite of APIs for financial data aggregation and account linking.",
+  "slug": "plaid",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

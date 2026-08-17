@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://reducto.ai/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://reducto.ai/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://reducto.ai/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://reducto.ai/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://reducto.ai/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://reducto.ai/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://reducto.ai/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://reducto.ai/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://reducto.ai/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://reducto.ai"
+    }
+  ],
+  "name": "Reducto",
+  "search_backend": "tavily",
+  "slug": "reducto"
+}

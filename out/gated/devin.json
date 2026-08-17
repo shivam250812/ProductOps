@@ -1,0 +1,84 @@
+{
+  "_ndocs": 2,
+  "access": "unknown",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "none"
+  ],
+  "blocker": "",
+  "category": "AI, Research and Media-native",
+  "evidence": {
+    "access_quote": "To access Devin, sign up at app.devin.ai. Individual and Teams plans are available.",
+    "access_url": "https://docs.devin.ai",
+    "api_style_quote": "The API is organized into two scopes: Organization API and Enterprise API.",
+    "api_style_url": "https://docs.devin.ai/api-reference",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Both scopes use service user credentials (cog_ prefix).",
+    "auth_methods_url": "https://docs.devin.ai/api-reference",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Here are the types of tasks where Devin excels: Tackling many tasks in parallel, before they end up in your backlog.",
+    "surface_breadth_url": "https://docs.devin.ai"
+  },
+  "gate": {
+    "access": {
+      "quote": "To access Devin, sign up at app.devin.ai. Individual and Teams plans are available.",
+      "reason": "7/8 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://docs.devin.ai",
+      "verdict": "PARTIAL"
+    },
+    "api_style": {
+      "quote": "The API is organized into two scopes: Organization API and Enterprise API.",
+      "reason": "6/6 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://docs.devin.ai/api-reference",
+      "verdict": "PARTIAL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Both scopes use service user credentials (cog_ prefix).",
+      "reason": "",
+      "url": "https://docs.devin.ai/api-reference",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "Here are the types of tasks where Devin excels: Tackling many tasks in parallel, before they end up in your backlog.",
+      "reason": "13/14 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://docs.devin.ai",
+      "verdict": "PARTIAL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 0,
+    "PARTIAL": 3,
+    "PASS": 2
+  },
+  "mcp": "unknown",
+  "name": "Devin",
+  "needs_human": [
+    "access",
+    "api_style",
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "Devin is an AI tool designed for parallel task management, code support, and integration building.",
+  "slug": "devin",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

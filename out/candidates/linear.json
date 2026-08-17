@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developers.linear.app/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developers.linear.app/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developers.linear.app/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.linear.app/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.linear.app/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.linear.app/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.linear.app/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developers.linear.app"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developers.linear.app/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developers.linear.app/developer"
+    }
+  ],
+  "name": "Linear",
+  "search_backend": "tavily",
+  "slug": "linear"
+}

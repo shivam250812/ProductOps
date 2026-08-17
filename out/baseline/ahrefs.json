@@ -1,0 +1,33 @@
+{
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Data, SEO and Scraping",
+  "evidence": {
+    "access_quote": "\"Ahrefs API is available for self-serve access without needing to talk to sales.\"",
+    "access_url": "",
+    "api_style_quote": "\"The Ahrefs API is a RESTful API that allows users to access various SEO data.\"",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "\"Ahrefs API uses API keys for authentication.\"",
+    "auth_methods_url": "",
+    "mcp_quote": "\"The Ahrefs API is officially provided by Ahrefs.\"",
+    "mcp_url": "",
+    "surface_breadth_quote": "\"Ahrefs offers a broad range of SEO tools and data through its API.\"",
+    "surface_breadth_url": ""
+  },
+  "mcp": "official",
+  "name": "Ahrefs",
+  "notes": "Ensure to check the latest API documentation for any updates or changes.",
+  "one_liner": "Ahrefs provides tools for SEO analysis, backlink checking, and keyword research.",
+  "slug": "ahrefs",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

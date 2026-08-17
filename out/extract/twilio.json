@@ -1,0 +1,35 @@
+{
+  "_ndocs": 5,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "blocker": "",
+  "category": "Communications and Messaging",
+  "evidence": {
+    "access_quote": "Build now, buy later\nSign up and start building amazing customer experiences today. No credit card required to start and you only pay for what you use.",
+    "access_url": "https://twilio.com/pricing",
+    "api_style_quote": "Twilio APIs give you flexibility, global reach, and reliable deliverability to connect with customers anywhere.",
+    "api_style_url": "https://twilio.com/api",
+    "auth_extra_gate_quote": "Sign up for a free trial—no credit card required",
+    "auth_extra_gate_url": "https://twilio.com/pricing",
+    "auth_methods_quote": "Twilio APIs give you flexibility, global reach, and reliable deliverability to connect with customers anywhere.",
+    "auth_methods_url": "https://twilio.com/docs",
+    "mcp_quote": "Twilio was named a Leader in the 2026 Gartner® Magic Quadrant™ for CPaaS1",
+    "mcp_url": "https://twilio.com",
+    "surface_breadth_quote": "Your toolkit is expanding. Discover a new generation of building blocks designed to orchestrate context-rich conversations across channels, for humans and AI agents.",
+    "surface_breadth_url": "https://twilio.com"
+  },
+  "mcp": "official",
+  "name": "Twilio",
+  "notes": "",
+  "one_liner": "Twilio provides APIs for communications and messaging across various channels including SMS, voice, and email.",
+  "slug": "twilio",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

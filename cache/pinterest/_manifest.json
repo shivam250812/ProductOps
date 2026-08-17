@@ -1,0 +1,74 @@
+{
+  "https://developers.pinterest.com": {
+    "bytes": 1169,
+    "fetched_at": "2026-08-17T12:50:15Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "dc2d058a4a27f11c",
+    "status": 200
+  },
+  "https://developers.pinterest.com/api": {
+    "bytes": 1169,
+    "fetched_at": "2026-08-17T12:50:14Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "0d4073fc5d89ab8c",
+    "status": 200
+  },
+  "https://developers.pinterest.com/api-reference": {
+    "bytes": 1169,
+    "fetched_at": "2026-08-17T12:50:12Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "cac1b8ca79879fe2",
+    "status": 200
+  },
+  "https://developers.pinterest.com/developer": {
+    "bytes": 1169,
+    "fetched_at": "2026-08-17T12:50:16Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "f6a0c3d72ba97d34",
+    "status": 200
+  },
+  "https://developers.pinterest.com/developers": {
+    "bytes": 1169,
+    "fetched_at": "2026-08-17T12:50:16Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "03df6e7fb4bb35d1",
+    "status": 200
+  },
+  "https://developers.pinterest.com/docs": {
+    "bytes": 94,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://developers.pinterest.com/docs/api": {
+    "bytes": 94,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://developers.pinterest.com/docs/authentication": {
+    "bytes": 2739,
+    "fetched_at": "2026-08-17T12:50:11Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "f43c47ff5de45d5b",
+    "status": 200
+  },
+  "https://developers.pinterest.com/pricing": {
+    "bytes": 1169,
+    "fetched_at": "2026-08-17T12:50:15Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "6521f74313af8462",
+    "status": 200
+  },
+  "https://developers.pinterest.com/reference": {
+    "bytes": 1169,
+    "fetched_at": "2026-08-17T12:50:15Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "3737e686d3e163f8",
+    "status": 200
+  }
+}

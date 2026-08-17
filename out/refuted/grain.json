@@ -1,0 +1,106 @@
+{
+  "_ndocs": 2,
+  "access": "unknown",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "none"
+  ],
+  "blocker": "",
+  "category": "AI, Research and Media-native",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "Free viewer seats can view and collaborate on any meeting shared with them, access AI meeting notes, and use all non-recording features on your plan — but cannot record, upload, or import meetings.",
+      "quote": "Free viewer seats can view and collaborate on any meeting shared with them, access AI meeting notes, and use all non-recording features on your plan — but cannot record, upload, or import meetings.",
+      "reason": "The claim that access is 'unknown' is incorrect; the text specifies that Free viewer seats have access to certain features.",
+      "url": "https://grain.com/pricing"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "User authentication uses Google, Microsoft, or SSO. We support SAML for enterprise clients.",
+      "quote": "User authentication uses Google, Microsoft, or SSO. We support SAML for enterprise clients.",
+      "reason": "The claim that auth_methods is ['none'] is incorrect; the text specifies multiple authentication methods.",
+      "url": "https://grain.com/pricing"
+    },
+    {
+      "field": "mcp",
+      "new_value": "Grain holds SOC 2 Type II.",
+      "quote": "Grain holds SOC 2 Type II.",
+      "reason": "The claim that mcp is 'unknown' is incorrect; the text specifies that Grain holds SOC 2 Type II.",
+      "url": "https://grain.com/pricing"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Grain is free to use, simple to set up, and cost-effective for your entire company.",
+    "access_url": "https://grain.com/pricing",
+    "api_style_quote": "Grain captures and enriches your meetings, then delivers them to Claude, ChatGPT, or any AI tool so your agents can do the work.",
+    "api_style_url": "https://grain.com",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Grain has everything you need and nothing you don't, without required annual contracts.",
+    "auth_methods_url": "https://grain.com/pricing",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Top teams use Grain to power their AI",
+    "surface_breadth_url": "https://grain.com"
+  },
+  "gate": {
+    "access": {
+      "quote": "Grain is free to use, simple to set up, and cost-effective for your entire company.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://grain.com/pricing",
+      "verdict": "FAIL"
+    },
+    "api_style": {
+      "quote": "Grain captures and enriches your meetings, then delivers them to Claude, ChatGPT, or any AI tool so your agents can do the work.",
+      "reason": "",
+      "url": "https://grain.com",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Grain has everything you need and nothing you don't, without required annual contracts.",
+      "reason": "",
+      "url": "https://grain.com/pricing",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "Top teams use Grain to power their AI",
+      "reason": "",
+      "url": "https://grain.com",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 1,
+    "PARTIAL": 0,
+    "PASS": 4
+  },
+  "mcp": "unknown",
+  "name": "Grain",
+  "needs_human": [
+    "access",
+    "auth_methods",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Grain is an AI notetaker that captures and enriches meetings for teams and agents.",
+  "slug": "grain",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

@@ -1,0 +1,36 @@
+{
+  "access": "trial_only",
+  "api_style": [
+    "rest",
+    "unknown"
+  ],
+  "auth_extra_gate": "app_review",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "Marketing, Ads, Email and Social",
+  "evidence": {
+    "access_quote": "",
+    "access_url": "",
+    "api_style_quote": "",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "",
+    "auth_methods_url": "",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "official",
+  "name": "LinkedIn Ads",
+  "notes": "Ensure to verify the latest API documentation for any updates or changes.",
+  "one_liner": "LinkedIn Ads provides tools for businesses to create and manage advertising campaigns on the LinkedIn platform.",
+  "slug": "linkedin-ads",
+  "surface_breadth": "medium",
+  "verdict": "buildable"
+}

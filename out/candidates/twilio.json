@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://twilio.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://twilio.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://twilio.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://twilio.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://twilio.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://twilio.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://twilio.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://twilio.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://twilio.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://twilio.com"
+    }
+  ],
+  "name": "Twilio",
+  "search_backend": "tavily",
+  "slug": "twilio"
+}

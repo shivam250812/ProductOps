@@ -1,0 +1,121 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "unknown",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "The API can be accessed via self-service installation methods such as npm, Docker, or local installation without requiring human approval or a sales call."
+  },
+  "category": "AI, Research and Media-native",
+  "disputes": [
+    {
+      "field": "api_style",
+      "new_value": "none",
+      "quote": "expect api_style=none",
+      "reason": "The claim that api_style is 'unknown' is incorrect; the documentation explicitly states that the expected api_style is 'none'.",
+      "url": "https://github.com/mermaid-js/mermaid-cli"
+    },
+    {
+      "field": "access",
+      "new_value": "none",
+      "quote": "OSS CLI, not a hosted API",
+      "reason": "The claim that access is 'self_serve' is misleading; the documentation indicates that it is an OSS CLI and not a hosted API, implying no self-serve access.",
+      "url": "https://github.com/mermaid-js/mermaid-cli"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "none",
+      "quote": "OSS CLI, not a hosted API",
+      "reason": "The claim that auth_methods is 'unknown' is incorrect; the documentation indicates that it is an OSS CLI, which implies there are no authentication methods required.",
+      "url": "https://github.com/mermaid-js/mermaid-cli"
+    },
+    {
+      "field": "mcp",
+      "new_value": "none",
+      "quote": "OSS CLI, not a hosted API",
+      "reason": "The claim that mcp is 'unknown' is incorrect; the documentation indicates that it is an OSS CLI, which implies there is no Model Context Protocol.",
+      "url": "https://github.com/mermaid-js/mermaid-cli"
+    }
+  ],
+  "evidence": {
+    "access_quote": "This is a command-line interface (CLI) for [mermaid](https://mermaid.js.org/). It takes a mermaid definition file as input and generates an SVG/PNG/PDF file as output.",
+    "access_url": "https://github.com/mermaid-js/mermaid-cli",
+    "api_style_quote": "none",
+    "api_style_url": "https://github.com/mermaid-js/mermaid-cli",
+    "auth_extra_gate_quote": "none",
+    "auth_extra_gate_url": "https://github.com/mermaid-js/mermaid-cli",
+    "auth_methods_quote": "none",
+    "auth_methods_url": "https://github.com/mermaid-js/mermaid-cli",
+    "mcp_quote": "none",
+    "mcp_url": "https://github.com/mermaid-js/mermaid-cli",
+    "surface_breadth_quote": "none",
+    "surface_breadth_url": "https://github.com/mermaid-js/mermaid-cli"
+  },
+  "gate": {
+    "access": {
+      "quote": "This is a command-line interface (CLI) for [mermaid](https://mermaid.js.org/). It takes a mermaid definition file as input and generates an SVG/PNG/PDF file as output.",
+      "reason": "",
+      "url": "https://github.com/mermaid-js/mermaid-cli",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "none",
+      "reason": "quote too short to be meaningful (4 chars)",
+      "url": "https://github.com/mermaid-js/mermaid-cli",
+      "verdict": "FAIL"
+    },
+    "auth_extra_gate": {
+      "quote": "none",
+      "reason": "quote too short to be meaningful (4 chars)",
+      "url": "https://github.com/mermaid-js/mermaid-cli",
+      "verdict": "FAIL"
+    },
+    "auth_methods": {
+      "quote": "none",
+      "reason": "quote too short to be meaningful (4 chars)",
+      "url": "https://github.com/mermaid-js/mermaid-cli",
+      "verdict": "FAIL"
+    },
+    "mcp": {
+      "quote": "none",
+      "reason": "quote too short to be meaningful (4 chars)",
+      "url": "https://github.com/mermaid-js/mermaid-cli",
+      "verdict": "FAIL"
+    },
+    "surface_breadth": {
+      "quote": "none",
+      "reason": "quote too short to be meaningful (4 chars)",
+      "url": "https://github.com/mermaid-js/mermaid-cli",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 5,
+    "PARTIAL": 0,
+    "PASS": 1
+  },
+  "mcp": "unknown",
+  "name": "Mermaid CLI",
+  "needs_human": [
+    "auth_methods",
+    "auth_extra_gate",
+    "api_style",
+    "surface_breadth",
+    "mcp",
+    "access"
+  ],
+  "notes": "",
+  "one_liner": "Command-line interface for generating diagrams from Mermaid definitions.",
+  "slug": "mermaid-cli",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

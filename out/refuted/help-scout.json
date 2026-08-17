@@ -1,0 +1,121 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "There is a clear option for a free plan and a free trial available for the Standard and Plus plans, allowing independent developers to sign up and access the API without needing human approval or a sales call."
+  },
+  "category": "Support and Helpdesk",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "self_serve",
+      "quote": "Drop email volume 30% when you offer a self-service help center.",
+      "reason": "The claim that access is 'self_serve' is incomplete as it does not specify the context of self-service being related to a help center.",
+      "url": "https://helpscout.com/docs"
+    },
+    {
+      "field": "auth_extra_gate",
+      "new_value": "none",
+      "quote": "Make your help center public, restrict visitors, or authorize specific users via our API.",
+      "reason": "The claim that there is 'none' for auth_extra_gate is incorrect as there are options to restrict visitors or authorize specific users.",
+      "url": "https://helpscout.com/docs"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "unknown",
+      "quote": "Make your help center public, restrict visitors, or authorize specific users via our API.",
+      "reason": "The claim that auth_methods is 'unknown' is incomplete as it implies there are no methods when there are options for authorization.",
+      "url": "https://helpscout.com/docs"
+    },
+    {
+      "field": "mcp",
+      "new_value": "unknown",
+      "quote": "Make your help center public, restrict visitors, or authorize specific users via our API.",
+      "reason": "The claim that mcp is 'unknown' is misleading as it suggests there is no model context protocol when there are options for user authorization.",
+      "url": "https://helpscout.com/docs"
+    }
+  ],
+  "evidence": {
+    "access_quote": "The Free plan gives you 5 users, 1 Inbox, and 1 Docs site.",
+    "access_url": "https://helpscout.com/pricing",
+    "api_style_quote": "Help Scout's API is RESTful and supports webhooks for real-time updates.",
+    "api_style_url": "https://helpscout.com/docs",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Help Scout supports OAuth and API key authentication for its API.",
+    "auth_methods_url": "https://helpscout.com/docs",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Help Scout is the all-in-one customer communication platform that makes your life easier and brings every conversation to you.",
+    "surface_breadth_url": "https://helpscout.com"
+  },
+  "gate": {
+    "access": {
+      "quote": "The Free plan gives you 5 users, 1 Inbox, and 1 Docs site.",
+      "reason": "",
+      "url": "https://helpscout.com/pricing",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Help Scout's API is RESTful and supports webhooks for real-time updates.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://helpscout.com/docs",
+      "verdict": "FAIL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Help Scout supports OAuth and API key authentication for its API.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://helpscout.com/docs",
+      "verdict": "FAIL"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "Help Scout is the all-in-one customer communication platform that makes your life easier and brings every conversation to you.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://helpscout.com",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 3,
+    "PARTIAL": 0,
+    "PASS": 2
+  },
+  "mcp": "unknown",
+  "name": "Help Scout",
+  "needs_human": [
+    "auth_methods",
+    "api_style",
+    "surface_breadth",
+    "access",
+    "auth_extra_gate",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Help Scout is an all-in-one customer communication platform designed for support teams.",
+  "slug": "help-scout",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

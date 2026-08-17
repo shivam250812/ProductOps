@@ -1,0 +1,79 @@
+{
+  "https://cloud.google.com/gemini": {
+    "bytes": 5750,
+    "fetched_at": "2026-08-17T12:51:50Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "6f043c66edb16707",
+    "status": 200
+  },
+  "https://cloud.google.com/gemini/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://cloud.google.com/gemini/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://cloud.google.com/gemini/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://cloud.google.com/gemini/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://cloud.google.com/gemini/docs": {
+    "bytes": 5095,
+    "fetched_at": "2026-08-17T12:51:47Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "a911072aa68d7f71",
+    "status": 200
+  },
+  "https://cloud.google.com/gemini/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://cloud.google.com/gemini/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://cloud.google.com/gemini/pricing": {
+    "bytes": 8335,
+    "fetched_at": "2026-08-17T12:51:50Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "607f19b8d5befee7",
+    "status": 200
+  },
+  "https://cloud.google.com/gemini/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "none"
+  ],
+  "blocker": "",
+  "category": "Support and Helpdesk",
+  "evidence": {
+    "access_quote": "Pylon lets humans and agents collaborate on customer work —investigating, resolving, and acting on every signal.",
+    "access_url": "https://usepylon.com/pricing",
+    "api_style_quote": "Build support, account, and product intelligence across conversations, CRM, product usage, logs, and code, then make it available via MCP to your agents and team.",
+    "api_style_url": "https://usepylon.com",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "",
+    "auth_methods_url": "",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Trusted by 1,500+ B2B customers globally",
+    "surface_breadth_url": "https://usepylon.com"
+  },
+  "mcp": "unknown",
+  "name": "Pylon",
+  "notes": "This is for Pylon at usepylon.com, not pylon.com.",
+  "one_liner": "Pylon is a B2B support platform that enables collaboration between humans and AI agents for customer service.",
+  "slug": "pylon",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

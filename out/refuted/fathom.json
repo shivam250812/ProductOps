@@ -1,0 +1,130 @@
+{
+  "_ndocs": 2,
+  "access": "unknown",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "AI, Research and Media-native",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "Paid plans have unlimited lookback for \"my calls\"; team calls lookback window depends on plan tier.",
+      "quote": "Paid plans have unlimited lookback for \"my calls\"; team calls lookback window depends on plan tier.",
+      "reason": "The claim that access is 'unknown' is incorrect as the text specifies access details for paid plans.",
+      "url": "https://fathom.video/pricing"
+    },
+    {
+      "field": "api_style",
+      "new_value": "Public API & MCP",
+      "quote": "Public API & MCP",
+      "reason": "The claim that api_style is 'unknown' is incorrect as the text explicitly mentions a Public API.",
+      "url": "https://fathom.video/pricing"
+    },
+    {
+      "field": "auth_extra_gate",
+      "new_value": "Custom contracts & red-line support",
+      "quote": "Custom contracts & red-line support",
+      "reason": "The claim that auth_extra_gate is 'none' is incorrect as the text mentions custom contracts.",
+      "url": "https://fathom.video/pricing"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "Single sign-on integration",
+      "quote": "Single sign-on integration",
+      "reason": "The claim that auth_methods is 'unknown' is incorrect as the text specifies single sign-on integration.",
+      "url": "https://fathom.video/pricing"
+    },
+    {
+      "field": "mcp",
+      "new_value": "Public API & MCP",
+      "quote": "Public API & MCP",
+      "reason": "The claim that mcp is 'official' is incomplete as the text mentions MCP in the context of the public API.",
+      "url": "https://fathom.video/pricing"
+    },
+    {
+      "field": "surface_breadth",
+      "new_value": "Advanced call summaries, including custom summaries*",
+      "quote": "Advanced call summaries, including custom summaries*",
+      "reason": "The claim that surface_breadth is 'broad' is incomplete as the text specifies advanced features.",
+      "url": "https://fathom.video/pricing"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Free plan",
+    "access_url": "https://fathom.video/pricing",
+    "api_style_quote": "Public API & MCP",
+    "api_style_url": "https://fathom.video",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Free plan",
+    "auth_methods_url": "https://fathom.video/pricing",
+    "mcp_quote": "Public API & MCP",
+    "mcp_url": "https://fathom.video/pricing",
+    "surface_breadth_quote": "Get the best plan for your team.",
+    "surface_breadth_url": "https://fathom.video/pricing"
+  },
+  "gate": {
+    "access": {
+      "quote": "Free plan",
+      "reason": "quote too short to be meaningful (9 chars)",
+      "url": "https://fathom.video/pricing",
+      "verdict": "FAIL"
+    },
+    "api_style": {
+      "quote": "Public API & MCP",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://fathom.video",
+      "verdict": "FAIL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Free plan",
+      "reason": "quote too short to be meaningful (9 chars)",
+      "url": "https://fathom.video/pricing",
+      "verdict": "FAIL"
+    },
+    "mcp": {
+      "quote": "Public API & MCP",
+      "reason": "",
+      "url": "https://fathom.video/pricing",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "Get the best plan for your team.",
+      "reason": "",
+      "url": "https://fathom.video/pricing",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 3,
+    "PARTIAL": 0,
+    "PASS": 3
+  },
+  "mcp": "official",
+  "name": "Fathom",
+  "needs_human": [
+    "auth_methods",
+    "access",
+    "api_style",
+    "auth_extra_gate",
+    "mcp",
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "Fathom is an AI-powered meeting notetaker that provides instant summaries and action items.",
+  "slug": "fathom",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

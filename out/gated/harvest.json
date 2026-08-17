@@ -1,0 +1,79 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Productivity and Project Management",
+  "evidence": {
+    "access_quote": "This is the current API V2 documentation.",
+    "access_url": "https://help.getharvest.com/api-v2",
+    "api_style_quote": "API V2 Documentation",
+    "api_style_url": "https://help.getharvest.com/api-v2",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Authentication",
+    "auth_methods_url": "https://help.getharvest.com/api-v2",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "This is the current API V2 documentation.",
+    "surface_breadth_url": "https://help.getharvest.com/api-v2"
+  },
+  "gate": {
+    "access": {
+      "quote": "This is the current API V2 documentation.",
+      "reason": "",
+      "url": "https://help.getharvest.com/api-v2",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "API V2 Documentation",
+      "reason": "",
+      "url": "https://help.getharvest.com/api-v2",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Authentication",
+      "reason": "",
+      "url": "https://help.getharvest.com/api-v2",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "This is the current API V2 documentation.",
+      "reason": "",
+      "url": "https://help.getharvest.com/api-v2",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 0,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "unknown",
+  "name": "Harvest",
+  "needs_human": [],
+  "notes": "",
+  "one_liner": "Harvest API v2 provides endpoints for managing time tracking, invoicing, and project management.",
+  "slug": "harvest",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

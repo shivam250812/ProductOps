@@ -1,0 +1,34 @@
+{
+  "_ndocs": 1,
+  "access": "unknown",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "unknown",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "Finance and Fintech",
+  "evidence": {
+    "access_quote": "",
+    "access_url": "",
+    "api_style_quote": "",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "",
+    "auth_methods_url": "",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "unknown",
+  "name": "iPayX",
+  "notes": "The source does not provide information on authentication methods, access, API style, surface breadth, or MCP.",
+  "one_liner": "iPayX is a neutral FX verification layer for fintech sales teams and FX brokers.",
+  "slug": "ipayx",
+  "surface_breadth": "unknown",
+  "verdict": "unknown"
+}

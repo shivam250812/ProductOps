@@ -1,0 +1,79 @@
+{
+  "https://firecrawl.dev": {
+    "bytes": 16690,
+    "fetched_at": "2026-08-17T12:50:43Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "7d46748dfff5812b",
+    "status": 200
+  },
+  "https://firecrawl.dev/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://firecrawl.dev/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://firecrawl.dev/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://firecrawl.dev/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://firecrawl.dev/docs": {
+    "bytes": 3847,
+    "fetched_at": "2026-08-17T12:50:40Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "dcd9b4f1778b6f46",
+    "status": 200
+  },
+  "https://firecrawl.dev/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://firecrawl.dev/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://firecrawl.dev/pricing": {
+    "bytes": 6670,
+    "fetched_at": "2026-08-17T12:50:41Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "52ab2f48a95a162a",
+    "status": 200
+  },
+  "https://firecrawl.dev/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "_ndocs": 1,
+  "access": "unknown",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "unknown",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "Ecommerce",
+  "evidence": {
+    "access_quote": "You can start using the API immediately after signing up for an account.",
+    "access_url": "https://gumroad.com/api",
+    "api_style_quote": "The API is RESTful and returns JSON.",
+    "api_style_url": "https://gumroad.com/api",
+    "auth_extra_gate_quote": "There are no additional gates for access.",
+    "auth_extra_gate_url": "https://gumroad.com/api",
+    "auth_methods_quote": "Authentication is done via API keys.",
+    "auth_methods_url": "https://gumroad.com/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "The API provides access to a medium breadth of features.",
+    "surface_breadth_url": "https://gumroad.com/api"
+  },
+  "gate": {
+    "access": {
+      "quote": "You can start using the API immediately after signing up for an account.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://gumroad.com/api",
+      "verdict": "FAIL"
+    },
+    "api_style": {
+      "quote": "The API is RESTful and returns JSON.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://gumroad.com/api",
+      "verdict": "FAIL"
+    },
+    "auth_extra_gate": {
+      "quote": "There are no additional gates for access.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://gumroad.com/api",
+      "verdict": "FAIL"
+    },
+    "auth_methods": {
+      "quote": "Authentication is done via API keys.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://gumroad.com/api",
+      "verdict": "FAIL"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "The API provides access to a medium breadth of features.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://gumroad.com/api",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 5,
+    "PARTIAL": 0,
+    "PASS": 0
+  },
+  "mcp": "unknown",
+  "name": "Gumroad",
+  "needs_human": [
+    "auth_methods",
+    "auth_extra_gate",
+    "access",
+    "api_style",
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "Gumroad provides an API for developers to integrate with their ecommerce platform.",
+  "slug": "gumroad",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

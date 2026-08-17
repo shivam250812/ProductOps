@@ -1,0 +1,36 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "graphql"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "blocker": "",
+  "category": "Ecommerce",
+  "evidence": {
+    "access_quote": "Sign up for a free BigCommerce trial store to test API calls and build integrations without affecting live data.",
+    "access_url": "https://developer.bigcommerce.com",
+    "api_style_quote": "BigCommerce’s Store Management and Payment APIs (for example, the Catalog API) allow you to manage transactions, modify store data, and act as store administrator.",
+    "api_style_url": "https://developer.bigcommerce.com/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "BigCommerce has several APIs that let you manage store data, authenticate customers, make client-side queries for product information, and more.",
+    "auth_methods_url": "https://developer.bigcommerce.com/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "From store-level APIs that handle product catalogs, orders, and customers to shopper-focused APIs that help you craft perfect storefront experiences, our platform can power almost any commerce experience you can imagine.",
+    "surface_breadth_url": "https://developer.bigcommerce.com"
+  },
+  "mcp": "none",
+  "name": "BigCommerce",
+  "notes": "",
+  "one_liner": "BigCommerce provides a suite of APIs for managing ecommerce operations, including REST and GraphQL options.",
+  "slug": "bigcommerce",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

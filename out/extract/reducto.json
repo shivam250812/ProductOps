@@ -1,0 +1,34 @@
+{
+  "_ndocs": 6,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "bearer_token"
+  ],
+  "blocker": "",
+  "category": "AI, Research and Media-native",
+  "evidence": {
+    "access_quote": "Create a Reducto account Go to [studio.reducto.ai](https://studio.reducto.ai/) and sign up for a free account.",
+    "access_url": "https://reducto.ai/docs/authentication",
+    "api_style_quote": "Reducto's parser reads documents like a human would—capturing layout, structure, and meaning with high accuracy.",
+    "api_style_url": "https://reducto.ai/docs/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Bearer authentication header of the form Bearer <token>, where <token> is your auth token.",
+    "auth_methods_url": "https://reducto.ai/docs/authentication",
+    "mcp_quote": "use the [Reducto MCP server](https://reducto.ai/mcp-server) .",
+    "mcp_url": "https://reducto.ai/docs/authentication",
+    "surface_breadth_quote": "Reducto covers the full lifecycle of document work. Each capability is available as a standalone API endpoint or composed into pipelines.",
+    "surface_breadth_url": "https://reducto.ai/docs"
+  },
+  "mcp": "official",
+  "name": "Reducto",
+  "notes": "",
+  "one_liner": "Reducto is an AI-powered document processing platform that parses, extracts, and edits data from various document types.",
+  "slug": "reducto",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

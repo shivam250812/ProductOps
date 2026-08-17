@@ -1,0 +1,79 @@
+{
+  "https://discord.com": {
+    "bytes": 1434,
+    "fetched_at": "2026-08-17T12:49:54Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "9cbed52d5be10980",
+    "status": 200
+  },
+  "https://discord.com/api": {
+    "bytes": 0,
+    "error": "disallowed by robots.txt",
+    "fetched_at": "",
+    "fetcher": "skipped",
+    "key": "",
+    "status": 999
+  },
+  "https://discord.com/api-reference": {
+    "bytes": 0,
+    "error": "disallowed by robots.txt",
+    "fetched_at": "",
+    "fetcher": "skipped",
+    "key": "",
+    "status": 999
+  },
+  "https://discord.com/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://discord.com/developers": {
+    "bytes": 2453,
+    "fetched_at": "2026-08-17T12:49:52Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "830a818ef346f7bd",
+    "status": 200
+  },
+  "https://discord.com/docs": {
+    "bytes": 2046,
+    "fetched_at": "2026-08-17T13:19:07Z",
+    "fetcher": "firecrawl",
+    "key": "c09e6c59adba1990",
+    "status": 200
+  },
+  "https://discord.com/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://discord.com/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://discord.com/pricing": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://discord.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

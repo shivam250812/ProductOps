@@ -1,0 +1,114 @@
+{
+  "_ndocs": 2,
+  "access": "admin_approval",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": false,
+    "quote": "If your company has not accepted the developer API agreement, please review the terms and conditions. These must be accepted to use the developer API.",
+    "reason": "Access to the API requires signing in to the Brex dashboard, which implies that you need an existing account and acceptance of the developer API agreement. This indicates that initial access is not self-service."
+  },
+  "category": "Finance and Fintech",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "requires acceptance of developer API agreement",
+      "quote": "If your company has not accepted the developer API agreement, please review the terms and conditions. These must be accepted to use the developer API.",
+      "reason": "The claim that access is 'self_serve' is incorrect as it requires acceptance of the developer API agreement.",
+      "url": "https://developer.brex.com/docs/authentication"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "user token",
+      "quote": "To start making calls to Brex APIs, generate a user token from your Brex dashboard and pass it along in your API call headers.",
+      "reason": "The claim that auth_methods is only ['api_key'] is incomplete; it also includes 'user token'.",
+      "url": "https://developer.brex.com/docs/authentication"
+    },
+    {
+      "field": "mcp",
+      "new_value": "none",
+      "quote": "If your user token is compromised or leaked, make sure to revoke it.",
+      "reason": "The claim that mcp is 'none' is incorrect as there are security measures in place regarding token management.",
+      "url": "https://developer.brex.com/docs/authentication"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Your user token is private and should not be shared.",
+    "access_url": "https://developer.brex.com/docs/authentication",
+    "api_style_quote": "Brex APIs use the REST architecture, are defined using the OpenAPI specification and use standard HTTP response codes and verbs.",
+    "api_style_url": "https://developer.brex.com",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "generate a user token from your Brex dashboard and pass it along in your API call headers.",
+    "auth_methods_url": "https://developer.brex.com/docs/authentication",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Brex is the first fully unified spend platform — with global corporate cards, expense management, reimbursements, travel, and bill pay.",
+    "surface_breadth_url": "https://developer.brex.com"
+  },
+  "gate": {
+    "access": {
+      "quote": "Your user token is private and should not be shared.",
+      "reason": "",
+      "url": "https://developer.brex.com/docs/authentication",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Brex APIs use the REST architecture, are defined using the OpenAPI specification and use standard HTTP response codes and verbs.",
+      "reason": "13/13 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://developer.brex.com",
+      "verdict": "PARTIAL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "generate a user token from your Brex dashboard and pass it along in your API call headers.",
+      "reason": "",
+      "url": "https://developer.brex.com/docs/authentication",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "Brex is the first fully unified spend platform — with global corporate cards, expense management, reimbursements, travel, and bill pay.",
+      "reason": "16/16 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://developer.brex.com",
+      "verdict": "PARTIAL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 0,
+    "PARTIAL": 2,
+    "PASS": 4
+  },
+  "mcp": "none",
+  "name": "Brex",
+  "needs_human": [
+    "api_style",
+    "surface_breadth",
+    "access",
+    "auth_methods",
+    "mcp",
+    "access_browser_check"
+  ],
+  "notes": "",
+  "one_liner": "Brex provides a unified spend platform with APIs for managing corporate expenses, budgets, and more.",
+  "slug": "brex",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

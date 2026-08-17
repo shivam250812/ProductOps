@@ -1,0 +1,37 @@
+{
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "webhooks_only",
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "Data, SEO and Scraping",
+  "evidence": {
+    "access_quote": "",
+    "access_url": "",
+    "api_style_quote": "",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "",
+    "auth_methods_url": "",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "official",
+  "name": "Bright Data",
+  "notes": "Bright Data was previously known as Luminati Networks.",
+  "one_liner": "Bright Data provides a platform for web data collection and scraping services.",
+  "slug": "bright-data",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

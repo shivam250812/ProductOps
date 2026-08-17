@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 0,
+      "url": "https://developers.facebook.com/docs/whatsapp/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": -6,
+      "url": "https://developers.facebook.com/docs/whatsapp/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": -6,
+      "url": "https://developers.facebook.com/docs/whatsapp/api"
+    },
+    {
+      "found_by": "guess",
+      "score": -6,
+      "url": "https://developers.facebook.com/docs/whatsapp/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": -6,
+      "url": "https://developers.facebook.com/docs/whatsapp/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": -6,
+      "url": "https://developers.facebook.com/docs/whatsapp/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": -12,
+      "url": "https://developers.facebook.com/docs/whatsapp"
+    },
+    {
+      "found_by": "guess",
+      "score": -12,
+      "url": "https://developers.facebook.com/docs/whatsapp/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": -12,
+      "url": "https://developers.facebook.com/docs/whatsapp/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": -12,
+      "url": "https://developers.facebook.com/docs/whatsapp/developer"
+    }
+  ],
+  "name": "WhatsApp Business",
+  "search_backend": "tavily",
+  "slug": "whatsapp-business"
+}

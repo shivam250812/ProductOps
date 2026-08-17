@@ -1,0 +1,35 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Productivity and Project Management",
+  "evidence": {
+    "access_quote": "Build apps to integrate with Atlassian's cloud.",
+    "access_url": "https://developer.atlassian.com/api-reference",
+    "api_style_quote": "Cloud apps are developed differently than Data Center apps.",
+    "api_style_url": "https://developer.atlassian.com/api-reference",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Cloud apps are developed differently than Data Center apps.",
+    "auth_methods_url": "https://developer.atlassian.com/api-reference",
+    "mcp_quote": "Unlock the full potential of Atlassian's platform.",
+    "mcp_url": "https://developer.atlassian.com",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "official",
+  "name": "Jira",
+  "notes": "",
+  "one_liner": "Jira is a project management tool that integrates with Atlassian's cloud services.",
+  "slug": "jira",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

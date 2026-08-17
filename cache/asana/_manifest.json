@@ -1,0 +1,74 @@
+{
+  "https://developers.asana.com": {
+    "bytes": 1548,
+    "fetched_at": "2026-08-17T12:51:08Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "0f620e4bb9e6fb73",
+    "status": 200
+  },
+  "https://developers.asana.com/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developers.asana.com/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developers.asana.com/developer": {
+    "bytes": 747,
+    "fetched_at": "2026-08-17T12:51:15Z",
+    "fetcher": "firecrawl",
+    "key": "69779c06a17388ef",
+    "status": 200
+  },
+  "https://developers.asana.com/developers": {
+    "bytes": 747,
+    "fetched_at": "2026-08-17T12:51:12Z",
+    "fetcher": "firecrawl",
+    "key": "34ea389d9ecb4bec",
+    "status": 200
+  },
+  "https://developers.asana.com/docs": {
+    "bytes": 7237,
+    "fetched_at": "2026-08-17T12:51:06Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "937b913c036592b2",
+    "status": 200
+  },
+  "https://developers.asana.com/docs/api": {
+    "bytes": 747,
+    "fetched_at": "2026-08-17T12:51:12Z",
+    "fetcher": "firecrawl",
+    "key": "9cfe84c4dd3a1e29",
+    "status": 200
+  },
+  "https://developers.asana.com/docs/authentication": {
+    "bytes": 5225,
+    "fetched_at": "2026-08-17T12:51:06Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "526e7d0a682e27b7",
+    "status": 200
+  },
+  "https://developers.asana.com/pricing": {
+    "bytes": 747,
+    "fetched_at": "2026-08-17T12:51:14Z",
+    "fetcher": "firecrawl",
+    "key": "8c33fbfd09e55e5a",
+    "status": 200
+  },
+  "https://developers.asana.com/reference": {
+    "bytes": 2443,
+    "fetched_at": "2026-08-17T12:51:08Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "53448c8e589457dc",
+    "status": 200
+  }
+}

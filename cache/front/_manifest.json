@@ -1,0 +1,79 @@
+{
+  "https://front.com": {
+    "bytes": 1189,
+    "fetched_at": "2026-08-17T12:49:39Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "0bdd7df5ae50265c",
+    "status": 200
+  },
+  "https://front.com/api": {
+    "bytes": 4405,
+    "fetched_at": "2026-08-17T12:49:37Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "065e85aef8f1e84a",
+    "status": 200
+  },
+  "https://front.com/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://front.com/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://front.com/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://front.com/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://front.com/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://front.com/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://front.com/pricing": {
+    "bytes": 5121,
+    "fetched_at": "2026-08-17T12:49:39Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "6d94916e4ab01364",
+    "status": 200
+  },
+  "https://front.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "webhooks_only",
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "basic",
+    "bearer_token",
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "Productivity and Project Management",
+  "evidence": {
+    "access_quote": "",
+    "access_url": "",
+    "api_style_quote": "",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "",
+    "auth_methods_url": "",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "official",
+  "name": "Jira",
+  "notes": "Jira is widely used in software development and project management, but ensure you are referencing the correct version or product as there are multiple offerings under the Jira brand.",
+  "one_liner": "Jira is a project management tool designed for tracking issues and managing agile software development.",
+  "slug": "jira",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

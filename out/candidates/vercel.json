@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://vercel.com/docs/rest-api/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://vercel.com/docs/rest-api/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://vercel.com/docs/rest-api/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://vercel.com/docs/rest-api/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://vercel.com/docs/rest-api/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://vercel.com/docs/rest-api/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://vercel.com/docs/rest-api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://vercel.com/docs/rest-api/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://vercel.com/docs/rest-api/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://vercel.com/docs/rest-api/api"
+    }
+  ],
+  "name": "Vercel",
+  "search_backend": "tavily",
+  "slug": "vercel"
+}

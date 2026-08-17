@@ -1,0 +1,72 @@
+{
+  "https://developer-docs.amazon.com/sp-api": {
+    "bytes": 635,
+    "fetched_at": "2026-08-17T12:50:28Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "5fa33a78ef1b23fc",
+    "status": 200
+  },
+  "https://developer-docs.amazon.com/sp-api/api": {
+    "bytes": 969,
+    "fetched_at": "2026-08-17T12:50:30Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "b300f631236b0b7c",
+    "status": 200
+  },
+  "https://developer-docs.amazon.com/sp-api/api-reference": {
+    "bytes": 969,
+    "fetched_at": "2026-08-17T12:50:28Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "5f82b768f0aadf42",
+    "status": 200
+  },
+  "https://developer-docs.amazon.com/sp-api/developer": {
+    "bytes": 969,
+    "fetched_at": "2026-08-17T12:50:30Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "1aa11e496f1f1f7d",
+    "status": 200
+  },
+  "https://developer-docs.amazon.com/sp-api/developers": {
+    "bytes": 969,
+    "fetched_at": "2026-08-17T12:50:28Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "c3cbabb7349151b5",
+    "status": 200
+  },
+  "https://developer-docs.amazon.com/sp-api/docs": {
+    "bytes": 3299,
+    "fetched_at": "2026-08-17T12:50:29Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "1256bb98f5ce16be",
+    "status": 200
+  },
+  "https://developer-docs.amazon.com/sp-api/docs/api": {
+    "bytes": 969,
+    "fetched_at": "2026-08-17T12:50:29Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "4ff1a79aa6598a15",
+    "status": 200
+  },
+  "https://developer-docs.amazon.com/sp-api/docs/authentication": {
+    "bytes": 969,
+    "fetched_at": "2026-08-17T12:50:29Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "e5c16dea213d7fc9",
+    "status": 200
+  },
+  "https://developer-docs.amazon.com/sp-api/pricing": {
+    "bytes": 969,
+    "fetched_at": "2026-08-17T12:50:28Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "8224b4b275a7cf94",
+    "status": 200
+  },
+  "https://developer-docs.amazon.com/sp-api/reference": {
+    "bytes": 7429,
+    "fetched_at": "2026-08-17T12:50:28Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "03f3c2c0aa5a4fb9",
+    "status": 200
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Finance and Fintech",
+  "evidence": {
+    "access_quote": "To gain access to the Plaid API, create an account on the Plaid Dashboard.",
+    "access_url": "https://plaid.com/docs/api",
+    "api_style_quote": "The Plaid API is JSON over HTTP.",
+    "api_style_url": "https://plaid.com/docs/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Almost all Plaid API endpoints require a client_id and secret.",
+    "auth_methods_url": "https://plaid.com/docs/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "none",
+  "name": "Plaid",
+  "notes": "",
+  "one_liner": "Plaid provides a suite of APIs for financial data aggregation and account linking.",
+  "slug": "plaid",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

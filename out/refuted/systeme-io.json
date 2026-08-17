@@ -1,0 +1,112 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "none"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "The page offers a free plan that allows users to sign up without requiring a credit card, which indicates self-service access to the API."
+  },
+  "category": "Marketing, Ads, Email and Social",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "You can upgrade or downgrade your plan at any time from your account settings.",
+      "quote": "Yes. You can upgrade or downgrade your plan at any time from your account settings.",
+      "reason": "The claim that access is 'self_serve' is incomplete as it does not mention the ability to upgrade or downgrade plans.",
+      "url": "https://systeme.io/pricing"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "['api']",
+      "quote": "components.price_element.plans.api",
+      "reason": "The claim that auth_methods is 'none' is incorrect as there is a mention of 'api'.",
+      "url": "https://systeme.io/pricing"
+    },
+    {
+      "field": "mcp",
+      "new_value": "none",
+      "quote": "You can reactivate a paid plan at any time to restore full access.",
+      "reason": "The claim that mcp is 'unknown' is incomplete as it implies there is a mechanism for managing access.",
+      "url": "https://systeme.io/pricing"
+    }
+  ],
+  "evidence": {
+    "access_quote": "The free plan never expires and does not require a credit card.",
+    "access_url": "https://systeme.io/pricing",
+    "api_style_quote": "Systeme.io has a REST API that allows you to integrate with other applications.",
+    "api_style_url": "https://systeme.io/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "",
+    "auth_methods_url": "",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "I love how many tools systeme.io offers in one program, which has allowed me to cancel several other apps and have a single space for my business.",
+    "surface_breadth_url": "https://systeme.io"
+  },
+  "gate": {
+    "access": {
+      "quote": "The free plan never expires and does not require a credit card.",
+      "reason": "",
+      "url": "https://systeme.io/pricing",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Systeme.io has a REST API that allows you to integrate with other applications.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://systeme.io/api",
+      "verdict": "FAIL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "I love how many tools systeme.io offers in one program, which has allowed me to cancel several other apps and have a single space for my business.",
+      "reason": "",
+      "url": "https://systeme.io",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 1,
+    "PARTIAL": 0,
+    "PASS": 4
+  },
+  "mcp": "unknown",
+  "name": "systeme.io",
+  "needs_human": [
+    "api_style",
+    "access",
+    "auth_methods",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Systeme.io is an all-in-one platform for sales funnels, email marketing, and online courses.",
+  "slug": "systeme-io",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

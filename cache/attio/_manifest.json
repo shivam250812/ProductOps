@@ -1,0 +1,78 @@
+{
+  "https://attio.com": {
+    "bytes": 325,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://attio.com/api": {
+    "bytes": 420,
+    "fetched_at": "2026-08-17T12:49:17Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "50482eb6d041b97a",
+    "status": 200
+  },
+  "https://attio.com/api-reference": {
+    "bytes": 396,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "firecrawl",
+    "key": "",
+    "status": 200
+  },
+  "https://attio.com/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://attio.com/developers": {
+    "bytes": 2154,
+    "fetched_at": "2026-08-17T12:49:15Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "ffd7c32212b23e58",
+    "status": 200
+  },
+  "https://attio.com/docs": {
+    "bytes": 494,
+    "fetched_at": "2026-08-17T12:49:17Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "9bab137d7ad012fc",
+    "status": 200
+  },
+  "https://attio.com/docs/api": {
+    "bytes": 396,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "firecrawl",
+    "key": "",
+    "status": 200
+  },
+  "https://attio.com/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://attio.com/pricing": {
+    "bytes": 6372,
+    "fetched_at": "2026-08-17T12:49:18Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "e66fd0b4673c621c",
+    "status": 200
+  },
+  "https://attio.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

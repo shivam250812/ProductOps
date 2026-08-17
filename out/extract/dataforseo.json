@@ -1,0 +1,34 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Data, SEO and Scraping",
+  "evidence": {
+    "access_quote": "With DataForSEO you can get all the data you need while saving your time and budget.",
+    "access_url": "https://docs.dataforseo.com",
+    "api_style_quote": "DataForSEO API is using the [REST](https://en.wikipedia.org/wiki/Representational_state_transfer) technology for interchanging data between your application and our service.",
+    "api_style_url": "https://docs.dataforseo.com",
+    "auth_extra_gate_quote": "Each of DataForSEO APIs has a certain rate limit, which you can find in the HTTP header of every endpoint.",
+    "auth_extra_gate_url": "https://docs.dataforseo.com",
+    "auth_methods_quote": "DataForSEO API is using the [REST](https://en.wikipedia.org/wiki/Representational_state_transfer) technology for interchanging data between your application and our service.",
+    "auth_methods_url": "https://docs.dataforseo.com",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "This is the starting point on your journey towards building powerful SEO software, data analysis pipelines, and robust no-code automations.",
+    "surface_breadth_url": "https://docs.dataforseo.com"
+  },
+  "mcp": "unknown",
+  "name": "DataForSEO",
+  "notes": "",
+  "one_liner": "DataForSEO provides a REST API for SEO data and analysis.",
+  "slug": "dataforseo",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

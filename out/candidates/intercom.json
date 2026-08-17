@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://intercom.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://intercom.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://intercom.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://intercom.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://intercom.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://intercom.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://intercom.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://intercom.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://intercom.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://intercom.com"
+    }
+  ],
+  "name": "Intercom",
+  "search_backend": "tavily",
+  "slug": "intercom"
+}

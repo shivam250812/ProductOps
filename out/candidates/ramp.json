@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.ramp.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.ramp.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.ramp.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.ramp.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.ramp.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.ramp.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.ramp.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.ramp.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://docs.ramp.com"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://docs.ramp.com/docs"
+    }
+  ],
+  "name": "Ramp",
+  "search_backend": "tavily",
+  "slug": "ramp"
+}

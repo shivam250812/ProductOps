@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://helpscout.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://helpscout.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://helpscout.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://helpscout.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://helpscout.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://helpscout.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://helpscout.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://helpscout.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://helpscout.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://helpscout.com"
+    }
+  ],
+  "name": "Help Scout",
+  "search_backend": "tavily",
+  "slug": "help-scout"
+}

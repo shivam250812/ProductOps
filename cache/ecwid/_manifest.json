@@ -1,0 +1,72 @@
+{
+  "https://api-docs.ecwid.com": {
+    "bytes": 1687,
+    "fetched_at": "2026-08-17T12:50:26Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "1bf3a094c60f7587",
+    "status": 200
+  },
+  "https://api-docs.ecwid.com/api": {
+    "bytes": 1687,
+    "fetched_at": "2026-08-17T12:50:26Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "aca638e1fcea6d1e",
+    "status": 200
+  },
+  "https://api-docs.ecwid.com/api-reference": {
+    "bytes": 1687,
+    "fetched_at": "2026-08-17T12:50:25Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "97f4b9c677bdd399",
+    "status": 200
+  },
+  "https://api-docs.ecwid.com/developer": {
+    "bytes": 1687,
+    "fetched_at": "2026-08-17T12:50:25Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "cca83ab214f01abe",
+    "status": 200
+  },
+  "https://api-docs.ecwid.com/developers": {
+    "bytes": 1687,
+    "fetched_at": "2026-08-17T12:50:25Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "d8a7d8901223ee64",
+    "status": 200
+  },
+  "https://api-docs.ecwid.com/docs": {
+    "bytes": 1687,
+    "fetched_at": "2026-08-17T12:50:26Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "15a0c8cf91e93429",
+    "status": 200
+  },
+  "https://api-docs.ecwid.com/docs/api": {
+    "bytes": 1687,
+    "fetched_at": "2026-08-17T12:50:26Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "0d7e334243c06e19",
+    "status": 200
+  },
+  "https://api-docs.ecwid.com/docs/authentication": {
+    "bytes": 1687,
+    "fetched_at": "2026-08-17T12:50:25Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "f9cc243cda49d65c",
+    "status": 200
+  },
+  "https://api-docs.ecwid.com/pricing": {
+    "bytes": 1687,
+    "fetched_at": "2026-08-17T12:50:25Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "9f0421a5c606b248",
+    "status": 200
+  },
+  "https://api-docs.ecwid.com/reference": {
+    "bytes": 1687,
+    "fetched_at": "2026-08-17T12:50:25Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "bf8e384ffa7c6cf8",
+    "status": 200
+  }
+}

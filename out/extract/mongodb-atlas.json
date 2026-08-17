@@ -1,0 +1,35 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "blocker": "",
+  "category": "Developer, Infra and Data platforms",
+  "evidence": {
+    "access_quote": "You can interact with Atlas programmatically to perform administrative tasks or manage your deployments using the following resources.",
+    "access_url": "https://mongodb.com/docs/atlas/api",
+    "api_style_quote": "Atlas Administration API resources add, edit, or delete administrative objects within Atlas, including projects, users, and clusters.",
+    "api_style_url": "https://mongodb.com/docs/atlas/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "To configure access for the Atlas Administration API, see [Get Started with the Atlas Administration API.](https://mongodb.com/docs/atlas/configure-api-access/#std-label-atlas-admin-api-access)",
+    "auth_methods_url": "https://mongodb.com/docs/atlas/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "You can explore the various endpoints available through the Atlas Administration API in MongoDB's [Postman workspace.](https://www.postman.com/mongodb-devrel/workspace/mongodb-atlas-administration-apis/overview)",
+    "surface_breadth_url": "https://mongodb.com/docs/atlas/api"
+  },
+  "mcp": "unknown",
+  "name": "MongoDB Atlas",
+  "notes": "",
+  "one_liner": "MongoDB Atlas provides a comprehensive API for managing database clusters and administrative tasks programmatically.",
+  "slug": "mongodb-atlas",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

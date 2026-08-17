@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://clickup.com/api/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://clickup.com/api/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://clickup.com/api/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://clickup.com/api/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://clickup.com/api/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://clickup.com/api/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://clickup.com/api/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://clickup.com/api/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://clickup.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://clickup.com/api/api"
+    }
+  ],
+  "name": "ClickUp",
+  "search_backend": "tavily",
+  "slug": "clickup"
+}

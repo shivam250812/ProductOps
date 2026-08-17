@@ -1,0 +1,36 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "graphql"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "blocker": "",
+  "category": "AI, Research and Media-native",
+  "evidence": {
+    "access_quote": "Subscriptions to Gemini Code Assist Standard are available with either a yearly or monthly commitment term. All subscriptions are billed monthly.",
+    "access_url": "https://cloud.google.com/gemini/docs",
+    "api_style_quote": "Gemini Code Assist offers AI-powered assistance to help developers build applications with higher velocity and quality.",
+    "api_style_url": "https://cloud.google.com/gemini/docs",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Gemini Code Assist is available in two editions as part of Gemini for Google Cloud: Standard, Enterprise",
+    "auth_methods_url": "https://cloud.google.com/gemini/docs",
+    "mcp_quote": "Gemini Enterprise app empowers teams to discover, create, share, and run AI agents all in one secure platform.",
+    "mcp_url": "https://cloud.google.com/gemini/docs",
+    "surface_breadth_quote": "Gemini for Google Cloud is a generative AI-powered collaboration product that provides assistance to all types of Google Cloud users.",
+    "surface_breadth_url": "https://cloud.google.com/gemini/docs"
+  },
+  "mcp": "official",
+  "name": "NotebookLM",
+  "notes": "",
+  "one_liner": "NotebookLM is part of the Gemini suite, offering AI-powered collaboration tools for developers and businesses.",
+  "slug": "notebooklm",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

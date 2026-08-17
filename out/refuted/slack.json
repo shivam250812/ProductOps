@@ -1,0 +1,120 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "The page discusses various subscription options and mentions that users can use a credit card to pay for any subscription, indicating a self-service signup process."
+  },
+  "category": "Communications and Messaging",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "paid subscription or free trial",
+      "quote": "Choose a paid subscription that’s built for businesses. Or start with the basics for free, and upgrade at any time.",
+      "reason": "The claim that access is 'self_serve' is incomplete as it does not mention the requirement for a paid subscription.",
+      "url": "https://slack.com/pricing"
+    },
+    {
+      "field": "api_style",
+      "new_value": "not limited to ['rest', 'webhooks_only']",
+      "quote": "Slack becomes the platform that powers your workday.",
+      "reason": "The claim that api_style is limited to ['rest', 'webhooks_only'] is incomplete as it does not acknowledge the broader capabilities of the Slack API.",
+      "url": "https://slack.com/api"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "credit card, ACH, bank transfer",
+      "quote": "You can use a credit card to pay for any subscription. If you choose to pay annually, you may be eligible to be invoiced and pay by ACH or bank transfer.",
+      "reason": "The claim that auth_methods is 'unknown' is incorrect as there are specific payment methods mentioned.",
+      "url": "https://slack.com/pricing"
+    },
+    {
+      "field": "mcp",
+      "new_value": "not specified as 'official'",
+      "quote": "Welcome to the Slack API docs, the place where ideas turn into interactive apps, workflows get automated, and Slack becomes the platform that powers your workday.",
+      "reason": "The claim that mcp is 'official' is not supported by the source, which does not specify this.",
+      "url": "https://slack.com/api"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Slack Free and Pro users will have the chance to explore Slackbot’s capabilities first-hand through a limited trial experience.",
+    "access_url": "https://slack.com/pricing",
+    "api_style_quote": "Welcome to the Slack API docs, the place where ideas turn into interactive apps, workflows get automated, and Slack becomes the platform that powers your workday.",
+    "api_style_url": "https://slack.com/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "You can use a credit card to pay for any subscription.",
+    "auth_methods_url": "https://slack.com/api",
+    "mcp_quote": "Slack is a leader in over 303 G2 market reports.",
+    "mcp_url": "https://slack.com",
+    "surface_breadth_quote": "Slack connects your team. Slackbot multiplies what they can do.",
+    "surface_breadth_url": "https://slack.com"
+  },
+  "gate": {
+    "access": {
+      "quote": "Slack Free and Pro users will have the chance to explore Slackbot’s capabilities first-hand through a limited trial experience.",
+      "reason": "",
+      "url": "https://slack.com/pricing",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Welcome to the Slack API docs, the place where ideas turn into interactive apps, workflows get automated, and Slack becomes the platform that powers your workday.",
+      "reason": "",
+      "url": "https://slack.com/api",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "You can use a credit card to pay for any subscription.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://slack.com/api",
+      "verdict": "FAIL"
+    },
+    "mcp": {
+      "quote": "Slack is a leader in over 303 G2 market reports.",
+      "reason": "",
+      "url": "https://slack.com",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "Slack connects your team. Slackbot multiplies what they can do.",
+      "reason": "",
+      "url": "https://slack.com",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 1,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "official",
+  "name": "Slack",
+  "needs_human": [
+    "auth_methods",
+    "access",
+    "api_style",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Slack is a collaborative platform that connects teams and integrates with various tools and AI agents.",
+  "slug": "slack",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

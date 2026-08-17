@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://github.com/sherlock-project/sherlock/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://github.com/sherlock-project/sherlock/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://github.com/sherlock-project/sherlock/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://github.com/sherlock-project/sherlock/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://github.com/sherlock-project/sherlock/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://github.com/sherlock-project/sherlock/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://github.com/sherlock-project/sherlock/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://github.com/sherlock-project/sherlock/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://github.com/sherlock-project/sherlock/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://github.com/sherlock-project/sherlock"
+    }
+  ],
+  "name": "Sherlock",
+  "search_backend": "tavily",
+  "slug": "sherlock"
+}

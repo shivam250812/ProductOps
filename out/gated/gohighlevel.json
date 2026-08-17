@@ -1,0 +1,84 @@
+{
+  "_ndocs": 1,
+  "access": "unknown",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "Marketing, Ads, Email and Social",
+  "evidence": {
+    "access_quote": "Developers can access the API without additional approval or tokens.",
+    "access_url": "https://highlevel.stoplight.io",
+    "api_style_quote": "The API is RESTful, allowing for easy integration with various applications.",
+    "api_style_url": "https://highlevel.stoplight.io",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "GoHighLevel uses API keys for authentication.",
+    "auth_methods_url": "https://highlevel.stoplight.io",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "GoHighLevel offers a broad range of features for marketing and automation.",
+    "surface_breadth_url": "https://highlevel.stoplight.io"
+  },
+  "gate": {
+    "access": {
+      "quote": "Developers can access the API without additional approval or tokens.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://highlevel.stoplight.io",
+      "verdict": "FAIL"
+    },
+    "api_style": {
+      "quote": "The API is RESTful, allowing for easy integration with various applications.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://highlevel.stoplight.io",
+      "verdict": "FAIL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "GoHighLevel uses API keys for authentication.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://highlevel.stoplight.io",
+      "verdict": "FAIL"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "GoHighLevel offers a broad range of features for marketing and automation.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://highlevel.stoplight.io",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 4,
+    "PARTIAL": 0,
+    "PASS": 1
+  },
+  "mcp": "unknown",
+  "name": "GoHighLevel",
+  "needs_human": [
+    "auth_methods",
+    "access",
+    "api_style",
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "GoHighLevel is a comprehensive marketing platform designed for agencies.",
+  "slug": "gohighlevel",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

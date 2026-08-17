@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://grain.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://grain.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://grain.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://grain.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://grain.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://grain.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://grain.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://grain.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://grain.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://grain.com"
+    }
+  ],
+  "name": "Grain",
+  "search_backend": "tavily",
+  "slug": "grain"
+}

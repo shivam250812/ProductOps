@@ -1,0 +1,85 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "unknown",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "AI, Research and Media-native",
+  "evidence": {
+    "access_quote": "This is a command-line interface (CLI) for [mermaid](https://mermaid.js.org/). It takes a mermaid definition file as input and generates an SVG/PNG/PDF file as output.",
+    "access_url": "https://github.com/mermaid-js/mermaid-cli",
+    "api_style_quote": "none",
+    "api_style_url": "https://github.com/mermaid-js/mermaid-cli",
+    "auth_extra_gate_quote": "none",
+    "auth_extra_gate_url": "https://github.com/mermaid-js/mermaid-cli",
+    "auth_methods_quote": "none",
+    "auth_methods_url": "https://github.com/mermaid-js/mermaid-cli",
+    "mcp_quote": "none",
+    "mcp_url": "https://github.com/mermaid-js/mermaid-cli",
+    "surface_breadth_quote": "none",
+    "surface_breadth_url": "https://github.com/mermaid-js/mermaid-cli"
+  },
+  "gate": {
+    "access": {
+      "quote": "This is a command-line interface (CLI) for [mermaid](https://mermaid.js.org/). It takes a mermaid definition file as input and generates an SVG/PNG/PDF file as output.",
+      "reason": "",
+      "url": "https://github.com/mermaid-js/mermaid-cli",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "none",
+      "reason": "quote too short to be meaningful (4 chars)",
+      "url": "https://github.com/mermaid-js/mermaid-cli",
+      "verdict": "FAIL"
+    },
+    "auth_extra_gate": {
+      "quote": "none",
+      "reason": "quote too short to be meaningful (4 chars)",
+      "url": "https://github.com/mermaid-js/mermaid-cli",
+      "verdict": "FAIL"
+    },
+    "auth_methods": {
+      "quote": "none",
+      "reason": "quote too short to be meaningful (4 chars)",
+      "url": "https://github.com/mermaid-js/mermaid-cli",
+      "verdict": "FAIL"
+    },
+    "mcp": {
+      "quote": "none",
+      "reason": "quote too short to be meaningful (4 chars)",
+      "url": "https://github.com/mermaid-js/mermaid-cli",
+      "verdict": "FAIL"
+    },
+    "surface_breadth": {
+      "quote": "none",
+      "reason": "quote too short to be meaningful (4 chars)",
+      "url": "https://github.com/mermaid-js/mermaid-cli",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 5,
+    "PARTIAL": 0,
+    "PASS": 1
+  },
+  "mcp": "unknown",
+  "name": "Mermaid CLI",
+  "needs_human": [
+    "auth_methods",
+    "auth_extra_gate",
+    "api_style",
+    "surface_breadth",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Command-line interface for generating diagrams from Mermaid definitions.",
+  "slug": "mermaid-cli",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

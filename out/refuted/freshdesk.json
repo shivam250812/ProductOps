@@ -1,0 +1,139 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "graphql",
+    "none"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "none"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "The page provides information about various pricing plans and features, indicating that developers can sign up for access to the API without needing to contact sales or go through a lengthy approval process."
+  },
+  "category": "Support and Helpdesk",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "self_serve",
+      "quote": "Create a place for customers to submit tickets and self-serve information, powered by a robust knowledge base.",
+      "reason": "The claim that access is solely 'self_serve' is incomplete as it does not mention the additional features available.",
+      "url": "https://freshdesk.com/pricing"
+    },
+    {
+      "field": "api_style",
+      "new_value": "['rest', 'graphql', 'none']",
+      "quote": "Connect Freshdesk with the AI tools and apps your support team already uses.",
+      "reason": "The claim does not provide evidence for the specific API styles available.",
+      "url": "https://freshdesk.com"
+    },
+    {
+      "field": "auth_extra_gate",
+      "new_value": "none",
+      "quote": "Through MCP, bring customer data into everyday workflows and automate support at scale.",
+      "reason": "The claim that there is no extra authentication gate is incomplete as it does not mention the Model Context Protocol (MCP).",
+      "url": "https://freshdesk.com"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "['oauth2', 'api_key', 'none']",
+      "quote": "Connect your business apps Integrate with the tools your team relies on, seamlessly connected with Freshdesk.",
+      "reason": "The claim does not specify the authentication methods available.",
+      "url": "https://freshdesk.com"
+    },
+    {
+      "field": "mcp",
+      "new_value": "official",
+      "quote": "Through MCP, bring customer data into everyday workflows and automate support at scale.",
+      "reason": "The claim that MCP is 'official' is not substantiated in the provided text.",
+      "url": "https://freshdesk.com"
+    },
+    {
+      "field": "surface_breadth",
+      "new_value": "broad",
+      "quote": "Freshdesk brings ready-to-use AI, people, and workflows together, with a guided path to AI adoption, so service improves from day one and becomes increasingly AI-powered over time.",
+      "reason": "The claim of surface breadth being 'broad' is not explicitly supported by the text.",
+      "url": "https://freshdesk.com"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Trusted by 74,000+ Businesses Worldwide",
+    "access_url": "https://freshdesk.com/pricing",
+    "api_style_quote": "Connect your business apps",
+    "api_style_url": "https://freshdesk.com",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Connect Freshdesk with the AI tools and apps your support team already uses. Through MCP, bring customer data into everyday workflows and automate support at scale.",
+    "auth_methods_url": "https://freshdesk.com",
+    "mcp_quote": "Through MCP, bring customer data into everyday workflows and automate support at scale.",
+    "mcp_url": "https://freshdesk.com",
+    "surface_breadth_quote": "Elevate customer experiences with AI",
+    "surface_breadth_url": "https://freshdesk.com"
+  },
+  "gate": {
+    "access": {
+      "quote": "Trusted by 74,000+ Businesses Worldwide",
+      "reason": "",
+      "url": "https://freshdesk.com/pricing",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Connect your business apps",
+      "reason": "",
+      "url": "https://freshdesk.com",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Connect Freshdesk with the AI tools and apps your support team already uses. Through MCP, bring customer data into everyday workflows and automate support at scale.",
+      "reason": "",
+      "url": "https://freshdesk.com",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "Through MCP, bring customer data into everyday workflows and automate support at scale.",
+      "reason": "",
+      "url": "https://freshdesk.com",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "Elevate customer experiences with AI",
+      "reason": "",
+      "url": "https://freshdesk.com",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 0,
+    "PARTIAL": 0,
+    "PASS": 6
+  },
+  "mcp": "official",
+  "name": "Freshdesk",
+  "needs_human": [
+    "access",
+    "api_style",
+    "auth_extra_gate",
+    "auth_methods",
+    "mcp",
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "Freshdesk is a customer support platform that integrates AI and workflows to enhance service efficiency.",
+  "slug": "freshdesk",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

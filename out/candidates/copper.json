@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://copper.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://copper.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://copper.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://copper.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://copper.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://copper.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://copper.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://copper.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://copper.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://copper.com"
+    }
+  ],
+  "name": "Copper",
+  "search_backend": "tavily",
+  "slug": "copper"
+}

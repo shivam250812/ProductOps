@@ -1,0 +1,72 @@
+{
+  "https://podio.com": {
+    "bytes": 3034,
+    "fetched_at": "2026-08-17T12:49:25Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "603a6de08aa58d02",
+    "status": 200
+  },
+  "https://podio.com/api": {
+    "bytes": 1874,
+    "fetched_at": "2026-08-17T12:49:24Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "36a31e7c79a922cd",
+    "status": 200
+  },
+  "https://podio.com/api-reference": {
+    "bytes": 1874,
+    "fetched_at": "2026-08-17T12:49:24Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "44216bfcd3cb4f05",
+    "status": 200
+  },
+  "https://podio.com/developer": {
+    "bytes": 1874,
+    "fetched_at": "2026-08-17T12:49:25Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "d2700d16bb4a20fb",
+    "status": 200
+  },
+  "https://podio.com/developers": {
+    "bytes": 1874,
+    "fetched_at": "2026-08-17T12:49:24Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "ea6ddc5309013035",
+    "status": 200
+  },
+  "https://podio.com/docs": {
+    "bytes": 1874,
+    "fetched_at": "2026-08-17T12:49:24Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "79192a386f28dba8",
+    "status": 200
+  },
+  "https://podio.com/docs/api": {
+    "bytes": 1874,
+    "fetched_at": "2026-08-17T12:49:23Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "69725fe386a78997",
+    "status": 200
+  },
+  "https://podio.com/docs/authentication": {
+    "bytes": 1874,
+    "fetched_at": "2026-08-17T12:49:24Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "bda172b15be80334",
+    "status": 200
+  },
+  "https://podio.com/pricing": {
+    "bytes": 1874,
+    "fetched_at": "2026-08-17T12:49:25Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "0be361a283e08f4f",
+    "status": 200
+  },
+  "https://podio.com/reference": {
+    "bytes": 1874,
+    "fetched_at": "2026-08-17T12:49:25Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "958f20be9d3fa112",
+    "status": 200
+  }
+}

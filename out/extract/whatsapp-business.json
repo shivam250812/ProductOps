@@ -1,0 +1,34 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "bearer_token"
+  ],
+  "blocker": "",
+  "category": "Communications and Messaging",
+  "evidence": {
+    "access_quote": "\"Start building conversational experiences that delight your customers\"",
+    "access_url": "https://developers.facebook.com/docs/whatsapp",
+    "api_style_quote": "\"WhatsApp Business Platform—our enterprise-grade APIs for messaging and calling.\"",
+    "api_style_url": "https://developers.facebook.com/docs/whatsapp",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "\"Authorization\": \"Bearer <ACCESS_TOKEN>\"",
+    "auth_methods_url": "https://developers.facebook.com/docs/whatsapp",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "\"Drive revenue growth, boost efficiency, and deliver exceptional customer experiences with the WhatsApp Business Platform\"",
+    "surface_breadth_url": "https://developers.facebook.com/docs/whatsapp"
+  },
+  "mcp": "unknown",
+  "name": "WhatsApp Business",
+  "notes": "",
+  "one_liner": "WhatsApp Business Platform provides enterprise-grade APIs for messaging and calling.",
+  "slug": "whatsapp-business",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

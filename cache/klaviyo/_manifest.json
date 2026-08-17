@@ -1,0 +1,72 @@
+{
+  "https://developers.klaviyo.com": {
+    "bytes": 4608,
+    "fetched_at": "2026-08-17T12:50:10Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "2310919871ea78dd",
+    "status": 200
+  },
+  "https://developers.klaviyo.com/api": {
+    "bytes": 9208,
+    "fetched_at": "2026-08-17T12:50:09Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "e4dad5b295fc06e4",
+    "status": 200
+  },
+  "https://developers.klaviyo.com/api-reference": {
+    "bytes": 4608,
+    "fetched_at": "2026-08-17T12:50:07Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "a288fae9d57a6dba",
+    "status": 200
+  },
+  "https://developers.klaviyo.com/developer": {
+    "bytes": 4608,
+    "fetched_at": "2026-08-17T12:50:11Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "c80a7cd24f9a9eb0",
+    "status": 200
+  },
+  "https://developers.klaviyo.com/developers": {
+    "bytes": 4608,
+    "fetched_at": "2026-08-17T12:50:10Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "0b2a55b2e613830d",
+    "status": 200
+  },
+  "https://developers.klaviyo.com/docs": {
+    "bytes": 4608,
+    "fetched_at": "2026-08-17T12:50:09Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "53a95293108330c8",
+    "status": 200
+  },
+  "https://developers.klaviyo.com/docs/api": {
+    "bytes": 4608,
+    "fetched_at": "2026-08-17T12:50:07Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "1c7926638e1292be",
+    "status": 200
+  },
+  "https://developers.klaviyo.com/docs/authentication": {
+    "bytes": 4608,
+    "fetched_at": "2026-08-17T12:50:07Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "abe3dd23bc398097",
+    "status": 200
+  },
+  "https://developers.klaviyo.com/pricing": {
+    "bytes": 4608,
+    "fetched_at": "2026-08-17T12:50:10Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "f827134660263a2e",
+    "status": 200
+  },
+  "https://developers.klaviyo.com/reference": {
+    "bytes": 9208,
+    "fetched_at": "2026-08-17T12:50:09Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "7779137386daa0fd",
+    "status": 200
+  }
+}

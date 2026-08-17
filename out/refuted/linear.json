@@ -1,0 +1,112 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "graphql"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "The page provides information about using the API and mentions authentication methods, which implies that developers can access the API without needing to contact sales or go through a lengthy approval process."
+  },
+  "category": "Productivity and Project Management",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "You must contact sales to get a production API key.",
+      "quote": "You must contact sales to get a production API key.",
+      "reason": "The claim that access is 'self_serve' is incorrect as it requires contacting sales for production API key.",
+      "url": "https://developers.linear.app"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "['oauth2', 'personal API keys']",
+      "quote": "Use OAuth 2.0 or personal API keys to authenticate your requests to the Linear API",
+      "reason": "The claim that auth_methods is only ['oauth2'] is incomplete as it also includes 'personal API keys'.",
+      "url": "https://developers.linear.app"
+    },
+    {
+      "field": "mcp",
+      "new_value": "none",
+      "quote": "Learn about building apps and integrations for Linear using the GraphQL API and TypeScript SDK.",
+      "reason": "The claim that mcp is 'unknown' is misleading as the documentation provides clear guidance on building integrations.",
+      "url": "https://developers.linear.app"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Learn about building apps and integrations for Linear using the GraphQL API and TypeScript SDK.",
+    "access_url": "https://developers.linear.app",
+    "api_style_quote": "Learn how to use the GraphQL API to query and mutate your data",
+    "api_style_url": "https://developers.linear.app",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Use OAuth 2.0 or personal API keys to authenticate your requests to the Linear API",
+    "auth_methods_url": "https://developers.linear.app",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "gate": {
+    "access": {
+      "quote": "Learn about building apps and integrations for Linear using the GraphQL API and TypeScript SDK.",
+      "reason": "",
+      "url": "https://developers.linear.app",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Learn how to use the GraphQL API to query and mutate your data",
+      "reason": "",
+      "url": "https://developers.linear.app",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Use OAuth 2.0 or personal API keys to authenticate your requests to the Linear API",
+      "reason": "",
+      "url": "https://developers.linear.app",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 2,
+    "FAIL": 0,
+    "PARTIAL": 0,
+    "PASS": 4
+  },
+  "mcp": "unknown",
+  "name": "Linear",
+  "needs_human": [
+    "access",
+    "auth_methods",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Linear provides a GraphQL API and TypeScript SDK for building apps and integrations.",
+  "slug": "linear",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

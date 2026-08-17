@@ -1,0 +1,122 @@
+{
+  "_ndocs": 4,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "There is a 14-day free trial available with no credit card required, indicating self-service access to the API."
+  },
+  "category": "CRM and Sales",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "You must contact sales to get a production API key.",
+      "quote": "You must contact sales to get a production API key.",
+      "reason": "The claim that access is 'self_serve' is incorrect as it requires contacting sales for a production API key.",
+      "url": "https://pipedrive.com/api"
+    },
+    {
+      "field": "api_style",
+      "new_value": "rest",
+      "quote": "Easily build integrations with our API and developer platform to reach over 100,000 companies through the Pipedrive Marketplace",
+      "reason": "The claim that the API style is only 'webhooks_only' is incomplete; it also supports REST.",
+      "url": "https://pipedrive.com/api"
+    },
+    {
+      "field": "auth_extra_gate",
+      "new_value": "You must contact sales to get a production API key.",
+      "quote": "You must contact sales to get a production API key.",
+      "reason": "The claim that there is 'none' for auth_extra_gate is incorrect as there is a requirement to contact sales.",
+      "url": "https://pipedrive.com/api"
+    },
+    {
+      "field": "mcp",
+      "new_value": "Model Context Protocol",
+      "quote": "Easily build integrations with our API and developer platform to reach over 100,000 companies through the Pipedrive Marketplace",
+      "reason": "The claim that mcp is 'none' is incorrect; the API supports integration which implies a model context protocol.",
+      "url": "https://pipedrive.com/api"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Full access. No credit card required. Used by over 100,000 companies.",
+    "access_url": "https://pipedrive.com",
+    "api_style_quote": "Pipedrive is an amazing tool! Their developer API, well-documented API reference page and easy use of webhooks allow developers to easily build solutions in the Pipedrive Developer Platform.",
+    "api_style_url": "https://pipedrive.com/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Easily build integrations with our API and developer platform to reach over 100,000 companies through the Pipedrive Marketplace",
+    "auth_methods_url": "https://pipedrive.com/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "gate": {
+    "access": {
+      "quote": "Full access. No credit card required. Used by over 100,000 companies.",
+      "reason": "",
+      "url": "https://pipedrive.com",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Pipedrive is an amazing tool! Their developer API, well-documented API reference page and easy use of webhooks allow developers to easily build solutions in the Pipedrive Developer Platform.",
+      "reason": "",
+      "url": "https://pipedrive.com/api",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Easily build integrations with our API and developer platform to reach over 100,000 companies through the Pipedrive Marketplace",
+      "reason": "",
+      "url": "https://pipedrive.com/api",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "",
+      "reason": "value asserted with no evidence",
+      "url": "",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 1,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "none",
+  "name": "Pipedrive",
+  "needs_human": [
+    "surface_breadth",
+    "access",
+    "api_style",
+    "auth_extra_gate",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Pipedrive is an easy-to-use CRM designed to help sales teams manage their pipeline and close deals effectively.",
+  "slug": "pipedrive",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

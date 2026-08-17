@@ -1,0 +1,83 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Productivity and Project Management",
+  "evidence": {
+    "access_quote": "Build apps to integrate with Atlassian's cloud.",
+    "access_url": "https://developer.atlassian.com/api-reference",
+    "api_style_quote": "Cloud apps are developed differently than Data Center apps.",
+    "api_style_url": "https://developer.atlassian.com/api-reference",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Cloud apps are developed differently than Data Center apps.",
+    "auth_methods_url": "https://developer.atlassian.com/api-reference",
+    "mcp_quote": "Unlock the full potential of Atlassian's platform.",
+    "mcp_url": "https://developer.atlassian.com",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "gate": {
+    "access": {
+      "quote": "Build apps to integrate with Atlassian's cloud.",
+      "reason": "",
+      "url": "https://developer.atlassian.com/api-reference",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Cloud apps are developed differently than Data Center apps.",
+      "reason": "",
+      "url": "https://developer.atlassian.com/api-reference",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Cloud apps are developed differently than Data Center apps.",
+      "reason": "",
+      "url": "https://developer.atlassian.com/api-reference",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "Unlock the full potential of Atlassian's platform.",
+      "reason": "5/5 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://developer.atlassian.com",
+      "verdict": "PARTIAL"
+    },
+    "surface_breadth": {
+      "quote": "",
+      "reason": "value asserted with no evidence",
+      "url": "",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 1,
+    "PARTIAL": 1,
+    "PASS": 4
+  },
+  "mcp": "unknown",
+  "name": "Jira",
+  "needs_human": [
+    "surface_breadth",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Jira is a project management tool that integrates with Atlassian's cloud services.",
+  "slug": "jira",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

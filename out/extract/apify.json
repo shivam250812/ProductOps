@@ -1,0 +1,35 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "bearer_token"
+  ],
+  "blocker": "",
+  "category": "Data, SEO and Scraping",
+  "evidence": {
+    "access_quote": "The Apify API is built around HTTP REST, uses predictable resource-oriented URLs, returns JSON-encoded responses, and uses standard HTTP response codes, authentication, and verbs.",
+    "access_url": "https://docs.apify.com/api",
+    "api_style_quote": "The Apify API is built around HTTP REST, uses predictable resource-oriented URLs, returns JSON-encoded responses, and uses standard HTTP response codes, authentication, and verbs.",
+    "api_style_url": "https://docs.apify.com/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "-H 'Authorization: Bearer <YOUR_API_TOKEN>'",
+    "auth_methods_url": "https://docs.apify.com/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "unknown",
+  "name": "Apify",
+  "notes": "",
+  "one_liner": "Apify provides a REST API for web scraping and data extraction.",
+  "slug": "apify",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

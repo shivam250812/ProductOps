@@ -1,0 +1,35 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "none"
+  ],
+  "blocker": "",
+  "category": "AI, Research and Media-native",
+  "evidence": {
+    "access_quote": "To access Devin, sign up at app.devin.ai. Individual and Teams plans are available.",
+    "access_url": "https://docs.devin.ai",
+    "api_style_quote": "The API is organized into two scopes: Organization API and Enterprise API.",
+    "api_style_url": "https://docs.devin.ai/api-reference",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Both scopes use service user credentials (cog_ prefix).",
+    "auth_methods_url": "https://docs.devin.ai/api-reference",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Here are the types of tasks where Devin excels: Tackling many tasks in parallel, before they end up in your backlog.",
+    "surface_breadth_url": "https://docs.devin.ai"
+  },
+  "mcp": "unknown",
+  "name": "Devin",
+  "notes": "",
+  "one_liner": "Devin is an AI tool designed for parallel task management, code support, and integration building.",
+  "slug": "devin",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

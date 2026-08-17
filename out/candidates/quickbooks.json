@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer.intuit.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer.intuit.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer.intuit.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.intuit.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.intuit.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.intuit.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.intuit.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.intuit.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://developer.intuit.com"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://developer.intuit.com/developer"
+    }
+  ],
+  "name": "QuickBooks",
+  "search_backend": "tavily",
+  "slug": "quickbooks"
+}

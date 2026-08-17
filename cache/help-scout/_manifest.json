@@ -1,0 +1,79 @@
+{
+  "https://helpscout.com": {
+    "bytes": 3054,
+    "fetched_at": "2026-08-17T12:49:45Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "a300de1f825fe211",
+    "status": 200
+  },
+  "https://helpscout.com/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://helpscout.com/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://helpscout.com/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://helpscout.com/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://helpscout.com/docs": {
+    "bytes": 2076,
+    "fetched_at": "2026-08-17T12:49:43Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "f6b00c439a83de32",
+    "status": 200
+  },
+  "https://helpscout.com/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://helpscout.com/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://helpscout.com/pricing": {
+    "bytes": 6367,
+    "fetched_at": "2026-08-17T12:49:44Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "b8ccffd3242eaba4",
+    "status": 200
+  },
+  "https://helpscout.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

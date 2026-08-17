@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer.xero.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer.xero.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer.xero.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.xero.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.xero.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.xero.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.xero.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.xero.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://developer.xero.com"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://developer.xero.com/developer"
+    }
+  ],
+  "name": "Xero",
+  "search_backend": "tavily",
+  "slug": "xero"
+}

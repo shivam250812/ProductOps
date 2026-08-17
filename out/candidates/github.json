@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.github.com/rest/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.github.com/rest/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.github.com/rest/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.github.com/rest/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.github.com/rest/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.github.com/rest/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.github.com/rest/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.github.com/rest/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://docs.github.com/rest"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://docs.github.com/rest/docs"
+    }
+  ],
+  "name": "GitHub",
+  "search_backend": "tavily",
+  "slug": "github"
+}

@@ -1,0 +1,35 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Developer, Infra and Data platforms",
+  "evidence": {
+    "access_quote": "All requests must use HTTPS.",
+    "access_url": "https://docs.netlify.com/api",
+    "api_style_quote": "Use the Netlify REST API to manage atomic deploys of your sites and apps, manage form submissions, inject JavaScript snippets, manage DNS, and so much more.",
+    "api_style_url": "https://docs.netlify.com/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Netlify uses OAuth2 for authentication.",
+    "auth_methods_url": "https://docs.netlify.com/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "You can browse the OpenAPI reference for the Netlify API to explore available endpoints.",
+    "surface_breadth_url": "https://docs.netlify.com/api"
+  },
+  "mcp": "unknown",
+  "name": "Netlify",
+  "notes": "",
+  "one_liner": "Netlify provides a REST API for managing deploys, form submissions, and DNS.",
+  "slug": "netlify",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

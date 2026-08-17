@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://docs.sentry.io/api/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.sentry.io/api/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.sentry.io/api/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.sentry.io/api/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.sentry.io/api/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.sentry.io/api/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.sentry.io/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.sentry.io/api/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.sentry.io/api/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.sentry.io/api/api"
+    }
+  ],
+  "name": "Sentry",
+  "search_backend": "tavily",
+  "slug": "sentry"
+}

@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://mongodb.com/docs/atlas/api/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://mongodb.com/docs/atlas/api/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://mongodb.com/docs/atlas/api/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://mongodb.com/docs/atlas/api/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://mongodb.com/docs/atlas/api/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://mongodb.com/docs/atlas/api/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://mongodb.com/docs/atlas/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://mongodb.com/docs/atlas/api/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://mongodb.com/docs/atlas/api/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://mongodb.com/docs/atlas/api/api"
+    }
+  ],
+  "name": "MongoDB Atlas",
+  "search_backend": "tavily",
+  "slug": "mongodb-atlas"
+}

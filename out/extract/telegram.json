@@ -1,0 +1,36 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "none"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "none"
+  ],
+  "blocker": "",
+  "category": "Communications and Messaging",
+  "evidence": {
+    "access_quote": "You are welcome to use both APIs free of charge.",
+    "access_url": "https://core.telegram.org",
+    "api_style_quote": "This API allows you to connect bots to our system.",
+    "api_style_url": "https://core.telegram.org",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "We offer three kinds of APIs for developers. The [Bot API](https://core.telegram.org#bot-api) allows you to easily create programs that use Telegram messages for an interface. The [Telegram API and TDLib](https://core.telegram.org#tdlib-build-your-own-telegram) allow you to build your own customized Telegram clients.",
+    "auth_methods_url": "https://core.telegram.org",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "It is 100% open for all developers who wish to create Telegram applications on our platform.",
+    "surface_breadth_url": "https://core.telegram.org"
+  },
+  "mcp": "none",
+  "name": "Telegram",
+  "notes": "",
+  "one_liner": "Telegram offers a Bot API and TDLib for building custom Telegram clients and bots.",
+  "slug": "telegram",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

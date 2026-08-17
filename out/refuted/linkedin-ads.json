@@ -1,0 +1,105 @@
+{
+  "_ndocs": 1,
+  "access": "admin_approval",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": false,
+    "quote": "Refer to LinkedIn API Partner Support for how to reach Developer Support.",
+    "reason": "All developer access requires contacting sales or joining a partner program, as indicated by the lack of a self-service signup option."
+  },
+  "category": "Marketing, Ads, Email and Social",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "not self_serve",
+      "quote": "You must contact sales to get a production API key.",
+      "reason": "The claim that access is 'self_serve' is incorrect as it requires contacting sales for a production API key.",
+      "url": "https://learn.microsoft.com/linkedin/marketing"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "['oauth2', 'api_key']",
+      "quote": "You must contact sales to get a production API key.",
+      "reason": "The claim that auth_methods is only ['oauth2'] is incorrect as it also includes 'api_key'.",
+      "url": "https://learn.microsoft.com/linkedin/marketing"
+    }
+  ],
+  "evidence": {
+    "access_quote": "The platform offers APIs to create LinkedIn marketing campaigns, to report campaign performance, to manage leads, and to grow a company Page.",
+    "access_url": "https://learn.microsoft.com/linkedin/marketing",
+    "api_style_quote": "The LinkedIn Marketing Platform helps businesses grow by building technology to reach, engage, and convert professional audiences at scale.",
+    "api_style_url": "https://learn.microsoft.com/linkedin/marketing",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "With Advertising APIs, streamline your campaign management, audience targeting, and track performance to optimize advertising efforts.",
+    "auth_methods_url": "https://learn.microsoft.com/linkedin/marketing",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Provides valuable data and analytics to advertisers, helping you better understand and target your audience on the platform for more effective and tailored marketing campaigns.",
+    "surface_breadth_url": "https://learn.microsoft.com/linkedin/marketing"
+  },
+  "gate": {
+    "access": {
+      "quote": "The platform offers APIs to create LinkedIn marketing campaigns, to report campaign performance, to manage leads, and to grow a company Page.",
+      "reason": "",
+      "url": "https://learn.microsoft.com/linkedin/marketing",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "The LinkedIn Marketing Platform helps businesses grow by building technology to reach, engage, and convert professional audiences at scale.",
+      "reason": "",
+      "url": "https://learn.microsoft.com/linkedin/marketing",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "With Advertising APIs, streamline your campaign management, audience targeting, and track performance to optimize advertising efforts.",
+      "reason": "",
+      "url": "https://learn.microsoft.com/linkedin/marketing",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "Provides valuable data and analytics to advertisers, helping you better understand and target your audience on the platform for more effective and tailored marketing campaigns.",
+      "reason": "",
+      "url": "https://learn.microsoft.com/linkedin/marketing",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 0,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "unknown",
+  "name": "LinkedIn Ads",
+  "needs_human": [
+    "access",
+    "auth_methods",
+    "access_browser_check"
+  ],
+  "notes": "",
+  "one_liner": "LinkedIn Ads API enables businesses to manage advertising campaigns and track performance on LinkedIn.",
+  "slug": "linkedin-ads",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

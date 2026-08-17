@@ -1,0 +1,35 @@
+{
+  "_ndocs": 6,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "CRM and Sales",
+  "evidence": {
+    "access_quote": "Podio supports businesses of all sizes streamline operations, improve visibility and make more informed decisions.",
+    "access_url": "https://podio.com/api",
+    "api_style_quote": "Podio helps you structure, scale and simplify work—on your terms.",
+    "api_style_url": "https://podio.com/api-reference",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Podio supports building digital workspaces tailored to your team's unique processes.",
+    "auth_methods_url": "https://podio.com/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "unknown",
+  "name": "Podio",
+  "notes": "",
+  "one_liner": "Podio is a work-management platform that unifies and automates workflows with no-code tools.",
+  "slug": "podio",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

@@ -1,0 +1,78 @@
+{
+  "https://zendesk.com": {
+    "bytes": 2526,
+    "fetched_at": "2026-08-17T12:49:36Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "8708a70e240bfa17",
+    "status": 200
+  },
+  "https://zendesk.com/api": {
+    "bytes": 3305,
+    "fetched_at": "2026-08-17T12:49:35Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "396e767524a8c5ee",
+    "status": 200
+  },
+  "https://zendesk.com/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://zendesk.com/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://zendesk.com/developers": {
+    "bytes": 3032,
+    "fetched_at": "2026-08-17T12:49:33Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "103140052ffac441",
+    "status": 200
+  },
+  "https://zendesk.com/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://zendesk.com/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://zendesk.com/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://zendesk.com/pricing": {
+    "bytes": 13140,
+    "fetched_at": "2026-08-17T12:49:37Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "773031e92c771268",
+    "status": 200
+  },
+  "https://zendesk.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://ipayx.ai/docs/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://ipayx.ai/docs/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://ipayx.ai/docs/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://ipayx.ai/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://ipayx.ai/docs/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://ipayx.ai/docs/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://ipayx.ai/docs/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://ipayx.ai/docs/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://ipayx.ai/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://ipayx.ai/docs/docs"
+    }
+  ],
+  "name": "iPayX",
+  "search_backend": "tavily",
+  "slug": "ipayx"
+}

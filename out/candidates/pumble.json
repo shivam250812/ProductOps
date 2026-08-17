@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://pumble.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://pumble.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://pumble.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://pumble.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://pumble.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://pumble.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://pumble.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://pumble.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://pumble.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://pumble.com"
+    }
+  ],
+  "name": "Pumble",
+  "search_backend": "tavily",
+  "slug": "pumble"
+}

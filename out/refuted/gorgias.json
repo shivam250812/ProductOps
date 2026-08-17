@@ -1,0 +1,115 @@
+{
+  "_ndocs": 2,
+  "access": "unknown",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "blocker": "",
+  "category": "Support and Helpdesk",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "unknown",
+      "quote": "Every conversation is a revenue opportunity. Here's the proof.",
+      "reason": "The claim of 'unknown' access is contradicted by the clear emphasis on revenue opportunities, suggesting that access is indeed defined and purposeful.",
+      "url": "https://gorgias.com"
+    },
+    {
+      "field": "api_style",
+      "new_value": "rest",
+      "quote": "One unified inbox across every channel, with live Shopify data and full customer context built into every conversation.",
+      "reason": "The claim of 'rest' API style is not supported by the provided text, which does not mention any specific API style.",
+      "url": "https://gorgias.com"
+    },
+    {
+      "field": "auth_extra_gate",
+      "new_value": "none",
+      "quote": "Automate 60% of support",
+      "reason": "The claim of 'none' for auth_extra_gate is incomplete as it does not address the automation capabilities that may imply additional authentication requirements.",
+      "url": "https://gorgias.com"
+    },
+    {
+      "field": "mcp",
+      "new_value": "unknown",
+      "quote": "Built on a direct OpenAI partnership. Deeper model access. AI fine-tuned for product recommendations, order management, and brand voice. A real integration.",
+      "reason": "The claim of 'unknown' for mcp is contradicted by the mention of a direct partnership with OpenAI, indicating a specific model context protocol.",
+      "url": "https://gorgias.com"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Gorgias offers a free trial, allowing developers to access the platform and its features without immediate payment.",
+    "access_url": "https://gorgias.com/pricing",
+    "api_style_quote": "One unified inbox across every channel, with live Shopify data and full customer context built into every conversation.",
+    "api_style_url": "https://gorgias.com",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Gorgias unifies AI and the inbox in a single platform, so agents and automation share context, resulting in faster, more accurate responses.",
+    "auth_methods_url": "https://gorgias.com",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Every feature based on how Shopify brands actually work.",
+    "surface_breadth_url": "https://gorgias.com"
+  },
+  "gate": {
+    "access": {
+      "quote": "Gorgias offers a free trial, allowing developers to access the platform and its features without immediate payment.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://gorgias.com/pricing",
+      "verdict": "FAIL"
+    },
+    "api_style": {
+      "quote": "One unified inbox across every channel, with live Shopify data and full customer context built into every conversation.",
+      "reason": "",
+      "url": "https://gorgias.com",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Gorgias unifies AI and the inbox in a single platform, so agents and automation share context, resulting in faster, more accurate responses.",
+      "reason": "",
+      "url": "https://gorgias.com",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "Every feature based on how Shopify brands actually work.",
+      "reason": "",
+      "url": "https://gorgias.com",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 1,
+    "PARTIAL": 0,
+    "PASS": 4
+  },
+  "mcp": "unknown",
+  "name": "Gorgias",
+  "needs_human": [
+    "access",
+    "api_style",
+    "auth_extra_gate",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Gorgias is a unified helpdesk and AI agent platform designed to enhance customer support and drive sales for ecommerce brands.",
+  "slug": "gorgias",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

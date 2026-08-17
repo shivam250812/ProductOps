@@ -1,0 +1,35 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Support and Helpdesk",
+  "evidence": {
+    "access_quote": "Get up and running in days, not months, with minimal IT maintenance required.",
+    "access_url": "https://gladly.com/developers",
+    "api_style_quote": "Build integrations that scale App Platform provides the APIs, SDKs, and developer tools you need to connect your systems to Gladly across every channel.",
+    "api_style_url": "https://gladly.com/developers",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "SOC 2-certified infrastructure, OAuth authentication, and enterprise-grade privacy controls.",
+    "auth_methods_url": "https://gladly.com/developers",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Gladly can automatically resolve most conversations, or it can work hand in hand with support reps in Gladly Team or your CX platform.",
+    "surface_breadth_url": "https://gladly.com/developers"
+  },
+  "mcp": "unknown",
+  "name": "Gladly",
+  "notes": "",
+  "one_liner": "Gladly provides an API and tools for customer experience automation across multiple channels.",
+  "slug": "gladly",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

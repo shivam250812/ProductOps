@@ -1,0 +1,34 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Marketing, Ads, Email and Social",
+  "evidence": {
+    "access_quote": "Get started with the Twilio SendGrid Mail Send API and the open-source SDKs.",
+    "access_url": "https://sendgrid.com/docs",
+    "api_style_quote": "Twilio SendGrid Email API and SMTP service",
+    "api_style_url": "https://sendgrid.com/docs",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "const sgMail = require('@sendgrid/mail');sgMail.setApiKey(process.env.SENDGRID_API_KEY);",
+    "auth_methods_url": "https://sendgrid.com/docs",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Twilio SendGrid offers tools that build your email communications program.",
+    "surface_breadth_url": "https://sendgrid.com/docs"
+  },
+  "mcp": "none",
+  "name": "SendGrid",
+  "notes": "",
+  "one_liner": "Twilio SendGrid provides transactional and marketing email solutions.",
+  "slug": "sendgrid",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

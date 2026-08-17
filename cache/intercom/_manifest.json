@@ -1,0 +1,78 @@
+{
+  "https://intercom.com": {
+    "bytes": 2201,
+    "fetched_at": "2026-08-17T12:49:36Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "dc4994e7e6f89f66",
+    "status": 200
+  },
+  "https://intercom.com/api": {
+    "bytes": 928,
+    "fetched_at": "2026-08-17T12:49:33Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "68071a875f251f3e",
+    "status": 200
+  },
+  "https://intercom.com/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://intercom.com/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://intercom.com/developers": {
+    "bytes": 928,
+    "fetched_at": "2026-08-17T12:49:32Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "8c96217b9ab5b90d",
+    "status": 200
+  },
+  "https://intercom.com/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://intercom.com/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://intercom.com/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://intercom.com/pricing": {
+    "bytes": 6663,
+    "fetched_at": "2026-08-17T12:49:35Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "a69bd7f5e57a9304",
+    "status": 200
+  },
+  "https://intercom.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

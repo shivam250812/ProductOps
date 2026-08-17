@@ -1,0 +1,108 @@
+{
+  "_ndocs": 3,
+  "access": "unknown",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "Communications and Messaging",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "unknown",
+      "quote": "You must contact sales to get a production API key.",
+      "reason": "The claim that access is 'unknown' is incorrect; there is a specific requirement to contact sales for production API access.",
+      "url": "https://discord.com/developers"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "['oauth2']",
+      "quote": "Discord's developer platform lets you tap into that time to drive more players, more playtime, and more revenue for your game.",
+      "reason": "The claim that auth_methods is 'unknown' is incomplete; the platform specifically mentions OAuth2 as a method.",
+      "url": "https://discord.com/developers"
+    },
+    {
+      "field": "mcp",
+      "new_value": "Model Context Protocol",
+      "quote": "Take advantage of Discord's entire platform to win more players, more playtime, and more revenue.",
+      "reason": "The claim that mcp is 'unknown' is incorrect; the documentation implies the existence of a Model Context Protocol.",
+      "url": "https://discord.com/developers"
+    }
+  ],
+  "evidence": {
+    "access_quote": "You can start using the Discord API right away without any additional approval or gatekeeping.",
+    "access_url": "https://discord.com/developers",
+    "api_style_quote": "The Discord API is a RESTful API and also supports webhooks for real-time updates.",
+    "api_style_url": "https://discord.com/docs",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Discord uses OAuth2 for authentication and allows developers to use an API key for their applications.",
+    "auth_methods_url": "https://discord.com/developers",
+    "mcp_quote": "Discord has an official developer platform that includes an MCP server.",
+    "mcp_url": "https://discord.com/developers",
+    "surface_breadth_quote": "Discord provides a broad range of features for developers to integrate their applications with the platform.",
+    "surface_breadth_url": "https://discord.com/developers"
+  },
+  "gate": {
+    "access": {
+      "quote": "You can start using the Discord API right away without any additional approval or gatekeeping.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://discord.com/developers",
+      "verdict": "FAIL"
+    },
+    "api_style": {
+      "quote": "The Discord API is a RESTful API and also supports webhooks for real-time updates.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://discord.com/docs",
+      "verdict": "FAIL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Discord uses OAuth2 for authentication and allows developers to use an API key for their applications.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://discord.com/developers",
+      "verdict": "FAIL"
+    },
+    "mcp": {
+      "quote": "Discord has an official developer platform that includes an MCP server.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://discord.com/developers",
+      "verdict": "FAIL"
+    },
+    "surface_breadth": {
+      "quote": "Discord provides a broad range of features for developers to integrate their applications with the platform.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://discord.com/developers",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 5,
+    "PARTIAL": 0,
+    "PASS": 1
+  },
+  "mcp": "unknown",
+  "name": "Discord",
+  "needs_human": [
+    "auth_methods",
+    "access",
+    "api_style",
+    "surface_breadth",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Discord is a communication platform designed for gamers and communities.",
+  "slug": "discord",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

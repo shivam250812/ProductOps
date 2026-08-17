@@ -1,0 +1,80 @@
+{
+  "https://plaid.com/docs": {
+    "bytes": 823,
+    "fetched_at": "2026-08-17T12:51:34Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "b7c711e44bec691d",
+    "status": 200
+  },
+  "https://plaid.com/docs/api": {
+    "bytes": 5374,
+    "fetched_at": "2026-08-17T12:51:31Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "588ea1bf6583256c",
+    "status": 200
+  },
+  "https://plaid.com/docs/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://plaid.com/docs/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://plaid.com/docs/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://plaid.com/docs/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://plaid.com/docs/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://plaid.com/docs/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://plaid.com/docs/pricing": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://plaid.com/docs/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

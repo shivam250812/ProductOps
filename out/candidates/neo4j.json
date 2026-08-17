@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://neo4j.com/docs/api/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://neo4j.com/docs/api/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://neo4j.com/docs/api/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://neo4j.com/docs/api/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://neo4j.com/docs/api/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://neo4j.com/docs/api/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://neo4j.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://neo4j.com/docs/api/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://neo4j.com/docs/api/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://neo4j.com/docs/api/api"
+    }
+  ],
+  "name": "Neo4j",
+  "search_backend": "tavily",
+  "slug": "neo4j"
+}

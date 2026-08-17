@@ -1,0 +1,75 @@
+{
+  "https://twilio.com": {
+    "bytes": 932,
+    "fetched_at": "2026-08-17T12:49:55Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "79b78dba22f3d571",
+    "status": 200
+  },
+  "https://twilio.com/api": {
+    "bytes": 2570,
+    "fetched_at": "2026-08-17T12:49:52Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "d3da3d006665ea84",
+    "status": 200
+  },
+  "https://twilio.com/api-reference": {
+    "bytes": 2570,
+    "fetched_at": "2026-08-17T12:49:50Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "52b5959e8e7d1525",
+    "status": 200
+  },
+  "https://twilio.com/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://twilio.com/developers": {
+    "bytes": 4321,
+    "fetched_at": "2026-08-17T12:49:50Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "2f8b420f487cd695",
+    "status": 200
+  },
+  "https://twilio.com/docs": {
+    "bytes": 5191,
+    "fetched_at": "2026-08-17T12:49:51Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "7e647f55ebbe9792",
+    "status": 200
+  },
+  "https://twilio.com/docs/api": {
+    "bytes": 5191,
+    "fetched_at": "2026-08-17T12:49:47Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "a23ad21e20193f3c",
+    "status": 200
+  },
+  "https://twilio.com/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://twilio.com/pricing": {
+    "bytes": 5193,
+    "fetched_at": "2026-08-17T12:49:54Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "4d1bfb5fa55019c7",
+    "status": 200
+  },
+  "https://twilio.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

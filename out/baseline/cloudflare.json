@@ -1,0 +1,37 @@
+{
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "graphql",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "none"
+  ],
+  "blocker": "",
+  "category": "Developer, Infra and Data platforms",
+  "evidence": {
+    "access_quote": "",
+    "access_url": "",
+    "api_style_quote": "",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "",
+    "auth_methods_url": "",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "official",
+  "name": "Cloudflare",
+  "notes": "Cloudflare has a wide range of APIs for various services, and developers can access them without needing to contact sales.",
+  "one_liner": "Cloudflare provides a suite of tools for web performance and security, including CDN, DDoS protection, and DNS services.",
+  "slug": "cloudflare",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

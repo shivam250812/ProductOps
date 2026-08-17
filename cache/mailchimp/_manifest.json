@@ -1,0 +1,73 @@
+{
+  "https://mailchimp.com/developer": {
+    "bytes": 1796,
+    "fetched_at": "2026-08-17T12:50:10Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "1dbc1c5104684f0f",
+    "status": 200
+  },
+  "https://mailchimp.com/developer/api": {
+    "bytes": 14758,
+    "fetched_at": "2026-08-17T12:50:09Z",
+    "fetcher": "firecrawl",
+    "key": "ac4eaed080817c72",
+    "status": 200
+  },
+  "https://mailchimp.com/developer/api-reference": {
+    "bytes": 1796,
+    "fetched_at": "2026-08-17T12:50:06Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "b04a714648367f07",
+    "status": 200
+  },
+  "https://mailchimp.com/developer/developer": {
+    "bytes": 1796,
+    "fetched_at": "2026-08-17T12:50:09Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "7f8776618dc4beab",
+    "status": 200
+  },
+  "https://mailchimp.com/developer/developers": {
+    "bytes": 1796,
+    "fetched_at": "2026-08-17T12:50:06Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "4a0149845b5c868e",
+    "status": 200
+  },
+  "https://mailchimp.com/developer/docs": {
+    "bytes": 1796,
+    "fetched_at": "2026-08-17T12:50:06Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "5c7c9244a87ae46a",
+    "status": 200
+  },
+  "https://mailchimp.com/developer/docs/api": {
+    "bytes": 1796,
+    "fetched_at": "2026-08-17T12:50:06Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "fd19ca5d7dfef22b",
+    "status": 200
+  },
+  "https://mailchimp.com/developer/docs/authentication": {
+    "bytes": 1796,
+    "fetched_at": "2026-08-17T12:50:06Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "d05508813e48df78",
+    "status": 200
+  },
+  "https://mailchimp.com/developer/pricing": {
+    "bytes": 1796,
+    "fetched_at": "2026-08-17T12:50:06Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "3d86d88fba1a0e1a",
+    "status": 200
+  },
+  "https://mailchimp.com/developer/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  }
+}

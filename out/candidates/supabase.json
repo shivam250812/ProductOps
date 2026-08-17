@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://supabase.com/docs/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://supabase.com/docs/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://supabase.com/docs/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://supabase.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://supabase.com/docs/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://supabase.com/docs/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://supabase.com/docs/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://supabase.com/docs/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://supabase.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://supabase.com/docs/docs"
+    }
+  ],
+  "name": "Supabase",
+  "search_backend": "tavily",
+  "slug": "supabase"
+}

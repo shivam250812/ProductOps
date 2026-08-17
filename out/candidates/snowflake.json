@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.snowflake.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.snowflake.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.snowflake.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.snowflake.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.snowflake.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.snowflake.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.snowflake.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.snowflake.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://docs.snowflake.com"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://docs.snowflake.com/docs"
+    }
+  ],
+  "name": "Snowflake",
+  "search_backend": "tavily",
+  "slug": "snowflake"
+}

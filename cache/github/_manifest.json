@@ -1,0 +1,80 @@
+{
+  "https://docs.github.com/rest": {
+    "bytes": 1905,
+    "fetched_at": "2026-08-17T12:50:48Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "9fa2ad738babceb1",
+    "status": 200
+  },
+  "https://docs.github.com/rest/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://docs.github.com/rest/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://docs.github.com/rest/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://docs.github.com/rest/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://docs.github.com/rest/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://docs.github.com/rest/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://docs.github.com/rest/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://docs.github.com/rest/pricing": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://docs.github.com/rest/reference": {
+    "bytes": 1905,
+    "fetched_at": "2026-08-17T12:50:48Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "4ed82935990be84a",
+    "status": 200
+  }
+}

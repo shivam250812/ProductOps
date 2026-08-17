@@ -1,0 +1,82 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "unknown",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "blocker": "",
+  "category": "Productivity and Project Management",
+  "evidence": {
+    "access_quote": "Airtable's structured field types, relational links, and built-in automations make it a rich data layer for AI agents.",
+    "access_url": "https://airtable.com/developers",
+    "api_style_quote": "Airtable is model agnostic and works with the AI tools your team already use.",
+    "api_style_url": "https://airtable.com/developers",
+    "auth_extra_gate_quote": "none",
+    "auth_extra_gate_url": "https://airtable.com/developers",
+    "auth_methods_quote": "Connects in one click via OAuth.",
+    "auth_methods_url": "https://airtable.com/developers",
+    "mcp_quote": "The Airtable MCP server gives agents your base's full structure — field types, relationships, and views — so they can make context-aware decisions.",
+    "mcp_url": "https://airtable.com/developers",
+    "surface_breadth_quote": "Airtable provides a rich data layer for AI agents with structured fields and relational links.",
+    "surface_breadth_url": "https://airtable.com/developers"
+  },
+  "gate": {
+    "access": {
+      "quote": "Airtable's structured field types, relational links, and built-in automations make it a rich data layer for AI agents.",
+      "reason": "",
+      "url": "https://airtable.com/developers",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Airtable is model agnostic and works with the AI tools your team already use.",
+      "reason": "",
+      "url": "https://airtable.com/developers",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "none",
+      "reason": "quote too short to be meaningful (4 chars)",
+      "url": "https://airtable.com/developers",
+      "verdict": "FAIL"
+    },
+    "auth_methods": {
+      "quote": "Connects in one click via OAuth.",
+      "reason": "",
+      "url": "https://airtable.com/developers",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "The Airtable MCP server gives agents your base's full structure — field types, relationships, and views — so they can make context-aware decisions.",
+      "reason": "",
+      "url": "https://airtable.com/developers",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "Airtable provides a rich data layer for AI agents with structured fields and relational links.",
+      "reason": "10/11 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://airtable.com/developers",
+      "verdict": "PARTIAL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 1,
+    "PARTIAL": 1,
+    "PASS": 4
+  },
+  "mcp": "official",
+  "name": "Airtable",
+  "needs_human": [
+    "auth_extra_gate",
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "Airtable provides a rich data layer for AI agents with structured fields and relational links.",
+  "slug": "airtable",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

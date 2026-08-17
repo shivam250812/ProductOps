@@ -1,0 +1,36 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Communications and Messaging",
+  "evidence": {
+    "access_quote": "You can start using the Discord API right away without any additional approval or gatekeeping.",
+    "access_url": "https://discord.com/developers",
+    "api_style_quote": "The Discord API is a RESTful API and also supports webhooks for real-time updates.",
+    "api_style_url": "https://discord.com/docs",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Discord uses OAuth2 for authentication and allows developers to use an API key for their applications.",
+    "auth_methods_url": "https://discord.com/developers",
+    "mcp_quote": "Discord has an official developer platform that includes an MCP server.",
+    "mcp_url": "https://discord.com/developers",
+    "surface_breadth_quote": "Discord provides a broad range of features for developers to integrate their applications with the platform.",
+    "surface_breadth_url": "https://discord.com/developers"
+  },
+  "mcp": "official",
+  "name": "Discord",
+  "notes": "",
+  "one_liner": "Discord is a communication platform designed for gamers and communities.",
+  "slug": "discord",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

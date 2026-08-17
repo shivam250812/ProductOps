@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://plain.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://plain.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://plain.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://plain.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://plain.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://plain.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://plain.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://plain.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://plain.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://plain.com"
+    }
+  ],
+  "name": "Plain",
+  "search_backend": "tavily",
+  "slug": "plain"
+}

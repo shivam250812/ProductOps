@@ -1,0 +1,35 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Communications and Messaging",
+  "evidence": {
+    "access_quote": "After your 14-day trial expires you will need to purchase a subscription to convert your trial account into a permanent account with all your data, and integrations and advanced features squarely intact.",
+    "access_url": "https://zoho.com/cliq/pricing",
+    "api_style_quote": "Features that power your team's productivity",
+    "api_style_url": "https://zoho.com/cliq",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Zoho Cliq supports teams of all sizes, empowering almost 500,000 users globally",
+    "auth_methods_url": "https://zoho.com/cliq",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "No matter the industry, communication is key. Zoho Cliq is designed to accommodate all kinds of teams and businesses.",
+    "surface_breadth_url": "https://zoho.com/cliq"
+  },
+  "mcp": "unknown",
+  "name": "Zoho Cliq",
+  "notes": "",
+  "one_liner": "Zoho Cliq is a communication and collaboration tool designed for teams of all sizes.",
+  "slug": "zoho-cliq",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

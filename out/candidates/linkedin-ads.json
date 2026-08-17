@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://learn.microsoft.com/linkedin/marketing/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://learn.microsoft.com/linkedin/marketing/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://learn.microsoft.com/linkedin/marketing/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://learn.microsoft.com/linkedin/marketing/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://learn.microsoft.com/linkedin/marketing/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://learn.microsoft.com/linkedin/marketing/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://learn.microsoft.com/linkedin/marketing/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://learn.microsoft.com/linkedin/marketing/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://learn.microsoft.com/linkedin/marketing/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://learn.microsoft.com/linkedin/marketing"
+    }
+  ],
+  "name": "LinkedIn Ads",
+  "search_backend": "tavily",
+  "slug": "linkedin-ads"
+}

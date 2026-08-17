@@ -1,0 +1,80 @@
+{
+  "https://supabase.com/docs": {
+    "bytes": 1323,
+    "fetched_at": "2026-08-17T12:50:52Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "bce031a97618e1f9",
+    "status": 200
+  },
+  "https://supabase.com/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://supabase.com/docs/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://supabase.com/docs/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://supabase.com/docs/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://supabase.com/docs/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://supabase.com/docs/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://supabase.com/docs/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://supabase.com/docs/pricing": {
+    "bytes": 16069,
+    "fetched_at": "2026-08-17T12:50:51Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "c95e25ec86c30ec0",
+    "status": 200
+  },
+  "https://supabase.com/docs/reference": {
+    "bytes": 329,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "Support and Helpdesk",
+  "evidence": {
+    "access_quote": "Monthly or annual self-serve plans are available (Essential, Advanced)",
+    "access_url": "https://intercom.com/pricing",
+    "api_style_quote": "Create seamless customized experiences in the Intercom Help Desk and Messenger using our APIs and SDKS.",
+    "api_style_url": "https://intercom.com/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Integrate with Intercom by building apps on the complete AI customer service platform.",
+    "auth_methods_url": "https://intercom.com/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "gate": {
+    "access": {
+      "quote": "Monthly or annual self-serve plans are available (Essential, Advanced)",
+      "reason": "",
+      "url": "https://intercom.com/pricing",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Create seamless customized experiences in the Intercom Help Desk and Messenger using our APIs and SDKS.",
+      "reason": "",
+      "url": "https://intercom.com/api",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Integrate with Intercom by building apps on the complete AI customer service platform.",
+      "reason": "8/9 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://intercom.com/api",
+      "verdict": "PARTIAL"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "",
+      "reason": "value asserted with no evidence",
+      "url": "",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 1,
+    "PARTIAL": 1,
+    "PASS": 3
+  },
+  "mcp": "unknown",
+  "name": "Intercom",
+  "needs_human": [
+    "auth_methods",
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "Intercom is an AI-powered helpdesk platform that integrates customer service tools for efficient support.",
+  "slug": "intercom",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://github.com/mermaid-js/mermaid-cli/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://github.com/mermaid-js/mermaid-cli/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://github.com/mermaid-js/mermaid-cli/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://github.com/mermaid-js/mermaid-cli/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://github.com/mermaid-js/mermaid-cli/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://github.com/mermaid-js/mermaid-cli/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://github.com/mermaid-js/mermaid-cli/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://github.com/mermaid-js/mermaid-cli/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://github.com/mermaid-js/mermaid-cli/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://github.com/mermaid-js/mermaid-cli"
+    }
+  ],
+  "name": "Mermaid CLI",
+  "search_backend": "tavily",
+  "slug": "mermaid-cli"
+}

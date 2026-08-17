@@ -1,0 +1,36 @@
+{
+  "_ndocs": 4,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "blocker": "",
+  "category": "CRM and Sales",
+  "evidence": {
+    "access_quote": "Full access. No credit card required. Used by over 100,000 companies.",
+    "access_url": "https://pipedrive.com",
+    "api_style_quote": "Pipedrive is an amazing tool! Their developer API, well-documented API reference page and easy use of webhooks allow developers to easily build solutions in the Pipedrive Developer Platform.",
+    "api_style_url": "https://pipedrive.com/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Easily build integrations with our API and developer platform to reach over 100,000 companies through the Pipedrive Marketplace",
+    "auth_methods_url": "https://pipedrive.com/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "none",
+  "name": "Pipedrive",
+  "notes": "",
+  "one_liner": "Pipedrive is an easy-to-use CRM designed to help sales teams manage their pipeline and close deals effectively.",
+  "slug": "pipedrive",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

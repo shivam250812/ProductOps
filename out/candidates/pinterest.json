@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developers.pinterest.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developers.pinterest.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developers.pinterest.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.pinterest.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.pinterest.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.pinterest.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.pinterest.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developers.pinterest.com"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developers.pinterest.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developers.pinterest.com/developer"
+    }
+  ],
+  "name": "Pinterest",
+  "search_backend": "tavily",
+  "slug": "pinterest"
+}

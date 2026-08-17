@@ -1,0 +1,107 @@
+{
+  "_ndocs": 6,
+  "access": "unknown",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "AI, Research and Media-native",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "Free",
+      "quote": "Free Up to your first 15K credits",
+      "reason": "The researcher claimed access is 'unknown', but the documentation specifies that there is a free tier available.",
+      "url": "https://reducto.ai/pricing"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "['Bearer token']",
+      "quote": "Bearer authentication header of the form Bearer <token>, where <token> is your auth token.",
+      "reason": "The researcher claimed auth_methods is 'unknown', but the documentation clearly states that Bearer token authentication is used.",
+      "url": "https://reducto.ai/docs/authentication"
+    },
+    {
+      "field": "mcp",
+      "new_value": "MCP server",
+      "quote": "you can also copy the below snippet for your AI coding agent to connect to Reducto via the MCP Server",
+      "reason": "The researcher claimed mcp is 'official', but the documentation refers to the MCP server, indicating a specific implementation.",
+      "url": "https://reducto.ai/docs/authentication"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Create a Reducto account Go to [studio.reducto.ai](https://studio.reducto.ai/) and sign up for a free account.",
+    "access_url": "https://reducto.ai/docs/authentication",
+    "api_style_quote": "Reducto's parser reads documents like a human would—capturing layout, structure, and meaning with high accuracy.",
+    "api_style_url": "https://reducto.ai/docs/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Bearer authentication header of the form Bearer <token>, where <token> is your auth token.",
+    "auth_methods_url": "https://reducto.ai/docs/authentication",
+    "mcp_quote": "use the [Reducto MCP server](https://reducto.ai/mcp-server) .",
+    "mcp_url": "https://reducto.ai/docs/authentication",
+    "surface_breadth_quote": "Reducto covers the full lifecycle of document work. Each capability is available as a standalone API endpoint or composed into pipelines.",
+    "surface_breadth_url": "https://reducto.ai/docs"
+  },
+  "gate": {
+    "access": {
+      "quote": "Create a Reducto account Go to [studio.reducto.ai](https://studio.reducto.ai/) and sign up for a free account.",
+      "reason": "7/7 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://reducto.ai/docs/authentication",
+      "verdict": "PARTIAL"
+    },
+    "api_style": {
+      "quote": "Reducto's parser reads documents like a human would—capturing layout, structure, and meaning with high accuracy.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://reducto.ai/docs/api",
+      "verdict": "FAIL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Bearer authentication header of the form Bearer <token>, where <token> is your auth token.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://reducto.ai/docs/authentication",
+      "verdict": "FAIL"
+    },
+    "mcp": {
+      "quote": "use the [Reducto MCP server](https://reducto.ai/mcp-server) .",
+      "reason": "",
+      "url": "https://reducto.ai/docs/authentication",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "Reducto covers the full lifecycle of document work. Each capability is available as a standalone API endpoint or composed into pipelines.",
+      "reason": "",
+      "url": "https://reducto.ai/docs",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 2,
+    "PARTIAL": 1,
+    "PASS": 3
+  },
+  "mcp": "official",
+  "name": "Reducto",
+  "needs_human": [
+    "auth_methods",
+    "access",
+    "api_style",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Reducto is an AI-powered document processing platform that parses, extracts, and edits data from various document types.",
+  "slug": "reducto",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

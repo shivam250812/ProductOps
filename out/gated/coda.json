@@ -1,0 +1,84 @@
+{
+  "_ndocs": 1,
+  "access": "unknown",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "unknown",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "Productivity and Project Management",
+  "evidence": {
+    "access_quote": "Superhuman Docs provides a library for Google Apps Script. To use it, go into Resources -> Libraries... and enter the following library ID: 15IQuWOk8MqT50FDWomh57UqWGH23gjsWVWYFms3ton6L-UHmefYHS9Vl. If you want to see the library's source code, it's available here.",
+    "access_url": "https://coda.io/developers",
+    "api_style_quote": "The Superhuman Docs API is a RESTful API that lets you programmatically interact with data in Superhuman Docs (formerly Coda):",
+    "api_style_url": "https://coda.io/developers",
+    "auth_extra_gate_quote": "none",
+    "auth_extra_gate_url": "https://coda.io/developers",
+    "auth_methods_quote": "Bearer",
+    "auth_methods_url": "https://coda.io/developers",
+    "mcp_quote": "If you plan to integrate Superhuman Docs with an AI tool, you may also want to consider using the Superhuman Docs MCP server.",
+    "mcp_url": "https://coda.io/developers",
+    "surface_breadth_quote": "The Superhuman Docs API is a RESTful API that lets you programmatically interact with data in Superhuman Docs (formerly Coda):",
+    "surface_breadth_url": "https://coda.io/developers"
+  },
+  "gate": {
+    "access": {
+      "quote": "Superhuman Docs provides a library for Google Apps Script. To use it, go into Resources -> Libraries... and enter the following library ID: 15IQuWOk8MqT50FDWomh57UqWGH23gjsWVWYFms3ton6L-UHmefYHS9Vl. If you want to see the library's source code, it's available here.",
+      "reason": "21/21 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://coda.io/developers",
+      "verdict": "PARTIAL"
+    },
+    "api_style": {
+      "quote": "The Superhuman Docs API is a RESTful API that lets you programmatically interact with data in Superhuman Docs (formerly Coda):",
+      "reason": "",
+      "url": "https://coda.io/developers",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "none",
+      "reason": "quote too short to be meaningful (4 chars)",
+      "url": "https://coda.io/developers",
+      "verdict": "FAIL"
+    },
+    "auth_methods": {
+      "quote": "Bearer",
+      "reason": "quote too short to be meaningful (6 chars)",
+      "url": "https://coda.io/developers",
+      "verdict": "FAIL"
+    },
+    "mcp": {
+      "quote": "If you plan to integrate Superhuman Docs with an AI tool, you may also want to consider using the Superhuman Docs MCP server.",
+      "reason": "13/13 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://coda.io/developers",
+      "verdict": "PARTIAL"
+    },
+    "surface_breadth": {
+      "quote": "The Superhuman Docs API is a RESTful API that lets you programmatically interact with data in Superhuman Docs (formerly Coda):",
+      "reason": "",
+      "url": "https://coda.io/developers",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 2,
+    "PARTIAL": 2,
+    "PASS": 2
+  },
+  "mcp": "unknown",
+  "name": "Coda",
+  "needs_human": [
+    "auth_methods",
+    "auth_extra_gate",
+    "access",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Superhuman Docs API allows programmatic interaction with documents, including creation, sharing, and data manipulation.",
+  "slug": "coda",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

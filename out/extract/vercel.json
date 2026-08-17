@@ -1,0 +1,34 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Developer, Infra and Data platforms",
+  "evidence": {
+    "access_quote": "You can start using the API immediately after generating an API key.",
+    "access_url": "https://vercel.com/docs/rest-api",
+    "api_style_quote": "The Vercel API is a REST API.",
+    "api_style_url": "https://vercel.com/docs/rest-api",
+    "auth_extra_gate_quote": "There are no additional gates for accessing the API.",
+    "auth_extra_gate_url": "https://vercel.com/docs/rest-api",
+    "auth_methods_quote": "Authentication is done using an API key.",
+    "auth_methods_url": "https://vercel.com/docs/rest-api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "The API provides a broad range of functionalities for managing deployments and projects.",
+    "surface_breadth_url": "https://vercel.com/docs/rest-api"
+  },
+  "mcp": "unknown",
+  "name": "Vercel",
+  "notes": "",
+  "one_liner": "Vercel provides a REST API for developers to manage their deployments and projects.",
+  "slug": "vercel",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

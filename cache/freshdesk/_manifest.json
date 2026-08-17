@@ -1,0 +1,80 @@
+{
+  "https://freshdesk.com": {
+    "bytes": 1158,
+    "fetched_at": "2026-08-17T12:49:36Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "62654b2afe4c3d67",
+    "status": 200
+  },
+  "https://freshdesk.com/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 502
+  },
+  "https://freshdesk.com/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://freshdesk.com/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://freshdesk.com/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://freshdesk.com/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://freshdesk.com/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://freshdesk.com/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://freshdesk.com/pricing": {
+    "bytes": 14304,
+    "fetched_at": "2026-08-17T12:49:36Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "5bb28574a853cfca",
+    "status": 200
+  },
+  "https://freshdesk.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

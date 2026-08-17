@@ -1,0 +1,72 @@
+{
+  "https://fanbasis.com": {
+    "bytes": 5118,
+    "fetched_at": "2026-08-17T12:50:36Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "d1a825e21fe7579c",
+    "status": 200
+  },
+  "https://fanbasis.com/api": {
+    "bytes": 5118,
+    "fetched_at": "2026-08-17T12:50:34Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "28b0c314042e7b03",
+    "status": 200
+  },
+  "https://fanbasis.com/api-reference": {
+    "bytes": 5118,
+    "fetched_at": "2026-08-17T12:50:33Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "ff8762214d03dd85",
+    "status": 200
+  },
+  "https://fanbasis.com/developer": {
+    "bytes": 5118,
+    "fetched_at": "2026-08-17T12:50:35Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "a18c3d87267a878c",
+    "status": 200
+  },
+  "https://fanbasis.com/developers": {
+    "bytes": 5118,
+    "fetched_at": "2026-08-17T12:50:33Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "333ad532885b4e34",
+    "status": 200
+  },
+  "https://fanbasis.com/docs": {
+    "bytes": 5118,
+    "fetched_at": "2026-08-17T12:50:34Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "4522a0865e4ff6ec",
+    "status": 200
+  },
+  "https://fanbasis.com/docs/api": {
+    "bytes": 5118,
+    "fetched_at": "2026-08-17T12:50:32Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "2660e9be1d0fa4e9",
+    "status": 200
+  },
+  "https://fanbasis.com/docs/authentication": {
+    "bytes": 5118,
+    "fetched_at": "2026-08-17T12:50:34Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "1dab42cdb82cceef",
+    "status": 200
+  },
+  "https://fanbasis.com/pricing": {
+    "bytes": 5118,
+    "fetched_at": "2026-08-17T12:50:36Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "5b568431e9fc7f5e",
+    "status": 200
+  },
+  "https://fanbasis.com/reference": {
+    "bytes": 5118,
+    "fetched_at": "2026-08-17T12:50:36Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "9041a6c3f2ff362e",
+    "status": 200
+  }
+}

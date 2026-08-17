@@ -1,0 +1,128 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "The page encourages developers to get started with APIs and mentions building and publishing external apps, indicating a self-service approach."
+  },
+  "category": "Ecommerce",
+  "disputes": [
+    {
+      "field": "auth_methods",
+      "new_value": "['api_key']",
+      "quote": "Read and write orders, products, inventory, and transactions. REST endpoints, webhooks for order events, and signed payloads for safe server-to-server delivery.",
+      "reason": "The claim that the only authentication method is 'api_key' is incomplete as it does not mention the use of REST endpoints and webhooks.",
+      "url": "https://developers.squarespace.com"
+    },
+    {
+      "field": "access",
+      "new_value": "self_serve",
+      "quote": "Provision, configure and bill for Squarespace sites and domains on behalf of clients. Built for companies looking to integrate our products into their offering.",
+      "reason": "The claim that access is 'self_serve' is contradicted by the mention of provisioning and billing on behalf of clients, indicating a need for sales or support.",
+      "url": "https://developers.squarespace.com"
+    },
+    {
+      "field": "api_style",
+      "new_value": "['rest', 'webhooks_only']",
+      "quote": "Get deep control with Commerce APIs, Reseller APIs, and a reliable custom code spec.",
+      "reason": "The claim that the API style is only 'rest' and 'webhooks_only' is incomplete as it does not mention the availability of Reseller APIs.",
+      "url": "https://developers.squarespace.com"
+    },
+    {
+      "field": "mcp",
+      "new_value": "unknown",
+      "quote": "A documented contract for injecting code into 7.1 sites — code blocks, code injection points, and the Fluid Engine layout model. No version drift.",
+      "reason": "The claim that MCP is 'unknown' is contradicted by the mention of a documented contract for injecting code, indicating a structured approach to code management.",
+      "url": "https://developers.squarespace.com"
+    },
+    {
+      "field": "surface_breadth",
+      "new_value": "broad",
+      "quote": "Integration, customization, or extension. Our docs can get you started, and the rest is up to you.",
+      "reason": "The claim that surface breadth is 'broad' is supported by the mention of various integration and customization options.",
+      "url": "https://developers.squarespace.com"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Get started.",
+    "access_url": "https://developers.squarespace.com",
+    "api_style_quote": "REST endpoints, webhooks for order events, and signed payloads for safe server-to-server delivery.",
+    "api_style_url": "https://developers.squarespace.com",
+    "auth_extra_gate_quote": "Get started.",
+    "auth_extra_gate_url": "https://developers.squarespace.com",
+    "auth_methods_quote": "Use our APIs to connect your business to Squarespace and reach more customers.",
+    "auth_methods_url": "https://developers.squarespace.com",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Get deep control with Commerce APIs, Reseller APIs, and a reliable custom code spec.",
+    "surface_breadth_url": "https://developers.squarespace.com"
+  },
+  "gate": {
+    "access": {
+      "quote": "Get started.",
+      "reason": "",
+      "url": "https://developers.squarespace.com",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "REST endpoints, webhooks for order events, and signed payloads for safe server-to-server delivery.",
+      "reason": "",
+      "url": "https://developers.squarespace.com",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "Get started.",
+      "reason": "",
+      "url": "https://developers.squarespace.com",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Use our APIs to connect your business to Squarespace and reach more customers.",
+      "reason": "",
+      "url": "https://developers.squarespace.com",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "Get deep control with Commerce APIs, Reseller APIs, and a reliable custom code spec.",
+      "reason": "",
+      "url": "https://developers.squarespace.com",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 0,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "unknown",
+  "name": "Squarespace",
+  "needs_human": [
+    "auth_methods",
+    "access",
+    "api_style",
+    "mcp",
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "Squarespace provides APIs for ecommerce, custom themes, and integration with external apps.",
+  "slug": "squarespace",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

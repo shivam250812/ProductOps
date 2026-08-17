@@ -1,0 +1,36 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "CRM and Sales",
+  "evidence": {
+    "access_quote": "No credit card required.",
+    "access_url": "https://close.com/pricing",
+    "api_style_quote": "REST API, webhooks, and MCP server.",
+    "api_style_url": "https://close.com/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Close connects to your favorite sales, marketing, and support tools. Out of the box.",
+    "auth_methods_url": "https://close.com/api",
+    "mcp_quote": "REST API, webhooks, and MCP server.",
+    "mcp_url": "https://close.com",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "official",
+  "name": "Close",
+  "notes": "",
+  "one_liner": "Close is a CRM designed for sales teams, integrating calling, emailing, texting, and automation with an AI sales agent named Chloe.",
+  "slug": "close",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

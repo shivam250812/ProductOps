@@ -1,0 +1,80 @@
+{
+  "https://developers.google.com/google-ads": {
+    "bytes": 1512,
+    "fetched_at": "2026-08-17T12:50:00Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "67c29e21e3476dfd",
+    "status": 200
+  },
+  "https://developers.google.com/google-ads/api": {
+    "bytes": 2766,
+    "fetched_at": "2026-08-17T12:50:00Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "76f0f27c76362af0",
+    "status": 200
+  },
+  "https://developers.google.com/google-ads/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developers.google.com/google-ads/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developers.google.com/google-ads/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developers.google.com/google-ads/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developers.google.com/google-ads/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developers.google.com/google-ads/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developers.google.com/google-ads/pricing": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developers.google.com/google-ads/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

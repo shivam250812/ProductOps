@@ -1,0 +1,34 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Data, SEO and Scraping",
+  "evidence": {
+    "access_quote": "Pay only for what you actually use. No monthly commitments or short-term credit expiration - scale up or down whenever you need.",
+    "access_url": "https://waterfall.io",
+    "api_style_quote": "Everything you need to build reliable data pipelines - from flexible architecture to dedicated developer support.",
+    "api_style_url": "https://waterfall.io",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Waterfall Enrichment api, powered by 30+ data vendors",
+    "auth_methods_url": "https://waterfall.io",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "One Contract & Integration, Complete Access.",
+    "surface_breadth_url": "https://waterfall.io"
+  },
+  "mcp": "unknown",
+  "name": "Waterfall.io",
+  "notes": "",
+  "one_liner": "Waterfall.io provides a comprehensive data enrichment API powered by over 30 data vendors.",
+  "slug": "waterfall",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

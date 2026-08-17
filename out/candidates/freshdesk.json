@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://freshdesk.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://freshdesk.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://freshdesk.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://freshdesk.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://freshdesk.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://freshdesk.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://freshdesk.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://freshdesk.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://freshdesk.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://freshdesk.com"
+    }
+  ],
+  "name": "Freshdesk",
+  "search_backend": "tavily",
+  "slug": "freshdesk"
+}

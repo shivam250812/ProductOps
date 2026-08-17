@@ -1,0 +1,135 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "There is a free plan available that allows users to start without any cost or card requirements, indicating self-service access to an API key."
+  },
+  "category": "Data, SEO and Scraping",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "free for 1,000 pages every month",
+      "quote": "Firecrawl is free for 1,000 pages every month (1,000 free credits per month).",
+      "reason": "The claim that access is 'self_serve' is incomplete; it specifies a free tier.",
+      "url": "https://firecrawl.dev/pricing"
+    },
+    {
+      "field": "api_style",
+      "new_value": "not specified as only REST",
+      "quote": "Firecrawl is not just a scraper or a search API — it's the infrastructure layer that helps AI systems find, read, and act on information across the live web.",
+      "reason": "The claim that the API style is only REST is incomplete; the documentation does not limit it to REST.",
+      "url": "https://firecrawl.dev/docs"
+    },
+    {
+      "field": "auth_extra_gate",
+      "new_value": "requires API key for higher limits",
+      "quote": "[API key](https://www.firecrawl.dev/app/api-keys)when you need higher limits.",
+      "reason": "The claim that there is 'none' for auth_extra_gate is incorrect; an API key is required for higher limits.",
+      "url": "https://firecrawl.dev/docs"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "API key",
+      "quote": "Get your API key Create a free account for direct API access and higher limits",
+      "reason": "The claim that auth_methods is 'unknown' is incorrect; an API key is mentioned.",
+      "url": "https://firecrawl.dev/docs"
+    },
+    {
+      "field": "mcp",
+      "new_value": "official MCP server available",
+      "quote": "Yes. Firecrawl has an official MCP server so agents in Cursor, Claude, Windsurf, and other MCP-compatible tools can search, scrape, and interact with the web directly.",
+      "reason": "The claim that MCP is 'unknown' is incorrect; it explicitly states that there is an official MCP server.",
+      "url": "https://firecrawl.dev/docs"
+    },
+    {
+      "field": "surface_breadth",
+      "new_value": "covers 96% of the web",
+      "quote": "Industry-leading reliability. Covers 96% of the web, including JS-heavy pages.",
+      "reason": "The claim that surface_breadth is 'unknown' is incorrect; it specifies coverage of 96% of the web.",
+      "url": "https://firecrawl.dev"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Firecrawl is free for 1,000 pages every month (1,000 free credits per month).",
+    "access_url": "https://firecrawl.dev/pricing",
+    "api_style_quote": "Get started\nBuild directly with the API\nScrape your first page now. No account or API key is required for this request.",
+    "api_style_url": "https://firecrawl.dev/docs",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "See the [Python SDK](https://firecrawl.dev/sdks/python), [Node SDK](https://firecrawl.dev/sdks/node), or [API reference](https://firecrawl.dev/api-reference/endpoint/scrape) to build it into your application.",
+    "auth_methods_url": "https://firecrawl.dev/docs",
+    "mcp_quote": "Yes. Firecrawl has an official MCP server so agents in Cursor, Claude, Windsurf, and other MCP-compatible tools can search, scrape, and interact with the web directly.",
+    "mcp_url": "https://firecrawl.dev/docs",
+    "surface_breadth_quote": "Firecrawl helps AI systems search, scrape, and interact with the web.",
+    "surface_breadth_url": "https://firecrawl.dev/docs"
+  },
+  "gate": {
+    "access": {
+      "quote": "Firecrawl is free for 1,000 pages every month (1,000 free credits per month).",
+      "reason": "",
+      "url": "https://firecrawl.dev/pricing",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Get started\nBuild directly with the API\nScrape your first page now. No account or API key is required for this request.",
+      "reason": "",
+      "url": "https://firecrawl.dev/docs",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "See the [Python SDK](https://firecrawl.dev/sdks/python), [Node SDK](https://firecrawl.dev/sdks/node), or [API reference](https://firecrawl.dev/api-reference/endpoint/scrape) to build it into your application.",
+      "reason": "10/10 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://firecrawl.dev/docs",
+      "verdict": "PARTIAL"
+    },
+    "mcp": {
+      "quote": "Yes. Firecrawl has an official MCP server so agents in Cursor, Claude, Windsurf, and other MCP-compatible tools can search, scrape, and interact with the web directly.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://firecrawl.dev/docs",
+      "verdict": "FAIL"
+    },
+    "surface_breadth": {
+      "quote": "Firecrawl helps AI systems search, scrape, and interact with the web.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://firecrawl.dev/docs",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 2,
+    "PARTIAL": 1,
+    "PASS": 3
+  },
+  "mcp": "unknown",
+  "name": "Firecrawl",
+  "needs_human": [
+    "auth_methods",
+    "surface_breadth",
+    "mcp",
+    "access",
+    "api_style",
+    "auth_extra_gate"
+  ],
+  "notes": "",
+  "one_liner": "Firecrawl is a context API for searching, scraping, and interacting with the web at scale, designed for AI applications.",
+  "slug": "firecrawl",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

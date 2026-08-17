@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://help.getharvest.com/api-v2/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://help.getharvest.com/api-v2/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://help.getharvest.com/api-v2/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://help.getharvest.com/api-v2/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://help.getharvest.com/api-v2/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://help.getharvest.com/api-v2/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://help.getharvest.com/api-v2/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://help.getharvest.com/api-v2/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://help.getharvest.com/api-v2"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://help.getharvest.com/api-v2/api"
+    }
+  ],
+  "name": "Harvest",
+  "search_backend": "tavily",
+  "slug": "harvest"
+}

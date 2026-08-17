@@ -1,0 +1,80 @@
+{
+  "https://ahrefs.com/api": {
+    "bytes": 1700,
+    "fetched_at": "2026-08-17T12:50:36Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "7e525248a61f7590",
+    "status": 200
+  },
+  "https://ahrefs.com/api/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://ahrefs.com/api/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://ahrefs.com/api/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://ahrefs.com/api/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://ahrefs.com/api/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://ahrefs.com/api/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://ahrefs.com/api/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://ahrefs.com/api/pricing": {
+    "bytes": 1700,
+    "fetched_at": "2026-08-17T12:50:36Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "a34259240be3257a",
+    "status": 200
+  },
+  "https://ahrefs.com/api/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

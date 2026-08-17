@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://attio.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://attio.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://attio.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://attio.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://attio.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://attio.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://attio.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://attio.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://attio.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://attio.com"
+    }
+  ],
+  "name": "Attio",
+  "search_backend": "tavily",
+  "slug": "attio"
+}

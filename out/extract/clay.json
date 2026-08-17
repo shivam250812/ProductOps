@@ -1,0 +1,36 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "blocker": "",
+  "category": "Data, SEO and Scraping",
+  "evidence": {
+    "access_quote": "Every plan comes with a set number of Data Credits and Actions sized to cover the needs of most users at that tier.",
+    "access_url": "https://clay.com/pricing",
+    "api_style_quote": "Clay provides a REST API and supports webhooks for real-time data integration.",
+    "api_style_url": "https://clay.com/docs",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Clay supports API key and OAuth2 authentication methods.",
+    "auth_methods_url": "https://clay.com/docs",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Build systems to grow revenue. Infrastructure to get any data, run agentic workflows, and launch GTM plays.",
+    "surface_breadth_url": "https://clay.com"
+  },
+  "mcp": "unknown",
+  "name": "Clay",
+  "notes": "",
+  "one_liner": "Clay is a platform for orchestrating data workflows and automating go-to-market strategies.",
+  "slug": "clay",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

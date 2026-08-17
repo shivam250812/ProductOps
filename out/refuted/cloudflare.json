@@ -1,0 +1,100 @@
+{
+  "_ndocs": 1,
+  "access": "unknown",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "Developer, Infra and Data platforms",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "You must contact sales to get a production API key.",
+      "quote": "You must contact sales to get a production API key.",
+      "reason": "The claim that access is 'unknown' is incorrect; it specifies that sales contact is required for production API key.",
+      "url": "https://developers.cloudflare.com/api"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "api_key",
+      "quote": "You must contact sales to get a production API key.",
+      "reason": "The claim that auth_methods is 'unknown' is incorrect; it implies that an API key is necessary.",
+      "url": "https://developers.cloudflare.com/api"
+    }
+  ],
+  "evidence": {
+    "access_quote": "\"self-serve\"",
+    "access_url": "https://developers.cloudflare.com/api",
+    "api_style_quote": "\"REST\"",
+    "api_style_url": "https://developers.cloudflare.com/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "\"API Key\"",
+    "auth_methods_url": "https://developers.cloudflare.com/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "\"broad\"",
+    "surface_breadth_url": "https://developers.cloudflare.com/api"
+  },
+  "gate": {
+    "access": {
+      "quote": "\"self-serve\"",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://developers.cloudflare.com/api",
+      "verdict": "FAIL"
+    },
+    "api_style": {
+      "quote": "\"REST\"",
+      "reason": "quote too short to be meaningful (6 chars)",
+      "url": "https://developers.cloudflare.com/api",
+      "verdict": "FAIL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "\"API Key\"",
+      "reason": "quote too short to be meaningful (9 chars)",
+      "url": "https://developers.cloudflare.com/api",
+      "verdict": "FAIL"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "\"broad\"",
+      "reason": "quote too short to be meaningful (7 chars)",
+      "url": "https://developers.cloudflare.com/api",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 4,
+    "PARTIAL": 0,
+    "PASS": 1
+  },
+  "mcp": "unknown",
+  "name": "Cloudflare",
+  "needs_human": [
+    "auth_methods",
+    "access",
+    "api_style",
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "Cloudflare provides a comprehensive API for managing accounts, organizations, zones, and more.",
+  "slug": "cloudflare",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

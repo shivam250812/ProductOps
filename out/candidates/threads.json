@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 0,
+      "url": "https://developers.facebook.com/docs/threads/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": -6,
+      "url": "https://developers.facebook.com/docs/threads/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": -6,
+      "url": "https://developers.facebook.com/docs/threads/api"
+    },
+    {
+      "found_by": "guess",
+      "score": -6,
+      "url": "https://developers.facebook.com/docs/threads/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": -6,
+      "url": "https://developers.facebook.com/docs/threads/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": -6,
+      "url": "https://developers.facebook.com/docs/threads/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": -12,
+      "url": "https://developers.facebook.com/docs/threads"
+    },
+    {
+      "found_by": "guess",
+      "score": -12,
+      "url": "https://developers.facebook.com/docs/threads/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": -12,
+      "url": "https://developers.facebook.com/docs/threads/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": -12,
+      "url": "https://developers.facebook.com/docs/threads/developer"
+    }
+  ],
+  "name": "Threads (Meta)",
+  "search_backend": "tavily",
+  "slug": "threads"
+}

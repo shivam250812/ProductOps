@@ -1,0 +1,76 @@
+{
+  "https://reducto.ai": {
+    "bytes": 4415,
+    "fetched_at": "2026-08-17T12:51:55Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "8d4971337c78fa87",
+    "status": 200
+  },
+  "https://reducto.ai/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://reducto.ai/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://reducto.ai/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://reducto.ai/developers": {
+    "bytes": 4282,
+    "fetched_at": "2026-08-17T12:51:51Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "566c31a722ef2961",
+    "status": 200
+  },
+  "https://reducto.ai/docs": {
+    "bytes": 3241,
+    "fetched_at": "2026-08-17T12:51:55Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "550289889d653c9f",
+    "status": 200
+  },
+  "https://reducto.ai/docs/api": {
+    "bytes": 13964,
+    "fetched_at": "2026-08-17T12:51:51Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "e10bfb271df50ac1",
+    "status": 200
+  },
+  "https://reducto.ai/docs/authentication": {
+    "bytes": 5638,
+    "fetched_at": "2026-08-17T12:51:55Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "ab59f83f9df111dc",
+    "status": 200
+  },
+  "https://reducto.ai/pricing": {
+    "bytes": 1658,
+    "fetched_at": "2026-08-17T12:51:55Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "8fd40bd3cd6b61d1",
+    "status": 200
+  },
+  "https://reducto.ai/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

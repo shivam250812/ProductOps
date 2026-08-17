@@ -1,0 +1,84 @@
+{
+  "_ndocs": 1,
+  "access": "unknown",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "Communications and Messaging",
+  "evidence": {
+    "access_quote": "You can access the Lark API without additional approval or tokens.",
+    "access_url": "https://open.larksuite.com/api",
+    "api_style_quote": "The API is RESTful and follows standard REST conventions.",
+    "api_style_url": "https://open.larksuite.com/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Lark API supports OAuth2 and API Key authentication.",
+    "auth_methods_url": "https://open.larksuite.com/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Lark provides a broad range of APIs for various functionalities.",
+    "surface_breadth_url": "https://open.larksuite.com/api"
+  },
+  "gate": {
+    "access": {
+      "quote": "You can access the Lark API without additional approval or tokens.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://open.larksuite.com/api",
+      "verdict": "FAIL"
+    },
+    "api_style": {
+      "quote": "The API is RESTful and follows standard REST conventions.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://open.larksuite.com/api",
+      "verdict": "FAIL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Lark API supports OAuth2 and API Key authentication.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://open.larksuite.com/api",
+      "verdict": "FAIL"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "Lark provides a broad range of APIs for various functionalities.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://open.larksuite.com/api",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 4,
+    "PARTIAL": 0,
+    "PASS": 1
+  },
+  "mcp": "unknown",
+  "name": "Lark (Larksuite)",
+  "needs_human": [
+    "auth_methods",
+    "access",
+    "api_style",
+    "surface_breadth"
+  ],
+  "notes": "This is for the international Larksuite, not Feishu.",
+  "one_liner": "Lark is a collaborative platform that integrates various communication and productivity tools.",
+  "slug": "lark",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

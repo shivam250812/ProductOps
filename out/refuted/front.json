@@ -1,0 +1,120 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "The page mentions a free 14-day trial that can be started without a credit card, indicating self-service access to the API."
+  },
+  "category": "Support and Helpdesk",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "No, the Starter plan only supports a single channel type of Email, Front Chat, or SMS. The Professional and Enterprise plan support multiple channel types.",
+      "quote": "No, the Starter plan only supports a single channel type of Email, Front Chat, or SMS. The Professional and Enterprise plan support multiple channel types.",
+      "reason": "The claim that access is 'self_serve' is incorrect as it implies that all plans allow for self-service access, which is not the case.",
+      "url": "https://front.com/pricing"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "['api_key', 'oauth2']",
+      "quote": "We’re using OpenAI, Azure OpenAI, and Amazon AWS, which are industry-leading AI providers. Specifically, we use the text generation API.",
+      "reason": "The claim that auth_methods is only ['oauth2'] is incomplete as it does not mention 'api_key'.",
+      "url": "https://front.com/api"
+    },
+    {
+      "field": "mcp",
+      "new_value": "unknown",
+      "quote": "Front integrates with 160+ customer service apps and business systems. It pulls real-time data from tools like your CRM, TMS, or project management system, directly into conversations.",
+      "reason": "The claim that mcp is 'unknown' is misleading as it suggests a lack of integration capabilities, while the text indicates extensive integration with various systems.",
+      "url": "https://front.com/api"
+    },
+    {
+      "field": "surface_breadth",
+      "new_value": "broad",
+      "quote": "Connect your channels and most-used tools with Front’s 160+ integrations and no-code workflows bring your entire stack into one shared view.",
+      "reason": "The claim that surface_breadth is 'broad' is accurate, but it could be expanded upon with specific examples of integrations.",
+      "url": "https://front.com"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Our free 14-day trial offers all the features available in our Professional plan.",
+    "access_url": "https://front.com/pricing",
+    "api_style_quote": "Front connects customer service apps and backend systems into AI-powered workflows.",
+    "api_style_url": "https://front.com/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Front integrates with 160+ customer service apps and business systems.",
+    "auth_methods_url": "https://front.com/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Only Front brings teams, conversations, and AI into one coordinated system, so customer operations stay fast, accurate, and in control.",
+    "surface_breadth_url": "https://front.com"
+  },
+  "gate": {
+    "access": {
+      "quote": "Our free 14-day trial offers all the features available in our Professional plan.",
+      "reason": "",
+      "url": "https://front.com/pricing",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Front connects customer service apps and backend systems into AI-powered workflows.",
+      "reason": "",
+      "url": "https://front.com/api",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Front integrates with 160+ customer service apps and business systems.",
+      "reason": "",
+      "url": "https://front.com/api",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "Only Front brings teams, conversations, and AI into one coordinated system, so customer operations stay fast, accurate, and in control.",
+      "reason": "",
+      "url": "https://front.com",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 0,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "unknown",
+  "name": "Front",
+  "needs_human": [
+    "access",
+    "auth_methods",
+    "mcp",
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "Front is an all-in-one support platform that combines shared inboxes, AI automation, and integrations for customer service.",
+  "slug": "front",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

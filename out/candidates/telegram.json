@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://core.telegram.org/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://core.telegram.org/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://core.telegram.org/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://core.telegram.org/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://core.telegram.org/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://core.telegram.org/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://core.telegram.org/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://core.telegram.org/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://core.telegram.org/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://core.telegram.org"
+    }
+  ],
+  "name": "Telegram",
+  "search_backend": "tavily",
+  "slug": "telegram"
+}

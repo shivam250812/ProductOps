@@ -1,0 +1,38 @@
+{
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "graphql",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "basic",
+    "none"
+  ],
+  "blocker": "",
+  "category": "Developer, Infra and Data platforms",
+  "evidence": {
+    "access_quote": "",
+    "access_url": "",
+    "api_style_quote": "",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "",
+    "auth_methods_url": "",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "official",
+  "name": "GitHub",
+  "notes": "GitHub is widely used and has extensive documentation for its API.",
+  "one_liner": "GitHub is a platform for version control and collaboration, allowing developers to work together on projects from anywhere.",
+  "slug": "github",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

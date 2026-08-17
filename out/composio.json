@@ -1,0 +1,1100 @@
+{
+  "auth_cross_check": {
+    "agree": 31,
+    "agreement_rate": 0.9118,
+    "checkable": 34,
+    "disagree": 3,
+    "uncheckable": 66
+  },
+  "catalogue_size": 1000,
+  "disagreements": [
+    {
+      "agreement": "disagree",
+      "composio_auth": [
+        "basic"
+      ],
+      "composio_slug": "dataforseo",
+      "in_composio": true,
+      "ours": [
+        "api_key"
+      ],
+      "slug": "dataforseo"
+    },
+    {
+      "agreement": "disagree",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "sentry",
+      "in_composio": true,
+      "ours": [
+        "api_key"
+      ],
+      "slug": "sentry"
+    },
+    {
+      "agreement": "disagree",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "harvest",
+      "in_composio": true,
+      "ours": [
+        "api_key"
+      ],
+      "slug": "harvest"
+    }
+  ],
+  "net_new": 46,
+  "of_our_100_already_in_composio": 54,
+  "ok": true,
+  "rows": [
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [
+        "oauth2",
+        "s2s_oauth2"
+      ],
+      "composio_slug": "salesforce",
+      "in_composio": true,
+      "ours": [],
+      "slug": "salesforce"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key",
+        "oauth2"
+      ],
+      "composio_slug": "hubspot",
+      "in_composio": true,
+      "ours": [
+        "api_key",
+        "oauth2"
+      ],
+      "slug": "hubspot"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key",
+        "oauth2"
+      ],
+      "composio_slug": "pipedrive",
+      "in_composio": true,
+      "ours": [
+        "api_key",
+        "oauth2"
+      ],
+      "slug": "pipedrive"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "attio",
+      "in_composio": true,
+      "ours": [
+        "oauth2"
+      ],
+      "slug": "attio"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [],
+      "slug": "twenty"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [],
+      "slug": "podio"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "oauth2",
+        "api_key",
+        "none"
+      ],
+      "slug": "zoho-crm"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [
+        "api_key"
+      ],
+      "composio_slug": "close",
+      "in_composio": true,
+      "ours": [],
+      "slug": "close"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "oauth2",
+        "api_key"
+      ],
+      "slug": "copper"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [],
+      "slug": "dealcloud"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "zendesk",
+      "in_composio": true,
+      "ours": [
+        "oauth2",
+        "api_key"
+      ],
+      "slug": "zendesk"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "intercom",
+      "in_composio": true,
+      "ours": [],
+      "slug": "intercom"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key"
+      ],
+      "composio_slug": "freshdesk",
+      "in_composio": true,
+      "ours": [
+        "oauth2",
+        "api_key",
+        "none"
+      ],
+      "slug": "freshdesk"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "api_key",
+        "oauth2"
+      ],
+      "slug": "front"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "none"
+      ],
+      "slug": "pylon"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [],
+      "slug": "liveagent"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key"
+      ],
+      "composio_slug": "plain",
+      "in_composio": true,
+      "ours": [
+        "api_key",
+        "oauth2"
+      ],
+      "slug": "plain"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "help_scout",
+      "in_composio": true,
+      "ours": [],
+      "slug": "help-scout"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key",
+        "oauth2"
+      ],
+      "composio_slug": "gorgias",
+      "in_composio": true,
+      "ours": [
+        "api_key",
+        "oauth2"
+      ],
+      "slug": "gorgias"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "oauth2",
+        "api_key"
+      ],
+      "slug": "gladly"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "slack",
+      "in_composio": true,
+      "ours": [],
+      "slug": "slack"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [],
+      "slug": "twilio"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "oauth2",
+        "api_key"
+      ],
+      "slug": "zoho-cliq"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [],
+      "slug": "lark"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [],
+      "slug": "pumble"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "discord",
+      "in_composio": true,
+      "ours": [],
+      "slug": "discord"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "api_key",
+        "none"
+      ],
+      "slug": "telegram"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "bearer_token"
+      ],
+      "slug": "whatsapp-business"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "api_key",
+        "oauth2"
+      ],
+      "slug": "aircall"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "api_key",
+        "oauth2"
+      ],
+      "slug": "vonage"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "googleads",
+      "in_composio": true,
+      "ours": [
+        "oauth2",
+        "api_key"
+      ],
+      "slug": "google-ads"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key",
+        "oauth2"
+      ],
+      "composio_slug": "metaads",
+      "in_composio": true,
+      "ours": [
+        "oauth2",
+        "api_key"
+      ],
+      "slug": "meta-ads"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "linkedin_ads",
+      "in_composio": true,
+      "ours": [
+        "oauth2",
+        "api_key"
+      ],
+      "slug": "linkedin-ads"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "highlevel",
+      "in_composio": true,
+      "ours": [],
+      "slug": "gohighlevel"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "mailchimp",
+      "in_composio": true,
+      "ours": [
+        "api_key",
+        "oauth2"
+      ],
+      "slug": "mailchimp"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key",
+        "oauth2"
+      ],
+      "composio_slug": "klaviyo",
+      "in_composio": true,
+      "ours": [
+        "api_key",
+        "oauth2"
+      ],
+      "slug": "klaviyo"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "none"
+      ],
+      "slug": "systeme-io"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "pinterest",
+      "in_composio": true,
+      "ours": [
+        "oauth2"
+      ],
+      "slug": "pinterest"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [],
+      "slug": "threads"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key"
+      ],
+      "composio_slug": "sendgrid",
+      "in_composio": true,
+      "ours": [
+        "api_key"
+      ],
+      "slug": "sendgrid"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key",
+        "oauth2",
+        "s2s_oauth2"
+      ],
+      "composio_slug": "shopify",
+      "in_composio": true,
+      "ours": [
+        "oauth2",
+        "api_key"
+      ],
+      "slug": "shopify"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "api_key"
+      ],
+      "slug": "woocommerce"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "api_key",
+        "oauth2"
+      ],
+      "slug": "bigcommerce"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [],
+      "slug": "salesforce-commerce-cloud"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "oauth2",
+        "api_key"
+      ],
+      "slug": "magento"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "api_key"
+      ],
+      "slug": "squarespace"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "api_key"
+      ],
+      "slug": "ecwid"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "gumroad",
+      "in_composio": true,
+      "ours": [],
+      "slug": "gumroad"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "oauth2",
+        "api_key"
+      ],
+      "slug": "amazon-sp-api"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "api_key"
+      ],
+      "slug": "fanbasis"
+    },
+    {
+      "agreement": "disagree",
+      "composio_auth": [
+        "basic"
+      ],
+      "composio_slug": "dataforseo",
+      "in_composio": true,
+      "ours": [
+        "api_key"
+      ],
+      "slug": "dataforseo"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [],
+      "slug": "se-ranking"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key"
+      ],
+      "composio_slug": "ahrefs",
+      "in_composio": true,
+      "ours": [
+        "oauth2",
+        "api_key"
+      ],
+      "slug": "ahrefs"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key"
+      ],
+      "composio_slug": "mrscraper",
+      "in_composio": true,
+      "ours": [
+        "api_key"
+      ],
+      "slug": "mrscraper"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key"
+      ],
+      "composio_slug": "apify",
+      "in_composio": true,
+      "ours": [
+        "api_key",
+        "bearer_token"
+      ],
+      "slug": "apify"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [
+        "api_key"
+      ],
+      "composio_slug": "firecrawl",
+      "in_composio": true,
+      "ours": [],
+      "slug": "firecrawl"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key"
+      ],
+      "composio_slug": "brightdata",
+      "in_composio": true,
+      "ours": [
+        "api_key"
+      ],
+      "slug": "bright-data"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "none"
+      ],
+      "slug": "sherlock"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "api_key"
+      ],
+      "slug": "waterfall"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [],
+      "slug": "clay"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "github",
+      "in_composio": true,
+      "ours": [
+        "oauth2",
+        "api_key"
+      ],
+      "slug": "github"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [],
+      "slug": "vercel"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "oauth2",
+        "api_key"
+      ],
+      "slug": "netlify"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [
+        "api_key"
+      ],
+      "composio_slug": "cloudflare",
+      "in_composio": true,
+      "ours": [],
+      "slug": "cloudflare"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key",
+        "oauth2"
+      ],
+      "composio_slug": "supabase",
+      "in_composio": true,
+      "ours": [
+        "oauth2",
+        "api_key",
+        "none"
+      ],
+      "slug": "supabase"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [
+        "api_key",
+        "basic",
+        "oauth2",
+        "s2s_oauth2"
+      ],
+      "composio_slug": "neo4j",
+      "in_composio": true,
+      "ours": [],
+      "slug": "neo4j"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "snowflake",
+      "in_composio": true,
+      "ours": [
+        "oauth2",
+        "api_key",
+        "none"
+      ],
+      "slug": "snowflake"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "api_key",
+        "oauth2"
+      ],
+      "slug": "mongodb-atlas"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key",
+        "bearer_token",
+        "oauth2"
+      ],
+      "composio_slug": "datadog",
+      "in_composio": true,
+      "ours": [
+        "api_key",
+        "none"
+      ],
+      "slug": "datadog"
+    },
+    {
+      "agreement": "disagree",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "sentry",
+      "in_composio": true,
+      "ours": [
+        "api_key"
+      ],
+      "slug": "sentry"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [
+        "api_key",
+        "oauth2"
+      ],
+      "composio_slug": "notion",
+      "in_composio": true,
+      "ours": [],
+      "slug": "notion"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key",
+        "oauth2"
+      ],
+      "composio_slug": "airtable",
+      "in_composio": true,
+      "ours": [
+        "oauth2"
+      ],
+      "slug": "airtable"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key",
+        "oauth2"
+      ],
+      "composio_slug": "linear",
+      "in_composio": true,
+      "ours": [
+        "oauth2",
+        "api_key"
+      ],
+      "slug": "linear"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key",
+        "oauth2",
+        "s2s_oauth2"
+      ],
+      "composio_slug": "jira",
+      "in_composio": true,
+      "ours": [
+        "oauth2",
+        "api_key"
+      ],
+      "slug": "jira"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "asana",
+      "in_composio": true,
+      "ours": [
+        "oauth2",
+        "api_key",
+        "none"
+      ],
+      "slug": "asana"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "monday",
+      "in_composio": true,
+      "ours": [],
+      "slug": "monday"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [
+        "api_key",
+        "oauth2"
+      ],
+      "composio_slug": "clickup",
+      "in_composio": true,
+      "ours": [],
+      "slug": "clickup"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [
+        "api_key"
+      ],
+      "composio_slug": "coda",
+      "in_composio": true,
+      "ours": [],
+      "slug": "coda"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "oauth2",
+        "api_key"
+      ],
+      "slug": "smartsheet"
+    },
+    {
+      "agreement": "disagree",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "harvest",
+      "in_composio": true,
+      "ours": [
+        "api_key"
+      ],
+      "slug": "harvest"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key",
+        "oauth2"
+      ],
+      "composio_slug": "stripe",
+      "in_composio": true,
+      "ours": [
+        "api_key"
+      ],
+      "slug": "stripe"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key"
+      ],
+      "composio_slug": "placid",
+      "in_composio": true,
+      "ours": [
+        "api_key"
+      ],
+      "slug": "plaid"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [],
+      "slug": "binance"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [],
+      "slug": "paygent-connect"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [],
+      "slug": "ipayx"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "quickbooks",
+      "in_composio": true,
+      "ours": [],
+      "slug": "quickbooks"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "xero",
+      "in_composio": true,
+      "ours": [
+        "oauth2",
+        "api_key"
+      ],
+      "slug": "xero"
+    },
+    {
+      "agreement": "agree",
+      "composio_auth": [
+        "api_key",
+        "oauth2"
+      ],
+      "composio_slug": "brex",
+      "in_composio": true,
+      "ours": [
+        "api_key"
+      ],
+      "slug": "brex"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "ramp",
+      "in_composio": true,
+      "ours": [],
+      "slug": "ramp"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "none"
+      ],
+      "slug": "pitchbook"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [
+        "oauth2"
+      ],
+      "composio_slug": "notebook_lm",
+      "in_composio": true,
+      "ours": [],
+      "slug": "notebooklm"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [],
+      "slug": "otter-ai"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [
+        "api_key",
+        "oauth2"
+      ],
+      "composio_slug": "fathom",
+      "in_composio": true,
+      "ours": [],
+      "slug": "fathom"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [
+        "api_key"
+      ],
+      "composio_slug": "consensus",
+      "in_composio": true,
+      "ours": [],
+      "slug": "consensus"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [],
+      "slug": "reducto"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "api_key",
+        "none"
+      ],
+      "slug": "devin"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [],
+      "slug": "higgsfield"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [],
+      "slug": "mermaid-cli"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [],
+      "slug": "youtube-transcript"
+    },
+    {
+      "agreement": "uncheckable",
+      "composio_auth": [],
+      "in_composio": false,
+      "ours": [
+        "none"
+      ],
+      "slug": "grain"
+    }
+  ]
+}

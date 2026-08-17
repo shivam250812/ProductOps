@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://zoho.com/cliq/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://zoho.com/cliq/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://zoho.com/cliq/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://zoho.com/cliq/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://zoho.com/cliq/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://zoho.com/cliq/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://zoho.com/cliq/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://zoho.com/cliq/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://zoho.com/cliq/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://zoho.com/cliq"
+    }
+  ],
+  "name": "Zoho Cliq",
+  "search_backend": "tavily",
+  "slug": "zoho-cliq"
+}

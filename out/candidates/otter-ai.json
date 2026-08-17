@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://help.otter.ai/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://help.otter.ai/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://help.otter.ai/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://help.otter.ai/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://help.otter.ai/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://help.otter.ai/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://help.otter.ai/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://help.otter.ai/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://help.otter.ai/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://help.otter.ai"
+    }
+  ],
+  "name": "Otter AI",
+  "search_backend": "tavily",
+  "slug": "otter-ai"
+}

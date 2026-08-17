@@ -1,0 +1,35 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "blocker": "",
+  "category": "Communications and Messaging",
+  "evidence": {
+    "access_quote": "[Get free access](https://aircall.io/get-started/)",
+    "access_url": "https://aircall.io/pricing",
+    "api_style_quote": "The definitive AI implementation guide, no developer needed.",
+    "api_style_url": "https://aircall.io",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Launching an AI Agent is easy.",
+    "auth_methods_url": "https://aircall.io",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Customer communications, evolved with AI that handles customer interactions, end to end.",
+    "surface_breadth_url": "https://aircall.io"
+  },
+  "mcp": "unknown",
+  "name": "Aircall",
+  "notes": "",
+  "one_liner": "Aircall is an AI-powered platform for customer conversations that unifies voice, SMS, and messaging.",
+  "slug": "aircall",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

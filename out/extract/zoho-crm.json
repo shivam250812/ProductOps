@@ -1,0 +1,38 @@
+{
+  "_ndocs": 4,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "graphql",
+    "none"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "none"
+  ],
+  "blocker": "",
+  "category": "CRM and Sales",
+  "evidence": {
+    "access_quote": "If you are a new user, you can sign up for a free trial of Zoho CRM and add team users from the Setup page.",
+    "access_url": "https://zoho.com/crm/pricing",
+    "api_style_quote": "Fetch data efficiently with GraphQL APIs.",
+    "api_style_url": "https://zoho.com/crm/developer",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Zoho CRM's REST APIs and SDKs to unify existing customer data from across different applications and databases.",
+    "auth_methods_url": "https://zoho.com/crm/developer",
+    "mcp_quote": "Empower Zoho CRM with next-gen agentic automation. Configure an MCP server to enable AI agents to autonomously perform end-to-end tasks.",
+    "mcp_url": "https://zoho.com/crm/developer",
+    "surface_breadth_quote": "Zoho CRM offers us technology that allows us to be more proactive and insight-driven, with all information in a single place.",
+    "surface_breadth_url": "https://zoho.com/crm"
+  },
+  "mcp": "official",
+  "name": "Zoho CRM",
+  "notes": "",
+  "one_liner": "Zoho CRM is an AI-powered customer relationship management platform designed to enhance sales processes and team collaboration.",
+  "slug": "zoho-crm",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

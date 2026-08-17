@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://woocommerce.com/document/woocommerce-rest-api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://woocommerce.com/document/woocommerce-rest-api/api"
+    }
+  ],
+  "name": "WooCommerce",
+  "search_backend": "tavily",
+  "slug": "woocommerce"
+}

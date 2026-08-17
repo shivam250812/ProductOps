@@ -1,0 +1,79 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Ecommerce",
+  "evidence": {
+    "access_quote": "No third-party checkout. Ever.",
+    "access_url": "https://fanbasis.com",
+    "api_style_quote": "Everything you need to make money online.",
+    "api_style_url": "https://fanbasis.com",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Embedded checkouts, multi-rail payouts, APIs and SDKs. Everything you'd replace Stripe with, plus BNPL, recovery and lower effective rates.",
+    "auth_methods_url": "https://fanbasis.com",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "The first webinar platform with checkout and payments built in.",
+    "surface_breadth_url": "https://fanbasis.com"
+  },
+  "gate": {
+    "access": {
+      "quote": "No third-party checkout. Ever.",
+      "reason": "",
+      "url": "https://fanbasis.com",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Everything you need to make money online.",
+      "reason": "",
+      "url": "https://fanbasis.com",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Embedded checkouts, multi-rail payouts, APIs and SDKs. Everything you'd replace Stripe with, plus BNPL, recovery and lower effective rates.",
+      "reason": "",
+      "url": "https://fanbasis.com",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "The first webinar platform with checkout and payments built in.",
+      "reason": "",
+      "url": "https://fanbasis.com",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 0,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "unknown",
+  "name": "fanbasis",
+  "needs_human": [],
+  "notes": "Identity verified as FanBasis, a creator payments platform.",
+  "one_liner": "Creator payments platform with integrated checkout and payment solutions.",
+  "slug": "fanbasis",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

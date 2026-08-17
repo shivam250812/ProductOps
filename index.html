@@ -1,0 +1,1644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Composio API Research &mdash; 100 Apps Case Study</title>
+    <meta name="description" content="Automated research pipeline evaluating 100 SaaS APIs for Composio toolkit feasibility.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #f8f9fb; --surface: #ffffff; --text: #111827; --text-muted: #6b7280;
+            --border: #e5e7eb; --primary: #2563eb; --primary-soft: #eff6ff;
+            --success: #059669; --success-bg: #ecfdf5; --warning: #d97706; --warning-bg: #fffbeb;
+            --danger: #dc2626; --danger-bg: #fef2f2; --info: #7c3aed; --info-bg: #f5f3ff;
+            --neutral: #6b7280; --neutral-bg: #f3f4f6; --radius: 10px;
+        }
+        * { box-sizing: border-box; margin: 0; }
+        body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; font-size: 14px; -webkit-font-smoothing: antialiased; }
+        .container { max-width: 1120px; margin: 0 auto; padding: 48px 24px; }
+        
+        header { margin-bottom: 48px; }
+        h1 { font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; margin-bottom: 8px; }
+        .subtitle { color: var(--text-muted); font-size: 1rem; max-width: 720px; }
+        
+        .section-head { display: flex; align-items: baseline; gap: 12px; margin: 48px 0 16px; }
+        .section-head h2 { font-size: 1.15rem; font-weight: 700; letter-spacing: -0.01em; }
+        .section-head .count { font-size: 0.82rem; color: var(--text-muted); }
+        
+        /* Summary grid */
+        .summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-bottom: 40px; }
+        .metric-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; }
+        .metric-label { font-size: 0.72rem; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; }
+        .metric-value { font-size: 1.65rem; font-weight: 800; letter-spacing: -0.02em; margin: 2px 0; }
+        .metric-note { font-size: 0.75rem; color: var(--text-muted); }
+        .metric-value.success { color: var(--success); }
+        .metric-value.warning { color: var(--warning); }
+        .metric-value.danger { color: var(--danger); }
+        .metric-value.info { color: var(--info); }
+        
+        /* Cards */
+        .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; margin-bottom: 20px; }
+        .card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+        
+        /* Insight callouts */
+        .insight { background: #fffbeb; border: 1px solid #fde68a; border-radius: var(--radius); padding: 16px 20px; margin: 16px 0; font-size: 0.88rem; line-height: 1.65; }
+        .insight strong { color: #92400e; }
+        .insight-danger { background: var(--danger-bg); border-color: #fecaca; }
+        .insight-danger strong { color: var(--danger); }
+        .insight-info { background: var(--primary-soft); border-color: #bfdbfe; }
+        .insight-info strong { color: var(--primary); }
+        .insight-success { background: var(--success-bg); border-color: #a7f3d0; }
+        .insight-success strong { color: var(--success); }
+        
+        /* Accuracy */
+        .accuracy-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-bottom: 16px; }
+        .acc-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
+        .acc-card h4 { font-size: 0.82rem; font-weight: 700; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--border); color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.03em; }
+        .acc-row { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; }
+        .acc-row:not(:last-child) { border-bottom: 1px dashed var(--border); }
+        .acc-label { font-size: 0.85rem; }
+        .acc-val { font-size: 1.05rem; font-weight: 700; }
+        .green { color: var(--success); } .amber { color: var(--warning); } .red { color: var(--danger); }
+        
+        /* Bars */
+        .bucket-bar { display: flex; height: 30px; border-radius: 6px; overflow: hidden; margin-bottom: 10px; }
+        .bucket-bar > div { display: flex; align-items: center; justify-content: center; font-size: 0.7rem; font-weight: 600; color: #fff; min-width: 20px; }
+        .bar-self-serve { background: var(--success); } .bar-friction { background: var(--warning); }
+        .bar-enterprise { background: var(--danger); } .bar-blocker { background: #374151; }
+        .bar-unknown { background: #d1d5db; color: #374151 !important; }
+        .bucket-legend { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 24px; }
+        .legend-item { display: flex; align-items: center; gap: 5px; font-size: 0.78rem; }
+        .legend-dot { width: 9px; height: 9px; border-radius: 3px; }
+        
+        /* Table */
+        .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { padding: 9px 12px; text-align: left; border-bottom: 1px solid var(--border); white-space: nowrap; }
+        th { background: #f9fafb; font-weight: 600; color: var(--text-muted); text-transform: uppercase; font-size: 0.68rem; letter-spacing: 0.06em; position: sticky; top: 0; }
+        tr:last-child td { border-bottom: none; } tr:hover td { background: #fafbfc; }
+        .app-name { font-weight: 600; color: var(--primary); font-size: 0.88rem; }
+        .app-desc { font-size: 0.75rem; color: var(--text-muted); white-space: normal; max-width: 220px; }
+        
+        .pill-list { display: flex; gap: 3px; flex-wrap: wrap; }
+        .pill { background: var(--neutral-bg); border: 1px solid var(--border); padding: 1px 6px; border-radius: 4px; font-size: 0.7rem; font-weight: 500; }
+        .pill.oauth2 { background: var(--primary-soft); border-color: #bfdbfe; color: var(--primary); }
+        .pill.api-key { background: var(--info-bg); border-color: #ddd6fe; color: var(--info); }
+        .badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.7rem; font-weight: 600; }
+        .badge.success { background: var(--success-bg); color: var(--success); }
+        .badge.warning { background: var(--warning-bg); color: var(--warning); }
+        .badge.danger { background: var(--danger-bg); color: var(--danger); }
+        .badge.info { background: var(--info-bg); color: var(--info); }
+        .badge.neutral { background: var(--neutral-bg); color: var(--neutral); }
+        .composio-tag { font-size: 0.65rem; padding: 1px 5px; border-radius: 3px; background: #dbeafe; color: #1d4ed8; font-weight: 500; vertical-align: middle; }
+        
+        .toolbar { display: flex; gap: 10px; align-items: center; margin-bottom: 14px; flex-wrap: wrap; }
+        .search-box { padding: 7px 12px; border: 1px solid var(--border); border-radius: 6px; font-size: 0.85rem; width: 240px; font-family: inherit; }
+        .search-box:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(37,99,235,0.1); }
+        .filter-btn { padding: 5px 12px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); font-size: 0.78rem; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+        .filter-btn:hover { border-color: var(--primary); color: var(--primary); }
+        .filter-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+        
+        .next-steps { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; }
+        .next-steps h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 14px; }
+        .next-steps ol { padding-left: 20px; font-size: 0.88rem; line-height: 1.8; }
+        .next-steps li { margin-bottom: 8px; }
+        
+        footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border); font-size: 0.78rem; color: var(--text-muted); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>API Research Pipeline &mdash; Case Study</h1>
+            <p class="subtitle">
+                This pipeline evaluated 100 target SaaS apps using a strict &ldquo;verbatim-gate&rdquo;
+                extraction model. The core finding: <strong>LLMs fail drastically at mapping enterprise
+                API gating</strong> because documentation is designed to hide sales walls and promote
+                easy API-key quickstarts.
+            </p>
+        </header>
+
+        <!-- ============ EXECUTIVE SUMMARY ============ -->
+        <div class="summary-grid">
+            <div class="metric-card">
+                <span class="metric-label">Apps Researched</span>
+                <span class="metric-value">100</span>
+                <span class="metric-note">Automated end-to-end</span>
+            </div>
+            <div class="metric-card">
+                <span class="metric-label">Composio Coverage</span>
+                <span class="metric-value info">54</span>
+                <span class="metric-note">46 net-new opportunities</span>
+            </div>
+            <div class="metric-card">
+                <span class="metric-label">Self-Serve Ready</span>
+                <span class="metric-value success">76</span>
+                <span class="metric-note">Immediate toolkit candidates</span>
+            </div>
+            <div class="metric-card">
+                <span class="metric-label">Enterprise Gated</span>
+                <span class="metric-value warning">4</span>
+                <span class="metric-note">Requires BD / partnership</span>
+            </div>
+            <div class="metric-card">
+                <span class="metric-label">Gate Rejection Rate</span>
+                <span class="metric-value danger">30%</span>
+                <span class="metric-note">142/475 claims rejected</span>
+            </div>
+        </div>
+
+        <!-- ============ COMPOSIO DIFF ============ -->
+        <div class="section-head"><h2>Composio Catalog Diff</h2><span class="count">54 of 100 already live</span></div>
+        <div class="card">
+            <h3>Already in Composio (54 apps)</h3>
+            <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:12px">
+                These apps already have fully built toolkits on Composio. The pipeline&rsquo;s extraction
+                for these apps can be cross-checked against the live catalog.
+            </p>
+            <div class="pill-list" style="margin-bottom:16px">
+                <span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Ahrefs</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Airtable</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Apify</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Asana</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Attio</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Brex</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Bright Data</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">ClickUp</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Close</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Cloudflare</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Coda</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Consensus</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Datadog</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">DataForSEO</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Discord</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Fathom</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Firecrawl</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Freshdesk</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">GitHub</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">GoHighLevel</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Google Ads</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Gorgias</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Gumroad</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Harvest</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Help Scout</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">HubSpot</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Intercom</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Jira</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Klaviyo</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Linear</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">LinkedIn Ads</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Mailchimp</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Meta Ads</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Monday.com</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">MrScraper</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Neo4j</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">NotebookLM</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Notion</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Pinterest</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Pipedrive</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Plaid</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Plain</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">QuickBooks</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Ramp</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Salesforce</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">SendGrid</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Sentry</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Shopify</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Slack</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Snowflake</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Stripe</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Supabase</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Xero</span><span class="pill" style="background:#dbeafe;border-color:#93c5fd;color:#1d4ed8">Zendesk</span>
+            </div>
+            <h3 style="margin-top:20px">Net-New Opportunities (46 apps)</h3>
+            
+            <h4 style="margin-top:16px; font-size:0.85rem; color:var(--success)">Tier 1: Immediate Wins (Sprint 1)</h4>
+            <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:8px">Self-serve apps ready to build now.</p>
+            <div class="pill-list">
+                <span class="pill">Aircall</span><span class="pill">BigCommerce</span><span class="pill">Clay</span><span class="pill">Copper</span><span class="pill">DealCloud</span><span class="pill">Devin</span><span class="pill">Ecwid</span><span class="pill">Front</span><span class="pill">Gladly</span><span class="pill">Grain</span><span class="pill">Lark (Larksuite)</span><span class="pill">LiveAgent</span><span class="pill">Magento (Adobe Commerce)</span><span class="pill">MongoDB Atlas</span><span class="pill">Netlify</span><span class="pill">Podio</span><span class="pill">Pumble</span><span class="pill">Pylon</span><span class="pill">Reducto</span><span class="pill">Smartsheet</span><span class="pill">Squarespace</span><span class="pill">Telegram</span><span class="pill">Twenty</span><span class="pill">Twilio</span><span class="pill">Vercel</span><span class="pill">Vonage</span><span class="pill">WhatsApp Business</span><span class="pill">WooCommerce</span><span class="pill">YouTube Transcript</span><span class="pill">Zoho CRM</span><span class="pill">Zoho Cliq</span><span class="pill">fanbasis</span><span class="pill">systeme.io</span>
+            </div>
+
+            <h4 style="margin-top:16px; font-size:0.85rem; color:var(--warning)">Tier 2: High Friction (Sprint 2)</h4>
+            <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:8px">Self-serve but require app review, manual verification, or have trial-only limits.</p>
+            <div class="pill-list">
+                <span class="pill">PitchBook</span>
+            </div>
+
+            <h4 style="margin-top:16px; font-size:0.85rem; color:var(--danger)">Tier 3: Blocked / Gated / Unresolved</h4>
+            <p style="font-size:0.8rem;color:var(--text-muted);margin-bottom:8px">Do not touch until business development signs a contract or access is manually verified.</p>
+            <div class="pill-list">
+                <span class="pill">Amazon Selling Partner</span><span class="pill">Binance</span><span class="pill">Mermaid CLI</span><span class="pill">Otter AI</span><span class="pill">Paygent Connect</span><span class="pill">SE Ranking</span><span class="pill">Salesforce Commerce Cloud</span><span class="pill">Sherlock</span><span class="pill">Threads (Meta)</span><span class="pill">Waterfall.io</span><span class="pill">higgsfield</span><span class="pill">iPayX</span>
+            </div>
+        </div>
+
+        <!-- ============ THE AUTH ILLUSION ============ -->
+        <div class="section-head"><h2>Finding 1: The Auth Illusion</h2></div>
+        <div class="bucket-bar"><div style="width:49.0%;background:var(--info);color:#fff">api_key (72)</div><div style="width:35.4%;background:var(--primary);color:#fff">oauth2 (52)</div><div style="width:12.2%;background:#d1d5db;color:#374151">none (18)</div><div style="width:3.4%;background:#8b5cf6;color:#fff">bearer_token (5)</div></div>
+        <div class="bucket-legend">
+            <div class="legend-item"><div class="legend-dot" style="background:var(--info)"></div>api_key (72)</div><div class="legend-item"><div class="legend-dot" style="background:var(--primary)"></div>oauth2 (52)</div><div class="legend-item"><div class="legend-dot" style="background:#d1d5db"></div>none (18)</div><div class="legend-item"><div class="legend-dot" style="background:#8b5cf6"></div>bearer_token (5)</div>
+        </div>
+        <div class="insight">
+            <strong>Why api_key appears dominant (72 apps):</strong>
+            The pipeline over-indexed on API keys vs OAuth2 (52 apps).
+            Standard developer documentation prioritizes &ldquo;Personal Access Token&rdquo; quickstarts
+            for individual developers over the complex OAuth2 app-registration flows required for
+            multi-tenant agent platforms like Composio. In reality, <strong>OAuth2 is the dominant
+            enterprise standard</strong> for CRM, Support, Ecommerce, and Productivity APIs in this
+            dataset. 49 of these 100 apps support <em>both</em> methods &mdash; api_key for local
+            testing and OAuth2 for production integrations.
+        </div>
+        <div class='card'><h3>Auth Disagreements with Composio Catalog</h3><p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:8px">Where the pipeline's auth extraction disagrees with Composio's live integration:</p><table><thead><tr><th>App</th><th>Pipeline Says</th><th>Composio Says</th></tr></thead><tbody><tr>
+            <td class="app-name">dataforseo</td>
+            <td>api_key</td>
+            <td>basic</td>
+        </tr><tr>
+            <td class="app-name">sentry</td>
+            <td>api_key</td>
+            <td>oauth2</td>
+        </tr><tr>
+            <td class="app-name">harvest</td>
+            <td>api_key</td>
+            <td>oauth2</td>
+        </tr></tbody></table></div>
+
+        <!-- ============ ACCESS BREAKDOWN ============ -->
+        <div class="section-head"><h2>Finding 2: Access Classification</h2><span class="count">100 apps</span></div>
+        <div class="bucket-bar"><div class="bar-self-serve" style="width:76.0%">76</div><div class="bar-friction" style="width:5.0%">5</div><div class="bar-enterprise" style="width:4.0%">4</div><div class="bar-blocker" style="width:3.0%">2</div><div class="bar-unknown" style="width:13.0%">13</div></div>
+        <div class="bucket-legend"><div class="legend-item"><div class="legend-dot" style="background:var(--success)"></div>Self-Serve Ready (76)</div><div class="legend-item"><div class="legend-dot" style="background:var(--warning)"></div>Self-Serve + Friction (5)</div><div class="legend-item"><div class="legend-dot" style="background:var(--danger)"></div>Enterprise / Sales (4)</div><div class="legend-item"><div class="legend-dot" style="background:#374151"></div>Technical Blocker (2)</div><div class="legend-item"><div class="legend-dot" style="background:#d1d5db"></div>Unknown / Unresolved (13)</div></div>
+        <div class="insight insight-info">
+            <strong>Product takeaway:</strong>
+            76 apps are immediately buildable with self-serve developer signup.
+            5 have self-serve access but with friction (app review, sandbox-only tokens).
+            4 require enterprise sales engagement.
+            13 remain unresolved &mdash; their documentation was either too JS-heavy to scrape
+            or too ambiguous for the LLM to classify with evidence.
+        </div>
+
+        <!-- ============ ACCURACY AUTOPSY ============ -->
+        <div class="section-head"><h2>Finding 3: Accuracy Autopsy</h2><span class="count">20-app Golden Set</span></div>
+        <div class="accuracy-grid">
+            <div class="acc-card">
+                <h4>&#x2460; Baseline (LLM Memory)</h4>
+                <div class="acc-row"><span class="acc-label">Precision</span><span class="acc-val amber">74%</span></div>
+                <div class="acc-row"><span class="acc-label">Coverage</span><span class="acc-val">100%</span></div>
+                <div class="acc-row"><span class="acc-label">Wrong assertions</span><span class="acc-val red">21</span></div>
+            </div>
+            <div class="acc-card">
+                <h4>&#x2461; After Evidence Gate</h4>
+                <div class="acc-row"><span class="acc-label">Precision</span><span class="acc-val green">86%</span></div>
+                <div class="acc-row"><span class="acc-label">Coverage</span><span class="acc-val amber">62%</span></div>
+                <div class="acc-row"><span class="acc-label">Wrong assertions</span><span class="acc-val">7</span></div>
+            </div>
+            <div class="acc-card">
+                <h4>&#x2462; Final (Gate + Merge)</h4>
+                <div class="acc-row"><span class="acc-label">Precision</span><span class="acc-val green">80%</span></div>
+                <div class="acc-row"><span class="acc-label">Coverage</span><span class="acc-val green">92%</span></div>
+                <div class="acc-row"><span class="acc-label">Wrong assertions</span><span class="acc-val">15</span></div>
+            </div>
+        </div>
+
+        <div class="insight insight-danger">
+            <strong>The Limits of Substring Matching (Why 86% isn't 100%):</strong>
+            The evidence gate correctly rejects fabricated quotes (30% of all claims),
+            but the surviving assertions still fail because the LLM extracts <em>true quotes out of context</em>.
+            Example: a doc says &ldquo;If you have a partnership agreement, you can access the REST API.&rdquo;
+            The agent sees &ldquo;REST API&rdquo;, quotes it verbatim, and the gate passes it &mdash; but the
+            gating context (&ldquo;partnership agreement&rdquo;) is silently dropped. This is the fundamental
+            limit of substring-matching gates without semantic understanding.
+        </div>
+
+        <div class="insight insight-success">
+            <strong>What worked:</strong>
+            Wrong assertions dropped from <strong>21 &rarr; 7</strong>
+            (67% reduction) after the evidence gate.
+            The pipeline correctly chose to say &ldquo;I don&rsquo;t know&rdquo; rather than hallucinate &mdash;
+            coverage dropped from 100% to 62%, but every
+            remaining assertion is backed by a verbatim quote from fetched documentation.
+        </div>
+
+        <!-- ============ NEXT STEPS ============ -->
+        <div class="section-head"><h2>Proposed Next Steps</h2></div>
+        <div class="next-steps">
+            <h3>To reach 90%+ precision, the pipeline needs three additions:</h3>
+            <ol>
+                <li><strong>Context-aware quote validation:</strong> Instead of substring matching, use a
+                    second LLM pass that checks whether the quote <em>supports</em> the claim in context,
+                    not just whether it appears in the document.</li>
+                <li><strong>Browser-driven signup verification:</strong> A Playwright/Composio agent that
+                    physically attempts to register a developer account, proving self-serve access rather
+                    than reading about it in docs.</li>
+                <li><strong>Auth taxonomy refinement:</strong> Classify auth by <em>integration pattern</em>
+                    (server-to-server API key vs. multi-tenant OAuth2 app) rather than by what the
+                    quickstart page shows first. Cross-reference against Composio&rsquo;s existing auth
+                    schemes to calibrate.</li>
+            </ol>
+        </div>
+
+        <!-- ============ COMPLETE MATRIX ============ -->
+        <div class="section-head"><h2>Complete Matrix</h2><span class="count">100 apps</span></div>
+        <div class="toolbar">
+            <input type="text" class="search-box" id="search" placeholder="Search apps..." oninput="filterTable()">
+            <button class="filter-btn active" onclick="toggleFilter(this, 'all')">All</button>
+            <button class="filter-btn" onclick="toggleFilter(this, 'self_serve')">Self-Serve</button>
+            <button class="filter-btn" onclick="toggleFilter(this, 'gated')">Gated</button>
+            <button class="filter-btn" onclick="toggleFilter(this, 'unknown')">Unknown</button>
+        </div>
+        <div class="table-wrap">
+            <table id="appTable">
+                <thead>
+                    <tr>
+                        <th>App</th>
+                        <th>Category</th>
+                        <th>Auth Methods</th>
+                        <th>Access</th>
+                        <th>API Style</th>
+                        <th>MCP</th>
+                        <th>Verdict</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Ahrefs <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Ahrefs provides APIs for accessing marketing and search data, enabling custom...</div>
+            </td>
+            <td style="font-size:0.82rem">Data, SEO and Scraping</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Aircall</div>
+                <div class="app-desc">Aircall is an AI-powered platform for customer conversations that unifies voi...</div>
+            </td>
+            <td style="font-size:0.82rem">Communications and Messaging</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill oauth2">oauth2</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Airtable <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Airtable provides a rich data layer for AI agents with structured fields and ...</div>
+            </td>
+            <td style="font-size:0.82rem">Productivity and Project Management</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="admin_approval">
+            <td>
+                <div class="app-name">Amazon Selling Partner</div>
+                <div class="app-desc">Amazon Selling Partner API provides a suite of APIs for sellers and vendors t...</div>
+            </td>
+            <td style="font-size:0.82rem">Ecommerce</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge warning">Admin Approval</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Apify <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Apify provides a REST API for web scraping and data extraction.</div>
+            </td>
+            <td style="font-size:0.82rem">Data, SEO and Scraping</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill">bearer_token</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Asana <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Asana provides a RESTful API for productivity and project management integrat...</div>
+            </td>
+            <td style="font-size:0.82rem">Productivity and Project Management</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span><span class="pill">none</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td>&mdash;</td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Attio <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Attio is a CRM platform that offers a REST API and App SDK for developers to ...</div>
+            </td>
+            <td style="font-size:0.82rem">CRM and Sales</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span><span class="pill">webhooks_only</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">BigCommerce</div>
+                <div class="app-desc">BigCommerce provides a suite of APIs for managing ecommerce operations, inclu...</div>
+            </td>
+            <td style="font-size:0.82rem">Ecommerce</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill oauth2">oauth2</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span><span class="pill">graphql</span></div></td>
+            <td>&mdash;</td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="unknown">
+            <td>
+                <div class="app-name">Binance</div>
+                <div class="app-desc"></div>
+            </td>
+            <td style="font-size:0.82rem">Finance and Fintech</td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">Unknown</span></td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge neutral">Unknown</span></td>
+        </tr>
+        
+        <tr data-access="admin_approval">
+            <td>
+                <div class="app-name">Brex <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Brex provides a unified spend platform with APIs for managing corporate expen...</div>
+            </td>
+            <td style="font-size:0.82rem">Finance and Fintech</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge warning">Admin Approval</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td>&mdash;</td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Bright Data <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Bright Data provides a comprehensive suite of web data extraction and proxy s...</div>
+            </td>
+            <td style="font-size:0.82rem">Data, SEO and Scraping</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td>&mdash;</td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Clay</div>
+                <div class="app-desc">Clay is a platform for orchestrating data workflows and automating go-to-mark...</div>
+            </td>
+            <td style="font-size:0.82rem">Data, SEO and Scraping</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill oauth2">oauth2</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span><span class="pill">webhooks_only</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="unknown">
+            <td>
+                <div class="app-name">ClickUp <span class="composio-tag">Composio</span></div>
+                <div class="app-desc"></div>
+            </td>
+            <td style="font-size:0.82rem">Productivity and Project Management</td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">Unknown</span></td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge neutral">Unknown</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Close <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Close is a CRM designed for sales teams, integrating calling, emailing, texti...</div>
+            </td>
+            <td style="font-size:0.82rem">CRM and Sales</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span><span class="pill">webhooks_only</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Cloudflare <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Cloudflare provides a comprehensive API for managing accounts, organizations,...</div>
+            </td>
+            <td style="font-size:0.82rem">Developer, Infra and Data platforms</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Coda <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Superhuman Docs API allows programmatic interaction with documents, including...</div>
+            </td>
+            <td style="font-size:0.82rem">Productivity and Project Management</td>
+            <td><div class="pill-list"><span class="pill">bearer_token</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="unknown">
+            <td>
+                <div class="app-name">Consensus <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Consensus is an AI tool designed to assist researchers, students, and clinici...</div>
+            </td>
+            <td style="font-size:0.82rem">AI, Research and Media-native</td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">Unknown</span></td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge neutral">Unknown</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Copper</div>
+                <div class="app-desc">Copper is a CRM designed for Google Workspace users, integrating seamlessly w...</div>
+            </td>
+            <td style="font-size:0.82rem">CRM and Sales</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">DataForSEO <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">DataForSEO provides a REST API for SEO data and analysis.</div>
+            </td>
+            <td style="font-size:0.82rem">Data, SEO and Scraping</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Datadog <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Datadog provides a REST API for programmatic access to its platform.</div>
+            </td>
+            <td style="font-size:0.82rem">Developer, Infra and Data platforms</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill">none</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td>&mdash;</td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">DealCloud</div>
+                <div class="app-desc">DealCloud provides a REST API for CRM and sales functionalities.</div>
+            </td>
+            <td style="font-size:0.82rem">CRM and Sales</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Devin</div>
+                <div class="app-desc">Devin is an AI tool designed for parallel task management, code support, and ...</div>
+            </td>
+            <td style="font-size:0.82rem">AI, Research and Media-native</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill">none</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Discord <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Discord is a communication platform designed for gamers and communities.</div>
+            </td>
+            <td style="font-size:0.82rem">Communications and Messaging</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span><span class="pill">webhooks_only</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Ecwid</div>
+                <div class="app-desc">Ecwid provides an API for integrating and customizing ecommerce solutions.</div>
+            </td>
+            <td style="font-size:0.82rem">Ecommerce</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Fathom <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Fathom is an AI-powered meeting notetaker that provides instant summaries and...</div>
+            </td>
+            <td style="font-size:0.82rem">AI, Research and Media-native</td>
+            <td><div class="pill-list"><span class="pill">none</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Firecrawl <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Firecrawl is a context API for searching, scraping, and interacting with the ...</div>
+            </td>
+            <td style="font-size:0.82rem">Data, SEO and Scraping</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill">none</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Freshdesk <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Freshdesk is a customer support platform that integrates AI and workflows to ...</div>
+            </td>
+            <td style="font-size:0.82rem">Support and Helpdesk</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span><span class="pill">none</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span><span class="pill">graphql</span><span class="pill">none</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Front</div>
+                <div class="app-desc">Front is an all-in-one support platform that combines shared inboxes, AI auto...</div>
+            </td>
+            <td style="font-size:0.82rem">Support and Helpdesk</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill oauth2">oauth2</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">GitHub <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">GitHub provides a REST API for creating integrations, retrieving data, and au...</div>
+            </td>
+            <td style="font-size:0.82rem">Developer, Infra and Data platforms</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Gladly</div>
+                <div class="app-desc">Gladly provides an API and tools for customer experience automation across mu...</div>
+            </td>
+            <td style="font-size:0.82rem">Support and Helpdesk</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">GoHighLevel <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">GoHighLevel is a comprehensive marketing platform designed for agencies.</div>
+            </td>
+            <td style="font-size:0.82rem">Marketing, Ads, Email and Social</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Google Ads <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Google Ads API allows developers to create and manage ads across Google's pla...</div>
+            </td>
+            <td style="font-size:0.82rem">Marketing, Ads, Email and Social</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Gorgias <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Gorgias is a unified helpdesk and AI agent platform designed to enhance custo...</div>
+            </td>
+            <td style="font-size:0.82rem">Support and Helpdesk</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill oauth2">oauth2</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Grain</div>
+                <div class="app-desc">Grain is an AI notetaker that captures and enriches meetings for teams and ag...</div>
+            </td>
+            <td style="font-size:0.82rem">AI, Research and Media-native</td>
+            <td><div class="pill-list"><span class="pill">none</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Gumroad <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Gumroad provides an API for developers to integrate with their ecommerce plat...</div>
+            </td>
+            <td style="font-size:0.82rem">Ecommerce</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Harvest <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Harvest API v2 provides endpoints for managing time tracking, invoicing, and ...</div>
+            </td>
+            <td style="font-size:0.82rem">Productivity and Project Management</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Help Scout <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Help Scout is an all-in-one customer communication platform designed for supp...</div>
+            </td>
+            <td style="font-size:0.82rem">Support and Helpdesk</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span><span class="pill">webhooks_only</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">HubSpot <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">HubSpot is a smart CRM that connects all your business data and unifies marke...</div>
+            </td>
+            <td style="font-size:0.82rem">CRM and Sales</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill oauth2">oauth2</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Intercom <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Intercom is an AI-powered helpdesk platform that integrates customer service ...</div>
+            </td>
+            <td style="font-size:0.82rem">Support and Helpdesk</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill oauth2">oauth2</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span><span class="pill">webhooks_only</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Jira <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Jira is a project management tool that integrates with Atlassian's cloud serv...</div>
+            </td>
+            <td style="font-size:0.82rem">Productivity and Project Management</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Klaviyo <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Klaviyo provides APIs for building personalized marketing experiences.</div>
+            </td>
+            <td style="font-size:0.82rem">Marketing, Ads, Email and Social</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill oauth2">oauth2</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td>&mdash;</td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Lark (Larksuite)</div>
+                <div class="app-desc">Lark is a collaborative platform that integrates various communication and pr...</div>
+            </td>
+            <td style="font-size:0.82rem">Communications and Messaging</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Linear <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Linear provides a GraphQL API and TypeScript SDK for building apps and integr...</div>
+            </td>
+            <td style="font-size:0.82rem">Productivity and Project Management</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">graphql</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="admin_approval">
+            <td>
+                <div class="app-name">LinkedIn Ads <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">LinkedIn Ads API enables businesses to manage advertising campaigns and track...</div>
+            </td>
+            <td style="font-size:0.82rem">Marketing, Ads, Email and Social</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge warning">Admin Approval</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">LiveAgent</div>
+                <div class="app-desc">LiveAgent is an all-in-one customer service platform that combines live chat,...</div>
+            </td>
+            <td style="font-size:0.82rem">Support and Helpdesk</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill oauth2">oauth2</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Magento (Adobe Commerce)</div>
+                <div class="app-desc">Adobe Commerce (formerly Magento) provides a robust API for building and cust...</div>
+            </td>
+            <td style="font-size:0.82rem">Ecommerce</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span><span class="pill">graphql</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Mailchimp <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Mailchimp provides APIs for marketing campaigns, transactional emails, and mo...</div>
+            </td>
+            <td style="font-size:0.82rem">Marketing, Ads, Email and Social</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill oauth2">oauth2</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Mermaid CLI</div>
+                <div class="app-desc">Command-line interface for generating diagrams from Mermaid definitions.</div>
+            </td>
+            <td style="font-size:0.82rem">AI, Research and Media-native</td>
+            <td><div class="pill-list"><span class="pill">none</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">none</span></div></td>
+            <td>&mdash;</td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Meta Ads <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Meta Ads API for advertising across Meta technologies.</div>
+            </td>
+            <td style="font-size:0.82rem">Marketing, Ads, Email and Social</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span><span class="pill">graphql</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Monday.com <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Monday.com is an AI work platform that connects enterprise data and automates...</div>
+            </td>
+            <td style="font-size:0.82rem">Productivity and Project Management</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">graphql</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">MongoDB Atlas</div>
+                <div class="app-desc">MongoDB Atlas provides a comprehensive API for managing database clusters and...</div>
+            </td>
+            <td style="font-size:0.82rem">Developer, Infra and Data platforms</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill oauth2">oauth2</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">MrScraper <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">MrScraper is an AI-powered scraping platform designed to automate data extrac...</div>
+            </td>
+            <td style="font-size:0.82rem">Data, SEO and Scraping</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="unknown">
+            <td>
+                <div class="app-name">Neo4j <span class="composio-tag">Composio</span></div>
+                <div class="app-desc"></div>
+            </td>
+            <td style="font-size:0.82rem">Developer, Infra and Data platforms</td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">Unknown</span></td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge neutral">Unknown</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Netlify</div>
+                <div class="app-desc">Netlify provides a REST API for managing deploys, form submissions, and DNS.</div>
+            </td>
+            <td style="font-size:0.82rem">Developer, Infra and Data platforms</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">NotebookLM <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">NotebookLM is part of the Gemini suite, offering AI-powered collaboration too...</div>
+            </td>
+            <td style="font-size:0.82rem">AI, Research and Media-native</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill oauth2">oauth2</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span><span class="pill">graphql</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="trial_only">
+            <td>
+                <div class="app-name">Notion <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Notion API allows integration with external tools using RESTful connections f...</div>
+            </td>
+            <td style="font-size:0.82rem">Productivity and Project Management</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill oauth2">oauth2</span><span class="pill">none</span></div></td>
+            <td><span class="badge info">Trial Only</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td>&mdash;</td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="unknown">
+            <td>
+                <div class="app-name">Otter AI</div>
+                <div class="app-desc">Otter AI provides tools for transcription and note-taking.</div>
+            </td>
+            <td style="font-size:0.82rem">AI, Research and Media-native</td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">Unknown</span></td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge neutral">Unknown</span></td>
+        </tr>
+        
+        <tr data-access="unknown">
+            <td>
+                <div class="app-name">Paygent Connect</div>
+                <div class="app-desc"></div>
+            </td>
+            <td style="font-size:0.82rem">Finance and Fintech</td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">Unknown</span></td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge neutral">Unknown</span></td>
+        </tr>
+        
+        <tr data-access="trial_only">
+            <td>
+                <div class="app-name">Pinterest <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Pinterest API allows developers to build experiences and apps for creators, a...</div>
+            </td>
+            <td style="font-size:0.82rem">Marketing, Ads, Email and Social</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span></div></td>
+            <td><span class="badge info">Trial Only</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge warning">Caveat</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Pipedrive <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Pipedrive is an easy-to-use CRM designed to help sales teams manage their pip...</div>
+            </td>
+            <td style="font-size:0.82rem">CRM and Sales</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill oauth2">oauth2</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span><span class="pill">webhooks_only</span></div></td>
+            <td>&mdash;</td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="trial_only">
+            <td>
+                <div class="app-name">PitchBook</div>
+                <div class="app-desc">PitchBook provides extensive financial data and insights for investment profe...</div>
+            </td>
+            <td style="font-size:0.82rem">Finance and Fintech</td>
+            <td><div class="pill-list"><span class="pill">none</span></div></td>
+            <td><span class="badge info">Trial Only</span></td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge warning">Caveat</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Plaid <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Plaid provides a suite of APIs for financial data aggregation and account lin...</div>
+            </td>
+            <td style="font-size:0.82rem">Finance and Fintech</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td>&mdash;</td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Plain <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Plain provides a support infrastructure that integrates various communication...</div>
+            </td>
+            <td style="font-size:0.82rem">Support and Helpdesk</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill oauth2">oauth2</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">graphql</span><span class="pill">rest</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Podio</div>
+                <div class="app-desc">Podio is a work-management platform that unifies and automates workflows with...</div>
+            </td>
+            <td style="font-size:0.82rem">CRM and Sales</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Pumble</div>
+                <div class="app-desc">Pumble is a team communication app that offers messaging, video conferencing,...</div>
+            </td>
+            <td style="font-size:0.82rem">Communications and Messaging</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill">none</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Pylon</div>
+                <div class="app-desc">Pylon is a B2B support platform that enables collaboration between humans and...</div>
+            </td>
+            <td style="font-size:0.82rem">Support and Helpdesk</td>
+            <td><div class="pill-list"><span class="pill">none</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="unknown">
+            <td>
+                <div class="app-name">QuickBooks <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">unknown</div>
+            </td>
+            <td style="font-size:0.82rem">Finance and Fintech</td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">Unknown</span></td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge neutral">Unknown</span></td>
+        </tr>
+        
+        <tr data-access="unknown">
+            <td>
+                <div class="app-name">Ramp <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Ramp is a finance and fintech platform that offers expense management solutions.</div>
+            </td>
+            <td style="font-size:0.82rem">Finance and Fintech</td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">Unknown</span></td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge neutral">Unknown</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Reducto</div>
+                <div class="app-desc">Reducto is an AI-powered document processing platform that parses, extracts, ...</div>
+            </td>
+            <td style="font-size:0.82rem">AI, Research and Media-native</td>
+            <td><div class="pill-list"><span class="pill">bearer_token</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="unknown">
+            <td>
+                <div class="app-name">SE Ranking</div>
+                <div class="app-desc"></div>
+            </td>
+            <td style="font-size:0.82rem">Data, SEO and Scraping</td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">Unknown</span></td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge neutral">Unknown</span></td>
+        </tr>
+        
+        <tr data-access="trial_only">
+            <td>
+                <div class="app-name">Salesforce <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Salesforce is a leading CRM platform that offers a wide range of tools for sa...</div>
+            </td>
+            <td style="font-size:0.82rem">CRM and Sales</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge info">Trial Only</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span><span class="pill">graphql</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="unknown">
+            <td>
+                <div class="app-name">Salesforce Commerce Cloud</div>
+                <div class="app-desc"></div>
+            </td>
+            <td style="font-size:0.82rem">Ecommerce</td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">Unknown</span></td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge neutral">Unknown</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">SendGrid <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Twilio SendGrid provides transactional and marketing email solutions.</div>
+            </td>
+            <td style="font-size:0.82rem">Marketing, Ads, Email and Social</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td>&mdash;</td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Sentry <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Sentry provides a web API for programmatic access to its platform, managing r...</div>
+            </td>
+            <td style="font-size:0.82rem">Developer, Infra and Data platforms</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Sherlock</div>
+                <div class="app-desc">Hunt down social media accounts by username across 400+ social networks.</div>
+            </td>
+            <td style="font-size:0.82rem">Data, SEO and Scraping</td>
+            <td><div class="pill-list"><span class="pill">none</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">none</span></div></td>
+            <td>&mdash;</td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Shopify <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Shopify provides APIs and tools for building and customizing ecommerce applic...</div>
+            </td>
+            <td style="font-size:0.82rem">Ecommerce</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td>&mdash;</td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Slack <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Slack is a collaborative platform that connects teams and integrates with var...</div>
+            </td>
+            <td style="font-size:0.82rem">Communications and Messaging</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span><span class="pill">webhooks_only</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Smartsheet</div>
+                <div class="app-desc">Smartsheet provides APIs for productivity and project management, enabling de...</div>
+            </td>
+            <td style="font-size:0.82rem">Productivity and Project Management</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Snowflake <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Snowflake provides a comprehensive platform for data management and applicati...</div>
+            </td>
+            <td style="font-size:0.82rem">Developer, Infra and Data platforms</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span><span class="pill">none</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Squarespace</div>
+                <div class="app-desc">Squarespace provides APIs for ecommerce, custom themes, and integration with ...</div>
+            </td>
+            <td style="font-size:0.82rem">Ecommerce</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span><span class="pill">webhooks_only</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Stripe <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Stripe provides a REST API for payment processing and financial transactions.</div>
+            </td>
+            <td style="font-size:0.82rem">Finance and Fintech</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td>&mdash;</td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Supabase <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Supabase is an open-source backend as a service that provides a complete back...</div>
+            </td>
+            <td style="font-size:0.82rem">Developer, Infra and Data platforms</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span><span class="pill">none</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span><span class="pill">graphql</span><span class="pill">none</span></div></td>
+            <td>&mdash;</td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Telegram</div>
+                <div class="app-desc">Telegram offers a Bot API and TDLib for building custom Telegram clients and ...</div>
+            </td>
+            <td style="font-size:0.82rem">Communications and Messaging</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill">none</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span><span class="pill">none</span></div></td>
+            <td>&mdash;</td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="unknown">
+            <td>
+                <div class="app-name">Threads (Meta)</div>
+                <div class="app-desc">unknown</div>
+            </td>
+            <td style="font-size:0.82rem">Marketing, Ads, Email and Social</td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">Unknown</span></td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge neutral">Unknown</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Twenty</div>
+                <div class="app-desc">Twenty is an open-source CRM that allows for extensive customization and self...</div>
+            </td>
+            <td style="font-size:0.82rem">CRM and Sales</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span><span class="pill">graphql</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Twilio</div>
+                <div class="app-desc">Twilio provides APIs for communications and messaging across various channels...</div>
+            </td>
+            <td style="font-size:0.82rem">Communications and Messaging</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill oauth2">oauth2</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Vercel</div>
+                <div class="app-desc">Vercel provides a REST API for developers to manage their deployments and pro...</div>
+            </td>
+            <td style="font-size:0.82rem">Developer, Infra and Data platforms</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Vonage</div>
+                <div class="app-desc">Vonage provides APIs for voice, video, and messaging communications.</div>
+            </td>
+            <td style="font-size:0.82rem">Communications and Messaging</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span><span class="pill oauth2">oauth2</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="admin_approval">
+            <td>
+                <div class="app-name">Waterfall.io</div>
+                <div class="app-desc">Waterfall.io provides a comprehensive data enrichment API powered by over 30 ...</div>
+            </td>
+            <td style="font-size:0.82rem">Data, SEO and Scraping</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge warning">Admin Approval</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">WhatsApp Business</div>
+                <div class="app-desc">WhatsApp Business Platform provides enterprise-grade APIs for messaging and c...</div>
+            </td>
+            <td style="font-size:0.82rem">Communications and Messaging</td>
+            <td><div class="pill-list"><span class="pill">bearer_token</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">WooCommerce</div>
+                <div class="app-desc">WooCommerce provides a REST API for integrating eCommerce functionalities wit...</div>
+            </td>
+            <td style="font-size:0.82rem">Ecommerce</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td>&mdash;</td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="trial_only">
+            <td>
+                <div class="app-name">Xero <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Xero provides a comprehensive API for finance and fintech applications, with ...</div>
+            </td>
+            <td style="font-size:0.82rem">Finance and Fintech</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge info">Trial Only</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span><span class="pill">webhooks_only</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">YouTube Transcript</div>
+                <div class="app-desc">The YouTube Transcript API provides a reliable way to extract transcripts fro...</div>
+            </td>
+            <td style="font-size:0.82rem">AI, Research and Media-native</td>
+            <td><div class="pill-list"><span class="pill">bearer_token</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Zendesk <span class="composio-tag">Composio</span></div>
+                <div class="app-desc">Zendesk is an AI-powered service platform that enhances customer support thro...</div>
+            </td>
+            <td style="font-size:0.82rem">Support and Helpdesk</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Zoho CRM</div>
+                <div class="app-desc">Zoho CRM is an AI-powered customer relationship management platform designed ...</div>
+            </td>
+            <td style="font-size:0.82rem">CRM and Sales</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span><span class="pill">none</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span><span class="pill">graphql</span><span class="pill">none</span></div></td>
+            <td><span class="badge success">Official</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">Zoho Cliq</div>
+                <div class="app-desc">Zoho Cliq is a communication and collaboration tool designed for teams of all...</div>
+            </td>
+            <td style="font-size:0.82rem">Communications and Messaging</td>
+            <td><div class="pill-list"><span class="pill oauth2">oauth2</span><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">fanbasis</div>
+                <div class="app-desc">Creator payments platform with integrated checkout and payment solutions.</div>
+            </td>
+            <td style="font-size:0.82rem">Ecommerce</td>
+            <td><div class="pill-list"><span class="pill api-key">api_key</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+        <tr data-access="unknown">
+            <td>
+                <div class="app-name">higgsfield</div>
+                <div class="app-desc">unknown</div>
+            </td>
+            <td style="font-size:0.82rem">AI, Research and Media-native</td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">Unknown</span></td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge neutral">Unknown</span></td>
+        </tr>
+        
+        <tr data-access="unknown">
+            <td>
+                <div class="app-name">iPayX</div>
+                <div class="app-desc">iPayX is a neutral FX verification layer for fintech sales teams and FX brokers.</div>
+            </td>
+            <td style="font-size:0.82rem">Finance and Fintech</td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">Unknown</span></td>
+            <td><div class="pill-list"></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge neutral">Unknown</span></td>
+        </tr>
+        
+        <tr data-access="self_serve">
+            <td>
+                <div class="app-name">systeme.io</div>
+                <div class="app-desc">Systeme.io is an all-in-one platform for sales funnels, email marketing, and ...</div>
+            </td>
+            <td style="font-size:0.82rem">Marketing, Ads, Email and Social</td>
+            <td><div class="pill-list"><span class="pill">none</span></div></td>
+            <td><span class="badge success">Self-Serve</span></td>
+            <td><div class="pill-list"><span class="pill">rest</span></div></td>
+            <td><span class="badge neutral">?</span></td>
+            <td><span class="badge success">Buildable</span></td>
+        </tr>
+        
+                </tbody>
+            </table>
+        </div>
+
+        <footer>
+            Pipeline: s1_discover &rarr; s2_fetch &rarr; s0_baseline &rarr; s3_extract &rarr;
+            s4_gate &rarr; s5_refute &rarr; s7_browser_check &rarr; s6_composio &rarr; analyze &rarr; build
+            &nbsp;&bull;&nbsp; Model: gpt-4o-mini &nbsp;&bull;&nbsp; Generated 2026-08-17 13:46 UTC
+        </footer>
+    </div>
+    <script>
+        let activeFilter = 'all';
+        function toggleFilter(btn, filter) {
+            activeFilter = filter;
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            filterTable();
+        }
+        function filterTable() {
+            const q = document.getElementById('search').value.toLowerCase();
+            document.querySelectorAll('#appTable tbody tr').forEach(row => {
+                const text = row.textContent.toLowerCase();
+                const access = row.dataset.access || '';
+                let show = text.includes(q);
+                if (activeFilter === 'self_serve') show = show && access === 'self_serve';
+                else if (activeFilter === 'gated') show = show && (access === 'admin_approval' || access === 'partner_gated' || access === 'paid_plan');
+                else if (activeFilter === 'unknown') show = show && (access === 'unknown' || access === 'trial_only');
+                row.style.display = show ? '' : 'none';
+            });
+        }
+    </script>
+</body>
+</html>

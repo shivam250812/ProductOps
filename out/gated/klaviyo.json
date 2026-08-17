@@ -1,0 +1,83 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "blocker": "",
+  "category": "Marketing, Ads, Email and Social",
+  "evidence": {
+    "access_quote": "Get started for free.",
+    "access_url": "https://developers.klaviyo.com",
+    "api_style_quote": "Klaviyo's new and improved APIs are now available! Learn about our API objects, methods, attributes, and responses",
+    "api_style_url": "https://developers.klaviyo.com/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Klaviyo provides 3 methods of authentication including private key authentication and OAuth (used to call server-side APIs) and public key authentication (used to call client-side APIs).",
+    "auth_methods_url": "https://developers.klaviyo.com/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "gate": {
+    "access": {
+      "quote": "Get started for free.",
+      "reason": "",
+      "url": "https://developers.klaviyo.com",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Klaviyo's new and improved APIs are now available! Learn about our API objects, methods, attributes, and responses",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://developers.klaviyo.com/api",
+      "verdict": "FAIL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Klaviyo provides 3 methods of authentication including private key authentication and OAuth (used to call server-side APIs) and public key authentication (used to call client-side APIs).",
+      "reason": "",
+      "url": "https://developers.klaviyo.com/api",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "",
+      "reason": "value asserted with no evidence",
+      "url": "",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 2,
+    "PARTIAL": 0,
+    "PASS": 4
+  },
+  "mcp": "none",
+  "name": "Klaviyo",
+  "needs_human": [
+    "api_style",
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "Klaviyo provides APIs for building personalized marketing experiences.",
+  "slug": "klaviyo",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

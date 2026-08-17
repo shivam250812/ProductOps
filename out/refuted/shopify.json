@@ -1,0 +1,112 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "The page provides information about building integrations and accessing APIs, which implies that developers can sign up and start using the APIs without needing human approval or a sales call."
+  },
+  "category": "Ecommerce",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "You must contact sales to get a production API key.",
+      "quote": "You must contact sales to get a production API key.",
+      "reason": "The claim that access is 'self_serve' is incorrect as it requires contacting sales for a production API key.",
+      "url": "https://shopify.dev/api"
+    },
+    {
+      "field": "auth_extra_gate",
+      "new_value": "You must contact sales to get a production API key.",
+      "quote": "You must contact sales to get a production API key.",
+      "reason": "The claim that auth_extra_gate is 'none' is incorrect as it implies a requirement to contact sales.",
+      "url": "https://shopify.dev/api"
+    },
+    {
+      "field": "mcp",
+      "new_value": "Model Context Protocol",
+      "quote": "Model Context Protocol",
+      "reason": "The claim that mcp is 'none' is incorrect as it refers to the Model Context Protocol.",
+      "url": "https://shopify.dev/api"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Set up the essential tools and packages for building on Shopify.",
+    "access_url": "https://shopify.dev/api",
+    "api_style_quote": "Turn your idea into a working integration. Find everything you need to build across every Shopify surface.",
+    "api_style_url": "https://shopify.dev/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Access core APIs and backend tools for reading, writing, and reacting to store data.",
+    "auth_methods_url": "https://shopify.dev/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Access everything you need to build, customize, and manage the buyer-facing side of a Shopify store, from headless commerce and theme development to customer identity and privacy.",
+    "surface_breadth_url": "https://shopify.dev/api"
+  },
+  "gate": {
+    "access": {
+      "quote": "Set up the essential tools and packages for building on Shopify.",
+      "reason": "",
+      "url": "https://shopify.dev/api",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Turn your idea into a working integration. Find everything you need to build across every Shopify surface.",
+      "reason": "",
+      "url": "https://shopify.dev/api",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Access core APIs and backend tools for reading, writing, and reacting to store data.",
+      "reason": "",
+      "url": "https://shopify.dev/api",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "Access everything you need to build, customize, and manage the buyer-facing side of a Shopify store, from headless commerce and theme development to customer identity and privacy.",
+      "reason": "",
+      "url": "https://shopify.dev/api",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 0,
+    "PARTIAL": 0,
+    "PASS": 6
+  },
+  "mcp": "none",
+  "name": "Shopify",
+  "needs_human": [
+    "access",
+    "auth_extra_gate",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Shopify provides APIs and tools for building and customizing ecommerce applications.",
+  "slug": "shopify",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

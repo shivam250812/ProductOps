@@ -1,0 +1,77 @@
+{
+  "https://pipedrive.com": {
+    "bytes": 6900,
+    "fetched_at": "2026-08-17T12:49:22Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "2bfcedf6b4b8137d",
+    "status": 200
+  },
+  "https://pipedrive.com/api": {
+    "bytes": 1329,
+    "fetched_at": "2026-08-17T12:49:20Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "76cb8edb4402802d",
+    "status": 200
+  },
+  "https://pipedrive.com/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://pipedrive.com/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://pipedrive.com/developers": {
+    "bytes": 711,
+    "fetched_at": "2026-08-17T12:49:20Z",
+    "fetcher": "firecrawl",
+    "key": "6aca70226cc12719",
+    "status": 200
+  },
+  "https://pipedrive.com/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://pipedrive.com/docs/api": {
+    "bytes": 711,
+    "fetched_at": "2026-08-17T12:49:23Z",
+    "fetcher": "firecrawl",
+    "key": "789106df196ba04d",
+    "status": 200
+  },
+  "https://pipedrive.com/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://pipedrive.com/pricing": {
+    "bytes": 4190,
+    "fetched_at": "2026-08-17T12:49:22Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "467f9ed5f1024949",
+    "status": 200
+  },
+  "https://pipedrive.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

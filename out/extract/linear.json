@@ -1,0 +1,35 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "graphql"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Productivity and Project Management",
+  "evidence": {
+    "access_quote": "Learn about building apps and integrations for Linear using the GraphQL API and TypeScript SDK.",
+    "access_url": "https://developers.linear.app",
+    "api_style_quote": "Learn how to use the GraphQL API to query and mutate your data",
+    "api_style_url": "https://developers.linear.app",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Use OAuth 2.0 or personal API keys to authenticate your requests to the Linear API",
+    "auth_methods_url": "https://developers.linear.app",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "unknown",
+  "name": "Linear",
+  "notes": "",
+  "one_liner": "Linear provides a GraphQL API and TypeScript SDK for building apps and integrations.",
+  "slug": "linear",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

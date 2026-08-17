@@ -1,0 +1,39 @@
+{
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "graphql",
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "basic",
+    "bearer_token",
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "Ecommerce",
+  "evidence": {
+    "access_quote": "",
+    "access_url": "",
+    "api_style_quote": "",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "",
+    "auth_methods_url": "",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "official",
+  "name": "Magento (Adobe Commerce)",
+  "notes": "Magento is widely used and has a strong community, but ensure you are looking at the correct version as there are both open-source and enterprise offerings.",
+  "one_liner": "Magento is an open-source eCommerce platform that provides a flexible shopping cart system and control over the look, content, and functionality of online stores.",
+  "slug": "magento",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

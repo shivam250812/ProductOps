@@ -1,0 +1,80 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Data, SEO and Scraping",
+  "evidence": {
+    "access_quote": "Access Ahrefs marketing and search data through our APIs and developer tools to build custom integrations and workflows.",
+    "access_url": "https://ahrefs.com/api",
+    "api_style_quote": "Bring Ahrefs data into third-party apps through our integration program. Built on API v3.",
+    "api_style_url": "https://ahrefs.com/api",
+    "auth_extra_gate_quote": "Try API endpoints without an Enterprise plan",
+    "auth_extra_gate_url": "https://ahrefs.com/api",
+    "auth_methods_quote": "Implement OAuth 2.0 authorization",
+    "auth_methods_url": "https://ahrefs.com/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Research keywords, analyze backlinks, track rankings, and monitor brand visibility across traditional search and AI platforms.",
+    "surface_breadth_url": "https://ahrefs.com/api"
+  },
+  "gate": {
+    "access": {
+      "quote": "Access Ahrefs marketing and search data through our APIs and developer tools to build custom integrations and workflows.",
+      "reason": "",
+      "url": "https://ahrefs.com/api",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Bring Ahrefs data into third-party apps through our integration program. Built on API v3.",
+      "reason": "",
+      "url": "https://ahrefs.com/api",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "Try API endpoints without an Enterprise plan",
+      "reason": "",
+      "url": "https://ahrefs.com/api",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Implement OAuth 2.0 authorization",
+      "reason": "",
+      "url": "https://ahrefs.com/api",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "Research keywords, analyze backlinks, track rankings, and monitor brand visibility across traditional search and AI platforms.",
+      "reason": "",
+      "url": "https://ahrefs.com/api",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 0,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "unknown",
+  "name": "Ahrefs",
+  "needs_human": [],
+  "notes": "",
+  "one_liner": "Ahrefs provides APIs for accessing marketing and search data, enabling custom integrations and workflows.",
+  "slug": "ahrefs",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

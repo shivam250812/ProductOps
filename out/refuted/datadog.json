@@ -1,0 +1,112 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "none"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "The page provides information on how to authenticate to the Datadog API using an API key, which implies that developers can obtain an API key through self-service methods."
+  },
+  "category": "Developer, Infra and Data platforms",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "You must contact sales to get a production API key.",
+      "quote": "You must contact sales to get a production API key.",
+      "reason": "The claim that access is 'self_serve' is incorrect as it requires contacting sales for production API key.",
+      "url": "https://docs.datadoghq.com/api"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "['api_key', 'application_key']",
+      "quote": "Authenticate to the API with an [API key] using the header DD-API-KEY. For some endpoints, you also need an [Application key], which uses the header DD-APPLICATION-KEY.",
+      "reason": "The claim that auth_methods is only ['api_key', 'none'] is incomplete as it also includes 'application_key'.",
+      "url": "https://docs.datadoghq.com/api"
+    },
+    {
+      "field": "mcp",
+      "new_value": "Model Context Protocol",
+      "quote": "Model Context Protocol",
+      "reason": "The claim that mcp is 'none' is incorrect as the documentation mentions 'Model Context Protocol'.",
+      "url": "https://docs.datadoghq.com/api"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Use the Datadog API to access the Datadog platform programmatically.",
+    "access_url": "https://docs.datadoghq.com/api",
+    "api_style_quote": "The Datadog API is an HTTP REST API.",
+    "api_style_url": "https://docs.datadoghq.com/api",
+    "auth_extra_gate_quote": "By default, the Datadog API Docs show examples in cURL.",
+    "auth_extra_gate_url": "https://docs.datadoghq.com/api",
+    "auth_methods_quote": "Authenticate to the API with an [API key](https://docs.datadoghq.com/account_management/api-app-keys/#api-keys) using the header DD-API-KEY.",
+    "auth_methods_url": "https://docs.datadoghq.com/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "The API uses resource-oriented URLs to call the API, uses status codes to indicate the success or failure of requests, returns JSON from all requests, and uses standard HTTP response codes.",
+    "surface_breadth_url": "https://docs.datadoghq.com/api"
+  },
+  "gate": {
+    "access": {
+      "quote": "Use the Datadog API to access the Datadog platform programmatically.",
+      "reason": "",
+      "url": "https://docs.datadoghq.com/api",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "The Datadog API is an HTTP REST API.",
+      "reason": "",
+      "url": "https://docs.datadoghq.com/api",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "By default, the Datadog API Docs show examples in cURL.",
+      "reason": "",
+      "url": "https://docs.datadoghq.com/api",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Authenticate to the API with an [API key](https://docs.datadoghq.com/account_management/api-app-keys/#api-keys) using the header DD-API-KEY.",
+      "reason": "",
+      "url": "https://docs.datadoghq.com/api",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "The API uses resource-oriented URLs to call the API, uses status codes to indicate the success or failure of requests, returns JSON from all requests, and uses standard HTTP response codes.",
+      "reason": "",
+      "url": "https://docs.datadoghq.com/api",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 0,
+    "PARTIAL": 0,
+    "PASS": 6
+  },
+  "mcp": "none",
+  "name": "Datadog",
+  "needs_human": [
+    "access",
+    "auth_methods",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Datadog provides a REST API for programmatic access to its platform.",
+  "slug": "datadog",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

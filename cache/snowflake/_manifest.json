@@ -1,0 +1,78 @@
+{
+  "https://docs.snowflake.com": {
+    "bytes": 803,
+    "fetched_at": "2026-08-17T12:50:58Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "6f6654c6bb7f02dc",
+    "status": 200
+  },
+  "https://docs.snowflake.com/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://docs.snowflake.com/api-reference": {
+    "bytes": 915,
+    "fetched_at": "2026-08-17T12:50:55Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "3fddd849bb63626e",
+    "status": 200
+  },
+  "https://docs.snowflake.com/developer": {
+    "bytes": 4490,
+    "fetched_at": "2026-08-17T12:50:56Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "e9d1059153997647",
+    "status": 200
+  },
+  "https://docs.snowflake.com/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://docs.snowflake.com/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://docs.snowflake.com/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://docs.snowflake.com/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://docs.snowflake.com/pricing": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://docs.snowflake.com/reference": {
+    "bytes": 874,
+    "fetched_at": "2026-08-17T12:50:57Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "0245dcbef6014a43",
+    "status": 200
+  }
+}

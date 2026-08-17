@@ -1,0 +1,37 @@
+{
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "graphql",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "none"
+  ],
+  "blocker": "",
+  "category": "Developer, Infra and Data platforms",
+  "evidence": {
+    "access_quote": "",
+    "access_url": "",
+    "api_style_quote": "",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "",
+    "auth_methods_url": "",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "official",
+  "name": "Netlify",
+  "notes": "Netlify is widely used for static site hosting and serverless functions.",
+  "one_liner": "Netlify is a platform for deploying and managing modern web applications with features like continuous deployment and serverless functions.",
+  "slug": "netlify",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

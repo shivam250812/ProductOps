@@ -1,0 +1,35 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "blocker": "",
+  "category": "Support and Helpdesk",
+  "evidence": {
+    "access_quote": "Start with a 30-day free trial. No credit card required. Upgrade, downgrade, or cancel anytime.",
+    "access_url": "https://liveagent.com/pricing",
+    "api_style_quote": "",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "LiveAgent pricing starts at $15 per agent/month (billed annually) with multiple tiers available including Small, Medium, Large, and Enterprise plans — each adding more advanced features like call center, social channel integration, SLA, and dedicated support.",
+    "auth_methods_url": "https://liveagent.com/pricing",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "unknown",
+  "name": "LiveAgent",
+  "notes": "",
+  "one_liner": "LiveAgent is an all-in-one customer service platform that combines live chat, AI chatbot, ticketing, and call center functionalities.",
+  "slug": "liveagent",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

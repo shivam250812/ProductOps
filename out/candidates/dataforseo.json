@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.dataforseo.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://docs.dataforseo.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.dataforseo.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.dataforseo.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.dataforseo.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.dataforseo.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.dataforseo.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://docs.dataforseo.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://docs.dataforseo.com"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://docs.dataforseo.com/docs"
+    }
+  ],
+  "name": "DataForSEO",
+  "search_backend": "tavily",
+  "slug": "dataforseo"
+}

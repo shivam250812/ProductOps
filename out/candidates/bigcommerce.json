@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer.bigcommerce.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer.bigcommerce.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developer.bigcommerce.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.bigcommerce.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.bigcommerce.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.bigcommerce.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.bigcommerce.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developer.bigcommerce.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://developer.bigcommerce.com"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://developer.bigcommerce.com/developer"
+    }
+  ],
+  "name": "BigCommerce",
+  "search_backend": "tavily",
+  "slug": "bigcommerce"
+}

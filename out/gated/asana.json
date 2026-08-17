@@ -1,0 +1,85 @@
+{
+  "_ndocs": 5,
+  "access": "unknown",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "none"
+  ],
+  "blocker": "",
+  "category": "Productivity and Project Management",
+  "evidence": {
+    "access_quote": "If your app needs more access to data than you have in Asana, then you should consider using a Service Account.",
+    "access_url": "https://developers.asana.com/docs/authentication",
+    "api_style_quote": "The Asana API is a RESTful interface with predictable resource-oriented URLs, accepts JSON or form-encoded requests, returns JSON, and uses standard HTTP features.",
+    "api_style_url": "https://developers.asana.com/reference",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Asana’s API has several options for authenticating.",
+    "auth_methods_url": "https://developers.asana.com/docs/authentication",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "gate": {
+    "access": {
+      "quote": "If your app needs more access to data than you have in Asana, then you should consider using a Service Account.",
+      "reason": "14/14 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://developers.asana.com/docs/authentication",
+      "verdict": "PARTIAL"
+    },
+    "api_style": {
+      "quote": "The Asana API is a RESTful interface with predictable resource-oriented URLs, accepts JSON or form-encoded requests, returns JSON, and uses standard HTTP features.",
+      "reason": "15/17 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://developers.asana.com/reference",
+      "verdict": "PARTIAL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Asana’s API has several options for authenticating.",
+      "reason": "",
+      "url": "https://developers.asana.com/docs/authentication",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "",
+      "reason": "value asserted with no evidence",
+      "url": "",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 1,
+    "PARTIAL": 2,
+    "PASS": 3
+  },
+  "mcp": "none",
+  "name": "Asana",
+  "needs_human": [
+    "access",
+    "api_style",
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "Asana provides a RESTful API for productivity and project management integrations.",
+  "slug": "asana",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

@@ -1,0 +1,78 @@
+{
+  "https://hubspot.com": {
+    "bytes": 3930,
+    "fetched_at": "2026-08-17T12:49:21Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "e7ff61d3c55006bd",
+    "status": 200
+  },
+  "https://hubspot.com/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://hubspot.com/api-reference": {
+    "bytes": 2128,
+    "fetched_at": "2026-08-17T12:49:10Z",
+    "fetcher": "firecrawl",
+    "key": "f9345f180328eb68",
+    "status": 200
+  },
+  "https://hubspot.com/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://hubspot.com/developers": {
+    "bytes": 2137,
+    "fetched_at": "2026-08-17T12:49:24Z",
+    "fetcher": "firecrawl",
+    "key": "4650323e7eb07ca3",
+    "status": 200
+  },
+  "https://hubspot.com/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://hubspot.com/docs/api": {
+    "bytes": 2094,
+    "fetched_at": "2026-08-17T12:49:14Z",
+    "fetcher": "firecrawl",
+    "key": "2979c7785c93d1fc",
+    "status": 200
+  },
+  "https://hubspot.com/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://hubspot.com/pricing": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://hubspot.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

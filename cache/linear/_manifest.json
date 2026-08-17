@@ -1,0 +1,72 @@
+{
+  "https://developers.linear.app": {
+    "bytes": 437,
+    "fetched_at": "2026-08-17T12:51:03Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "15f143da42cca106",
+    "status": 200
+  },
+  "https://developers.linear.app/api": {
+    "bytes": 437,
+    "fetched_at": "2026-08-17T12:51:03Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "736d3270d4779826",
+    "status": 200
+  },
+  "https://developers.linear.app/api-reference": {
+    "bytes": 437,
+    "fetched_at": "2026-08-17T12:51:02Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "a6bae09d282137f4",
+    "status": 200
+  },
+  "https://developers.linear.app/developer": {
+    "bytes": 437,
+    "fetched_at": "2026-08-17T12:51:05Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "2e67b53845091f9b",
+    "status": 200
+  },
+  "https://developers.linear.app/developers": {
+    "bytes": 437,
+    "fetched_at": "2026-08-17T12:51:03Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "018959bb4fb1c856",
+    "status": 200
+  },
+  "https://developers.linear.app/docs": {
+    "bytes": 437,
+    "fetched_at": "2026-08-17T12:51:03Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "004afdc20b310ad4",
+    "status": 200
+  },
+  "https://developers.linear.app/docs/api": {
+    "bytes": 437,
+    "fetched_at": "2026-08-17T12:51:02Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "a3ae5a210d0e7b4a",
+    "status": 200
+  },
+  "https://developers.linear.app/docs/authentication": {
+    "bytes": 437,
+    "fetched_at": "2026-08-17T12:51:02Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "c19e993c58d596b6",
+    "status": 200
+  },
+  "https://developers.linear.app/pricing": {
+    "bytes": 437,
+    "fetched_at": "2026-08-17T12:51:03Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "ede41c454415cc8b",
+    "status": 200
+  },
+  "https://developers.linear.app/reference": {
+    "bytes": 437,
+    "fetched_at": "2026-08-17T12:51:03Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "49efde5053b3a268",
+    "status": 200
+  }
+}

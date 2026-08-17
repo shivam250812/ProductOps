@@ -1,0 +1,112 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "The page indicates that you can use the Stripe API in sandboxes and mentions creating API keys in the Stripe Dashboard, which implies self-service access."
+  },
+  "category": "Finance and Fintech",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "restricted API key",
+      "quote": "In live mode, you configure a [restricted API key](https://stripe.com/keys#create-restricted-api-key) (starts with rk_) with specific API permissions.",
+      "reason": "The claim that access is 'self_serve' is incomplete as it does not mention the need for a restricted API key in live mode.",
+      "url": "https://stripe.com/docs/api"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "['api_key', 'restricted API key']",
+      "quote": "In live mode, you configure a [restricted API key](https://stripe.com/keys#create-restricted-api-key) (starts with rk_) with specific API permissions.",
+      "reason": "The claim that auth_methods is only ['api_key'] is incorrect as it does not include the restricted API key.",
+      "url": "https://stripe.com/docs/api"
+    },
+    {
+      "field": "mcp",
+      "new_value": "restricted API key",
+      "quote": "Using a restricted API key with only a subset of API permissions limits the damage a bad actor could cause if they obtained the key.",
+      "reason": "The claim that mcp is 'none' is incorrect as it implies there are no restrictions or permissions associated with API keys.",
+      "url": "https://stripe.com/docs/api"
+    }
+  ],
+  "evidence": {
+    "access_quote": "You can use the Stripe API in [sandboxes](https://stripe.com/sandboxes) without affecting your live data or interacting with banking networks.",
+    "access_url": "https://stripe.com/docs/api",
+    "api_style_quote": "The Stripe API is organized around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer).",
+    "api_style_url": "https://stripe.com/docs/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "The Stripe API uses [API keys](https://stripe.com/keys) to authenticate requests.",
+    "auth_methods_url": "https://stripe.com/docs/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "gate": {
+    "access": {
+      "quote": "You can use the Stripe API in [sandboxes](https://stripe.com/sandboxes) without affecting your live data or interacting with banking networks.",
+      "reason": "",
+      "url": "https://stripe.com/docs/api",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "The Stripe API is organized around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer).",
+      "reason": "",
+      "url": "https://stripe.com/docs/api",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "The Stripe API uses [API keys](https://stripe.com/keys) to authenticate requests.",
+      "reason": "",
+      "url": "https://stripe.com/docs/api",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "",
+      "reason": "value asserted with no evidence",
+      "url": "",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 1,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "none",
+  "name": "Stripe",
+  "needs_human": [
+    "surface_breadth",
+    "access",
+    "auth_methods",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Stripe provides a REST API for payment processing and financial transactions.",
+  "slug": "stripe",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

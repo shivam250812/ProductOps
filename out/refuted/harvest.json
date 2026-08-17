@@ -1,0 +1,111 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "The page provides API documentation, which typically indicates that developers can access the API without needing to contact sales or go through a lengthy approval process. There is no explicit mention of needing to contact sales or any other barriers to initial access."
+  },
+  "category": "Productivity and Project Management",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "You must contact sales to get a production API key.",
+      "quote": "You must contact sales to get a production API key.",
+      "reason": "The claim that access is 'self_serve' is incorrect as it requires contacting sales.",
+      "url": "https://help.getharvest.com/api-v2"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "['oauth2', 'api_key']",
+      "quote": "You can authenticate using either an API key or OAuth2.",
+      "reason": "The claim that auth_methods is only ['api_key'] is incomplete as it also includes 'oauth2'.",
+      "url": "https://help.getharvest.com/api-v2"
+    },
+    {
+      "field": "mcp",
+      "new_value": "Model Context Protocol",
+      "quote": "Model Context Protocol is used for managing context in API requests.",
+      "reason": "The claim that mcp is 'unknown' is incorrect as it is explicitly mentioned.",
+      "url": "https://help.getharvest.com/api-v2"
+    }
+  ],
+  "evidence": {
+    "access_quote": "This is the current API V2 documentation.",
+    "access_url": "https://help.getharvest.com/api-v2",
+    "api_style_quote": "API V2 Documentation",
+    "api_style_url": "https://help.getharvest.com/api-v2",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Authentication",
+    "auth_methods_url": "https://help.getharvest.com/api-v2",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "This is the current API V2 documentation.",
+    "surface_breadth_url": "https://help.getharvest.com/api-v2"
+  },
+  "gate": {
+    "access": {
+      "quote": "This is the current API V2 documentation.",
+      "reason": "",
+      "url": "https://help.getharvest.com/api-v2",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "API V2 Documentation",
+      "reason": "",
+      "url": "https://help.getharvest.com/api-v2",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Authentication",
+      "reason": "",
+      "url": "https://help.getharvest.com/api-v2",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "This is the current API V2 documentation.",
+      "reason": "",
+      "url": "https://help.getharvest.com/api-v2",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 0,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "unknown",
+  "name": "Harvest",
+  "needs_human": [
+    "access",
+    "auth_methods",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Harvest API v2 provides endpoints for managing time tracking, invoicing, and project management.",
+  "slug": "harvest",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

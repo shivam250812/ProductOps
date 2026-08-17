@@ -1,0 +1,84 @@
+{
+  "_ndocs": 5,
+  "access": "unknown",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "AI, Research and Media-native",
+  "evidence": {
+    "access_quote": "Don’t have an API key yet? Get one from your dashboard.",
+    "access_url": "https://transcriptapi.com/docs/api",
+    "api_style_quote": "The YouTube Transcript API provides a simple and reliable way to extract transcripts from YouTube videos programmatically.",
+    "api_style_url": "https://transcriptapi.com/docs/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "The API uses Bearer token authentication. Include your API key in the Authorization header of every request:",
+    "auth_methods_url": "https://transcriptapi.com/docs/authentication",
+    "mcp_quote": "Use TranscriptAPI with Model Context Protocol for seamless integration with AI tools.",
+    "mcp_url": "https://transcriptapi.com/docs/mcp",
+    "surface_breadth_quote": "Transcripts, search, channels, playlists — all in one place. Every feature works via API, MCP, and agent skills.",
+    "surface_breadth_url": "https://transcriptapi.com/docs/api"
+  },
+  "gate": {
+    "access": {
+      "quote": "Don’t have an API key yet? Get one from your dashboard.",
+      "reason": "5/6 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://transcriptapi.com/docs/api",
+      "verdict": "PARTIAL"
+    },
+    "api_style": {
+      "quote": "The YouTube Transcript API provides a simple and reliable way to extract transcripts from YouTube videos programmatically.",
+      "reason": "",
+      "url": "https://transcriptapi.com/docs/api",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "The API uses Bearer token authentication. Include your API key in the Authorization header of every request:",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://transcriptapi.com/docs/authentication",
+      "verdict": "FAIL"
+    },
+    "mcp": {
+      "quote": "Use TranscriptAPI with Model Context Protocol for seamless integration with AI tools.",
+      "reason": "cited URL was never fetched with a 2xx: https://transcriptapi.com/docs/mcp",
+      "url": "https://transcriptapi.com/docs/mcp",
+      "verdict": "FAIL"
+    },
+    "surface_breadth": {
+      "quote": "Transcripts, search, channels, playlists — all in one place. Every feature works via API, MCP, and agent skills.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://transcriptapi.com/docs/api",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 3,
+    "PARTIAL": 1,
+    "PASS": 2
+  },
+  "mcp": "unknown",
+  "name": "YouTube Transcript",
+  "needs_human": [
+    "auth_methods",
+    "access",
+    "surface_breadth",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "The YouTube Transcript API provides a reliable way to extract transcripts from YouTube videos programmatically.",
+  "slug": "youtube-transcript",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

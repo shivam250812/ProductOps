@@ -1,0 +1,35 @@
+{
+  "_ndocs": 4,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Support and Helpdesk",
+  "evidence": {
+    "access_quote": "Zendesk offers a free trial so you can explore the product before committing to a paid plan.",
+    "access_url": "https://zendesk.com/pricing",
+    "api_style_quote": "Zendesk's APIs are organized around REST principles. Our APIs have resource-oriented URLs, accepts form-encoded request bodies and return JSON-encoded responses.",
+    "api_style_url": "https://zendesk.com/developers",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Most of our APIs are organized by product capabilities. You'll find APIs for ticketing, help center, live chat, voice, sales CRM as well as some features that span capabilities, such as omnichannel routing and custom data.",
+    "auth_methods_url": "https://zendesk.com/api",
+    "mcp_quote": "Zendesk is built with enterprise-grade security and privacy to help protect customer data.",
+    "mcp_url": "https://zendesk.com",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "official",
+  "name": "Zendesk",
+  "notes": "",
+  "one_liner": "Zendesk is an AI-powered service platform that enhances customer support through automation and integration.",
+  "slug": "zendesk",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

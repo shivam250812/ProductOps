@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://plaid.com/docs/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://plaid.com/docs/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://plaid.com/docs/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://plaid.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://plaid.com/docs/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://plaid.com/docs/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://plaid.com/docs/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://plaid.com/docs/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://plaid.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://plaid.com/docs/docs"
+    }
+  ],
+  "name": "Plaid",
+  "search_backend": "tavily",
+  "slug": "plaid"
+}

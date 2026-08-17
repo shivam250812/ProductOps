@@ -1,0 +1,72 @@
+{
+  "https://developer.brex.com": {
+    "bytes": 2409,
+    "fetched_at": "2026-08-17T12:51:41Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "f71a04536a51f772",
+    "status": 200
+  },
+  "https://developer.brex.com/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developer.brex.com/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developer.brex.com/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developer.brex.com/docs": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developer.brex.com/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developer.brex.com/docs/authentication": {
+    "bytes": 2346,
+    "fetched_at": "2026-08-17T12:51:41Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "76b8ac1820cb9c7f",
+    "status": 200
+  },
+  "https://developer.brex.com/pricing": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developer.brex.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "https://shopify.dev": {
+    "bytes": 2779,
+    "fetched_at": "2026-08-17T12:50:18Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "894a314a3fa3d913",
+    "status": 200
+  },
+  "https://shopify.dev/api": {
+    "bytes": 1636,
+    "fetched_at": "2026-08-17T12:50:17Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "2c68a7a07d5b98b1",
+    "status": 200
+  },
+  "https://shopify.dev/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://shopify.dev/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://shopify.dev/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://shopify.dev/docs": {
+    "bytes": 2779,
+    "fetched_at": "2026-08-17T12:50:17Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "6a980e3ea3d7e546",
+    "status": 200
+  },
+  "https://shopify.dev/docs/api": {
+    "bytes": 1636,
+    "fetched_at": "2026-08-17T12:50:16Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "572c8421be7d8b75",
+    "status": 200
+  },
+  "https://shopify.dev/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://shopify.dev/pricing": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://shopify.dev/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

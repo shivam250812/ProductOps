@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://gorgias.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://gorgias.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://gorgias.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://gorgias.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://gorgias.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://gorgias.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://gorgias.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://gorgias.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://gorgias.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://gorgias.com"
+    }
+  ],
+  "name": "Gorgias",
+  "search_backend": "tavily",
+  "slug": "gorgias"
+}

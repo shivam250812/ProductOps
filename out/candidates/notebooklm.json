@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://cloud.google.com/gemini/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://cloud.google.com/gemini/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://cloud.google.com/gemini/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://cloud.google.com/gemini/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://cloud.google.com/gemini/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://cloud.google.com/gemini/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://cloud.google.com/gemini/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://cloud.google.com/gemini/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://cloud.google.com/gemini/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://cloud.google.com/gemini"
+    }
+  ],
+  "name": "NotebookLM",
+  "search_backend": "tavily",
+  "slug": "notebooklm"
+}

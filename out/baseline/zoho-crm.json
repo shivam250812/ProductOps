@@ -1,0 +1,37 @@
+{
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "sdk_only",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key",
+    "none"
+  ],
+  "blocker": "",
+  "category": "CRM and Sales",
+  "evidence": {
+    "access_quote": "",
+    "access_url": "",
+    "api_style_quote": "",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "",
+    "auth_methods_url": "",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "mcp": "official",
+  "name": "Zoho CRM",
+  "notes": "Zoho CRM is widely used and has a comprehensive API for various functionalities.",
+  "one_liner": "Zoho CRM is a cloud-based customer relationship management software designed to help businesses manage their sales, marketing, and support in a single platform.",
+  "slug": "zoho-crm",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developers.asana.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developers.asana.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developers.asana.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.asana.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.asana.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.asana.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.asana.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developers.asana.com"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developers.asana.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developers.asana.com/developer"
+    }
+  ],
+  "name": "Asana",
+  "search_backend": "tavily",
+  "slug": "asana"
+}

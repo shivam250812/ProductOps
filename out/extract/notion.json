@@ -1,0 +1,36 @@
+{
+  "_ndocs": 2,
+  "access": "trial_only",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "app_review",
+  "auth_methods": [
+    "api_key",
+    "oauth2",
+    "none"
+  ],
+  "blocker": "",
+  "category": "Productivity and Project Management",
+  "evidence": {
+    "access_quote": "If you’re not an admin in any of your workspaces, create a personal workspace for free or use a PAT where workspace policy allows it.",
+    "access_url": "https://developers.notion.com",
+    "api_style_quote": "The Notion API follows RESTful conventions when possible, with most operations performed via GET, POST, PATCH, and DELETE requests on page and database resources.",
+    "api_style_url": "https://developers.notion.com/reference",
+    "auth_extra_gate_quote": "Public connections must undergo a Notion security review before being listed on the Marketplace.",
+    "auth_extra_gate_url": "https://developers.notion.com",
+    "auth_methods_quote": "Notion supports three authentication models: Internal connections are scoped to a single workspace and use a static API token. Public connections use OAuth 2.0 for authentication. Personal access tokens (PATs) are user-scoped tokens for scripts, CLI workflows, Workers, and tools that should act as one Notion user.",
+    "auth_methods_url": "https://developers.notion.com",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Notion connections let you connect your workspace to external tools and automate workflows through code.",
+    "surface_breadth_url": "https://developers.notion.com"
+  },
+  "mcp": "none",
+  "name": "Notion",
+  "notes": "",
+  "one_liner": "Notion API allows integration with external tools using RESTful connections for automation and data management.",
+  "slug": "notion",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

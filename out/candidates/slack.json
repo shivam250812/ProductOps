@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://slack.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://slack.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://slack.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://slack.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://slack.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://slack.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://slack.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://slack.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://slack.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://slack.com"
+    }
+  ],
+  "name": "Slack",
+  "search_backend": "tavily",
+  "slug": "slack"
+}

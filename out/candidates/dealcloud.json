@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://api.docs.dealcloud.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://api.docs.dealcloud.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://api.docs.dealcloud.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://api.docs.dealcloud.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://api.docs.dealcloud.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://api.docs.dealcloud.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://api.docs.dealcloud.com"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://api.docs.dealcloud.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://api.docs.dealcloud.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://api.docs.dealcloud.com/api"
+    }
+  ],
+  "name": "DealCloud",
+  "search_backend": "tavily",
+  "slug": "dealcloud"
+}

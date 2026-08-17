@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://brightdata.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://brightdata.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://brightdata.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://brightdata.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://brightdata.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://brightdata.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://brightdata.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://brightdata.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://brightdata.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://brightdata.com"
+    }
+  ],
+  "name": "Bright Data",
+  "search_backend": "tavily",
+  "slug": "bright-data"
+}

@@ -1,0 +1,34 @@
+{
+  "_ndocs": 2,
+  "access": "trial_only",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "none"
+  ],
+  "blocker": "Access requires a representative to discuss pricing and options.",
+  "category": "Finance and Fintech",
+  "evidence": {
+    "access_quote": "Interested in joining today? Fill out a form and we’ll see if a free trial might be right for you.",
+    "access_url": "https://pitchbook.com/pricing",
+    "api_style_quote": "",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "",
+    "auth_methods_url": "",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Get unmatched breadth and depth Execute your core workflows with meticulously gathered, expert-refined data exclusively available through PitchBook.",
+    "surface_breadth_url": "https://pitchbook.com/pricing"
+  },
+  "mcp": "unknown",
+  "name": "PitchBook",
+  "notes": "",
+  "one_liner": "PitchBook provides extensive financial data and insights for investment professionals.",
+  "slug": "pitchbook",
+  "surface_breadth": "broad",
+  "verdict": "buildable_with_caveat"
+}

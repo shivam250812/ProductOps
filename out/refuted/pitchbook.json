@@ -1,0 +1,114 @@
+{
+  "_ndocs": 2,
+  "access": "unknown",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "none"
+  ],
+  "blocker": "Access requires a representative to discuss pricing and options.",
+  "category": "Finance and Fintech",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "anyone can find value",
+      "quote": "While PitchBook is geared toward investment professionals, anyone can find value in our platform’s extensive capital market data, research, and insights.",
+      "reason": "The researcher claimed access is 'unknown', but the text clearly states that anyone can find value in the platform.",
+      "url": "https://pitchbook.com/pricing"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "varies depending on how many seats you need and your firm type",
+      "quote": "Pricing options vary depending on how many seats you need and your firm type.",
+      "reason": "The researcher claimed auth_methods is 'none', but the text indicates that there are pricing options based on firm type and seats.",
+      "url": "https://pitchbook.com/pricing"
+    },
+    {
+      "field": "mcp",
+      "new_value": "Direct Data or CRM Integration",
+      "quote": "Another primary consideration is whether you’re interested in additional premium offerings, such as Direct Data or CRM Integration.",
+      "reason": "The researcher claimed mcp is 'unknown', but the text mentions specific premium offerings related to data integration.",
+      "url": "https://pitchbook.com/pricing"
+    },
+    {
+      "field": "surface_breadth",
+      "new_value": "unmatched breadth and depth",
+      "quote": "Get unmatched breadth and depth Execute your core workflows with meticulously gathered, expert-refined data exclusively available through PitchBook.",
+      "reason": "The researcher claimed surface_breadth is 'broad', but the text emphasizes 'unmatched breadth and depth'.",
+      "url": "https://pitchbook.com/pricing"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Interested in joining today? Fill out a form and we’ll see if a free trial might be right for you.",
+    "access_url": "https://pitchbook.com/pricing",
+    "api_style_quote": "",
+    "api_style_url": "",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "",
+    "auth_methods_url": "",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Get unmatched breadth and depth Execute your core workflows with meticulously gathered, expert-refined data exclusively available through PitchBook.",
+    "surface_breadth_url": "https://pitchbook.com/pricing"
+  },
+  "gate": {
+    "access": {
+      "quote": "Interested in joining today? Fill out a form and we’ll see if a free trial might be right for you.",
+      "reason": "11/11 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://pitchbook.com/pricing",
+      "verdict": "PARTIAL"
+    },
+    "api_style": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "Get unmatched breadth and depth Execute your core workflows with meticulously gathered, expert-refined data exclusively available through PitchBook.",
+      "reason": "",
+      "url": "https://pitchbook.com/pricing",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 2,
+    "FAIL": 0,
+    "PARTIAL": 1,
+    "PASS": 3
+  },
+  "mcp": "unknown",
+  "name": "PitchBook",
+  "needs_human": [
+    "access",
+    "auth_methods",
+    "mcp",
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "PitchBook provides extensive financial data and insights for investment professionals.",
+  "slug": "pitchbook",
+  "surface_breadth": "broad",
+  "verdict": "buildable_with_caveat"
+}

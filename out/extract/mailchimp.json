@@ -1,0 +1,35 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "oauth2"
+  ],
+  "blocker": "",
+  "category": "Marketing, Ads, Email and Social",
+  "evidence": {
+    "access_quote": "Mailchimp’s developer tools provide everything you need to integrate your data with intelligent marketing tools and event-driven transactional email and SMS.",
+    "access_url": "https://mailchimp.com/developer/api",
+    "api_style_quote": "Mailchimp’s developer tools provide everything you need to integrate your data with intelligent marketing tools and event-driven transactional email and SMS.",
+    "api_style_url": "https://mailchimp.com/developer/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Mailchimp’s developer tools provide everything you need to integrate your data with intelligent marketing tools and event-driven transactional email and SMS.",
+    "auth_methods_url": "https://mailchimp.com/developer/api",
+    "mcp_quote": "Mailchimp’s developer tools provide everything you need to integrate your data with intelligent marketing tools and event-driven transactional email and SMS.",
+    "mcp_url": "https://mailchimp.com/developer/api",
+    "surface_breadth_quote": "Mailchimp’s developer tools provide everything you need to integrate your data with intelligent marketing tools and event-driven transactional email and SMS.",
+    "surface_breadth_url": "https://mailchimp.com/developer/api"
+  },
+  "mcp": "official",
+  "name": "Mailchimp",
+  "notes": "",
+  "one_liner": "Mailchimp provides APIs for marketing campaigns, transactional emails, and modular commerce solutions.",
+  "slug": "mailchimp",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

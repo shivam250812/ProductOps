@@ -1,0 +1,111 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "The text does not indicate any requirement for human approval or a sales call for initial access to the API. It provides information on how to get started with the API, which implies self-service access."
+  },
+  "category": "Data, SEO and Scraping",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "contact support for rate limits",
+      "quote": "If your system requires rate limits to be increased, please contact our support team.",
+      "reason": "The claim that access is 'self_serve' is incomplete as it requires contacting support for rate limit increases.",
+      "url": "https://docs.dataforseo.com"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "['api_key', 'oauth2']",
+      "quote": "You can create your REST class or use the following ready-made classes: PHP, Python, C# and Postman examples",
+      "reason": "The claim that auth_methods is only ['api_key'] is incomplete as it does not mention the possibility of using OAuth2.",
+      "url": "https://docs.dataforseo.com"
+    },
+    {
+      "field": "mcp",
+      "new_value": "defined",
+      "quote": "the results in JSON format are stored for 30 days.",
+      "reason": "The claim that mcp is 'unknown' is incorrect as the documentation provides specific information about data storage.",
+      "url": "https://docs.dataforseo.com"
+    }
+  ],
+  "evidence": {
+    "access_quote": "With DataForSEO you can get all the data you need while saving your time and budget.",
+    "access_url": "https://docs.dataforseo.com",
+    "api_style_quote": "DataForSEO API is using the [REST](https://en.wikipedia.org/wiki/Representational_state_transfer) technology for interchanging data between your application and our service.",
+    "api_style_url": "https://docs.dataforseo.com",
+    "auth_extra_gate_quote": "Each of DataForSEO APIs has a certain rate limit, which you can find in the HTTP header of every endpoint.",
+    "auth_extra_gate_url": "https://docs.dataforseo.com",
+    "auth_methods_quote": "DataForSEO API is using the [REST](https://en.wikipedia.org/wiki/Representational_state_transfer) technology for interchanging data between your application and our service.",
+    "auth_methods_url": "https://docs.dataforseo.com",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "This is the starting point on your journey towards building powerful SEO software, data analysis pipelines, and robust no-code automations.",
+    "surface_breadth_url": "https://docs.dataforseo.com"
+  },
+  "gate": {
+    "access": {
+      "quote": "With DataForSEO you can get all the data you need while saving your time and budget.",
+      "reason": "",
+      "url": "https://docs.dataforseo.com",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "DataForSEO API is using the [REST](https://en.wikipedia.org/wiki/Representational_state_transfer) technology for interchanging data between your application and our service.",
+      "reason": "",
+      "url": "https://docs.dataforseo.com",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "Each of DataForSEO APIs has a certain rate limit, which you can find in the HTTP header of every endpoint.",
+      "reason": "",
+      "url": "https://docs.dataforseo.com",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "DataForSEO API is using the [REST](https://en.wikipedia.org/wiki/Representational_state_transfer) technology for interchanging data between your application and our service.",
+      "reason": "",
+      "url": "https://docs.dataforseo.com",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "This is the starting point on your journey towards building powerful SEO software, data analysis pipelines, and robust no-code automations.",
+      "reason": "",
+      "url": "https://docs.dataforseo.com",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 0,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "unknown",
+  "name": "DataForSEO",
+  "needs_human": [
+    "access",
+    "auth_methods",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "DataForSEO provides a REST API for SEO data and analysis.",
+  "slug": "dataforseo",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

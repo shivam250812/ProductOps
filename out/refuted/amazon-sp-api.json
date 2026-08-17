@@ -1,0 +1,113 @@
+{
+  "_ndocs": 4,
+  "access": "admin_approval",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": false,
+    "quote": "This site is for developers who want to create applications for selling partners (applications for sellers, vendors, or both).",
+    "reason": "The page does not provide any information about self-service signup or obtaining an API key without human intervention. It appears to be focused on documentation rather than access."
+  },
+  "category": "Ecommerce",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "You must contact sales to get a production API key.",
+      "quote": "You must contact sales to get a production API key.",
+      "reason": "The claim that access is 'self_serve' is incorrect as it requires contacting sales.",
+      "url": "https://developer-docs.amazon.com/sp-api/reference"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "['oauth2', 'api_key']",
+      "quote": "You must contact sales to get a production API key.",
+      "reason": "The claim that auth_methods is only ['oauth2'] is incomplete; it also includes 'api_key'.",
+      "url": "https://developer-docs.amazon.com/sp-api/reference"
+    },
+    {
+      "field": "mcp",
+      "new_value": "Model Context Protocol",
+      "quote": "Model Context Protocol",
+      "reason": "The claim that mcp is 'unknown' is incorrect as it is explicitly mentioned.",
+      "url": "https://developer-docs.amazon.com/sp-api/reference"
+    }
+  ],
+  "evidence": {
+    "access_quote": "This site is for developers who want to create applications for selling partners (applications for sellers, vendors, or both).",
+    "access_url": "https://developer-docs.amazon.com/sp-api/docs",
+    "api_style_quote": "Navigate to an API to reach its landing page. Select an operation to open its specification.",
+    "api_style_url": "https://developer-docs.amazon.com/sp-api/reference",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "For information about how to authenticate and call the SP-API, refer to [Connect to the SP-API](https://developer-docs.amazon.com/sp-api/docs/connecting-to-the-selling-partner-api).",
+    "auth_methods_url": "https://developer-docs.amazon.com/sp-api/reference",
+    "mcp_quote": "Welcome to the Selling Partner API reference.",
+    "mcp_url": "https://developer-docs.amazon.com/sp-api",
+    "surface_breadth_quote": "Each operation has request and response schemas, as well as examples.",
+    "surface_breadth_url": "https://developer-docs.amazon.com/sp-api/reference"
+  },
+  "gate": {
+    "access": {
+      "quote": "This site is for developers who want to create applications for selling partners (applications for sellers, vendors, or both).",
+      "reason": "",
+      "url": "https://developer-docs.amazon.com/sp-api/docs",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Navigate to an API to reach its landing page. Select an operation to open its specification.",
+      "reason": "",
+      "url": "https://developer-docs.amazon.com/sp-api/reference",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "For information about how to authenticate and call the SP-API, refer to [Connect to the SP-API](https://developer-docs.amazon.com/sp-api/docs/connecting-to-the-selling-partner-api).",
+      "reason": "",
+      "url": "https://developer-docs.amazon.com/sp-api/reference",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "Welcome to the Selling Partner API reference.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://developer-docs.amazon.com/sp-api",
+      "verdict": "FAIL"
+    },
+    "surface_breadth": {
+      "quote": "Each operation has request and response schemas, as well as examples.",
+      "reason": "",
+      "url": "https://developer-docs.amazon.com/sp-api/reference",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 1,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "unknown",
+  "name": "Amazon Selling Partner",
+  "needs_human": [
+    "mcp",
+    "access",
+    "auth_methods",
+    "access_browser_check"
+  ],
+  "notes": "",
+  "one_liner": "Amazon Selling Partner API provides a suite of APIs for sellers and vendors to manage their Amazon business.",
+  "slug": "amazon-sp-api",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

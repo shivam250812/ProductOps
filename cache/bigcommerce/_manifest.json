@@ -1,0 +1,76 @@
+{
+  "https://developer.bigcommerce.com": {
+    "bytes": 7260,
+    "fetched_at": "2026-08-17T12:50:23Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "0a9b86ef009e5bde",
+    "status": 200
+  },
+  "https://developer.bigcommerce.com/api": {
+    "bytes": 3651,
+    "fetched_at": "2026-08-17T12:50:21Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "e95cb916c684f8d2",
+    "status": 200
+  },
+  "https://developer.bigcommerce.com/api-reference": {
+    "bytes": 3651,
+    "fetched_at": "2026-08-17T12:50:21Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "ebab24ac62dd4979",
+    "status": 200
+  },
+  "https://developer.bigcommerce.com/developer": {
+    "bytes": 7260,
+    "fetched_at": "2026-08-17T12:50:25Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "9c7103485833f70e",
+    "status": 200
+  },
+  "https://developer.bigcommerce.com/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developer.bigcommerce.com/docs": {
+    "bytes": 7260,
+    "fetched_at": "2026-08-17T12:50:21Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "3f6ae34cd6c7b3f7",
+    "status": 200
+  },
+  "https://developer.bigcommerce.com/docs/api": {
+    "bytes": 3651,
+    "fetched_at": "2026-08-17T12:50:20Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "cf0aa9c61aff8cbf",
+    "status": 200
+  },
+  "https://developer.bigcommerce.com/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developer.bigcommerce.com/pricing": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 500
+  },
+  "https://developer.bigcommerce.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

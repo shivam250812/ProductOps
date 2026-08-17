@@ -1,0 +1,129 @@
+{
+  "_ndocs": 5,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "The page offers a free tier for individuals to explore Attio on their own, indicating self-service access to the API."
+  },
+  "category": "CRM and Sales",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "Talk to sales",
+      "quote": "Talk to sales",
+      "reason": "The researcher claimed access is 'self_serve', but the pricing page indicates that for certain plans, users must 'Talk to sales'.",
+      "url": "https://attio.com/pricing"
+    },
+    {
+      "field": "api_style",
+      "new_value": "REST API, App SDK, MCP",
+      "quote": "Connect your GTM stack with the REST API, App SDK, or Attio MCP.",
+      "reason": "The researcher claimed the API style is only ['rest', 'webhooks_only'], but the documentation mentions the App SDK and MCP as additional styles.",
+      "url": "https://attio.com/developers"
+    },
+    {
+      "field": "auth_extra_gate",
+      "new_value": "OAuth 2.0",
+      "quote": "Authenticate and authorize access with OAuth 2.0.",
+      "reason": "The researcher claimed there is 'none' for auth_extra_gate, but the documentation specifies OAuth 2.0 as a method of authentication.",
+      "url": "https://attio.com/developers"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "['oauth2', 'api_key']",
+      "quote": "Authenticate securely via OAuth with user-scoped permissions.",
+      "reason": "The researcher claimed auth_methods is only ['oauth2'], but the documentation does not specify that OAuth 2.0 is the only method available.",
+      "url": "https://attio.com/developers"
+    },
+    {
+      "field": "mcp",
+      "new_value": "MCP server",
+      "quote": "Use the MCP server with coding agents, automation tools, or to integrate with your product.",
+      "reason": "The researcher claimed mcp is 'official', but the documentation refers to the MCP server, indicating it is a distinct component.",
+      "url": "https://attio.com/developers"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Start today, no credit card required.",
+    "access_url": "https://attio.com/pricing",
+    "api_style_quote": "This allows developers to build apps that read and write information to and from Attio workspaces.",
+    "api_style_url": "https://attio.com/docs",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Authenticate and authorize access with OAuth 2.0.",
+    "auth_methods_url": "https://attio.com/developers",
+    "mcp_quote": "Manage Attio via AI.",
+    "mcp_url": "https://attio.com/docs",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "gate": {
+    "access": {
+      "quote": "Start today, no credit card required.",
+      "reason": "",
+      "url": "https://attio.com/pricing",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "This allows developers to build apps that read and write information to and from Attio workspaces.",
+      "reason": "",
+      "url": "https://attio.com/docs",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Authenticate and authorize access with OAuth 2.0.",
+      "reason": "",
+      "url": "https://attio.com/developers",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "Manage Attio via AI.",
+      "reason": "",
+      "url": "https://attio.com/docs",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "",
+      "reason": "value asserted with no evidence",
+      "url": "",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 1,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "official",
+  "name": "Attio",
+  "needs_human": [
+    "surface_breadth",
+    "access",
+    "api_style",
+    "auth_extra_gate",
+    "auth_methods",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Attio is a CRM platform that offers a REST API and App SDK for developers to build custom integrations and applications.",
+  "slug": "attio",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

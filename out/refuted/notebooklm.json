@@ -1,0 +1,130 @@
+{
+  "_ndocs": 3,
+  "access": "unknown",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "AI, Research and Media-native",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "available",
+      "quote": "Gemini for Google Cloud is a generative AI-powered collaboration product that provides assistance to all types of Google Cloud users.",
+      "reason": "The claim that access is 'unknown' is incorrect; it is explicitly stated that Gemini for Google Cloud provides assistance to all types of users.",
+      "url": "https://cloud.google.com/gemini/docs"
+    },
+    {
+      "field": "api_style",
+      "new_value": "generative AI-powered collaboration",
+      "quote": "Gemini for Google Cloud is a generative AI-powered collaboration product that provides assistance to all types of Google Cloud users.",
+      "reason": "The claim that the API style is 'unknown' is incomplete; it is described as a generative AI-powered collaboration product.",
+      "url": "https://cloud.google.com/gemini/docs"
+    },
+    {
+      "field": "auth_extra_gate",
+      "new_value": "available",
+      "quote": "Start your proof of concept with $300 in free credit",
+      "reason": "The claim that there is 'none' for auth_extra_gate is incorrect; there is a mention of a proof of concept that implies some form of access or authentication.",
+      "url": "https://cloud.google.com/gemini/docs"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "Google AI Studio",
+      "quote": "Google AI Studio is the fast path for developers, students, and researchers who want to try Gemini models and get started building with the Gemini Developer API.",
+      "reason": "The claim that auth_methods are 'unknown' is incorrect; it mentions Google AI Studio as a method to access the Gemini Developer API.",
+      "url": "https://cloud.google.com/gemini"
+    },
+    {
+      "field": "mcp",
+      "new_value": "available",
+      "quote": "Gemini for Google Cloud is a generative AI-powered collaboration product that provides assistance to all types of Google Cloud users.",
+      "reason": "The claim that mcp is 'unknown' is incorrect; it is implied that there is a model context protocol available for collaboration.",
+      "url": "https://cloud.google.com/gemini/docs"
+    },
+    {
+      "field": "surface_breadth",
+      "new_value": "AI-powered collaboration",
+      "quote": "Gemini for Google Cloud is a generative AI-powered collaboration product that provides assistance to all types of Google Cloud users.",
+      "reason": "The claim that surface breadth is 'broad' is incomplete; it specifically mentions AI-powered collaboration.",
+      "url": "https://cloud.google.com/gemini/docs"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Subscriptions to Gemini Code Assist Standard are available with either a yearly or monthly commitment term. All subscriptions are billed monthly.",
+    "access_url": "https://cloud.google.com/gemini/docs",
+    "api_style_quote": "Gemini Code Assist offers AI-powered assistance to help developers build applications with higher velocity and quality.",
+    "api_style_url": "https://cloud.google.com/gemini/docs",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Gemini Code Assist is available in two editions as part of Gemini for Google Cloud: Standard, Enterprise",
+    "auth_methods_url": "https://cloud.google.com/gemini/docs",
+    "mcp_quote": "Gemini Enterprise app empowers teams to discover, create, share, and run AI agents all in one secure platform.",
+    "mcp_url": "https://cloud.google.com/gemini/docs",
+    "surface_breadth_quote": "Gemini for Google Cloud is a generative AI-powered collaboration product that provides assistance to all types of Google Cloud users.",
+    "surface_breadth_url": "https://cloud.google.com/gemini/docs"
+  },
+  "gate": {
+    "access": {
+      "quote": "Subscriptions to Gemini Code Assist Standard are available with either a yearly or monthly commitment term. All subscriptions are billed monthly.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://cloud.google.com/gemini/docs",
+      "verdict": "FAIL"
+    },
+    "api_style": {
+      "quote": "Gemini Code Assist offers AI-powered assistance to help developers build applications with higher velocity and quality.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://cloud.google.com/gemini/docs",
+      "verdict": "FAIL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Gemini Code Assist is available in two editions as part of Gemini for Google Cloud: Standard, Enterprise",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://cloud.google.com/gemini/docs",
+      "verdict": "FAIL"
+    },
+    "mcp": {
+      "quote": "Gemini Enterprise app empowers teams to discover, create, share, and run AI agents all in one secure platform.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://cloud.google.com/gemini/docs",
+      "verdict": "FAIL"
+    },
+    "surface_breadth": {
+      "quote": "Gemini for Google Cloud is a generative AI-powered collaboration product that provides assistance to all types of Google Cloud users.",
+      "reason": "",
+      "url": "https://cloud.google.com/gemini/docs",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 4,
+    "PARTIAL": 0,
+    "PASS": 2
+  },
+  "mcp": "unknown",
+  "name": "NotebookLM",
+  "needs_human": [
+    "auth_methods",
+    "access",
+    "api_style",
+    "mcp",
+    "auth_extra_gate",
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "NotebookLM is part of the Gemini suite, offering AI-powered collaboration tools for developers and businesses.",
+  "slug": "notebooklm",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://higgsfield.ai/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://higgsfield.ai/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://higgsfield.ai/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://higgsfield.ai/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://higgsfield.ai/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://higgsfield.ai/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://higgsfield.ai/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://higgsfield.ai/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://higgsfield.ai/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://higgsfield.ai"
+    }
+  ],
+  "name": "higgsfield",
+  "search_backend": "tavily",
+  "slug": "higgsfield"
+}

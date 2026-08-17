@@ -1,0 +1,79 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Data, SEO and Scraping",
+  "evidence": {
+    "access_quote": "Get structured, reliable, real-time or historical data at petabyte-scale.",
+    "access_url": "https://brightdata.com",
+    "api_style_quote": "Easily access structured, high-quality web data on demand.",
+    "api_style_url": "https://brightdata.com",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "- Instant scraper APIs",
+    "auth_methods_url": "https://brightdata.com",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Discover, access, extract, and interact with any public website.",
+    "surface_breadth_url": "https://brightdata.com"
+  },
+  "gate": {
+    "access": {
+      "quote": "Get structured, reliable, real-time or historical data at petabyte-scale.",
+      "reason": "",
+      "url": "https://brightdata.com",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Easily access structured, high-quality web data on demand.",
+      "reason": "",
+      "url": "https://brightdata.com",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "- Instant scraper APIs",
+      "reason": "",
+      "url": "https://brightdata.com",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "Discover, access, extract, and interact with any public website.",
+      "reason": "",
+      "url": "https://brightdata.com",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 0,
+    "PARTIAL": 0,
+    "PASS": 6
+  },
+  "mcp": "none",
+  "name": "Bright Data",
+  "needs_human": [],
+  "notes": "",
+  "one_liner": "Bright Data provides a comprehensive suite of web data extraction and proxy services.",
+  "slug": "bright-data",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

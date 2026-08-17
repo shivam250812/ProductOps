@@ -1,0 +1,35 @@
+{
+  "_ndocs": 4,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Ecommerce",
+  "evidence": {
+    "access_quote": "This site is for developers who want to create applications for selling partners (applications for sellers, vendors, or both).",
+    "access_url": "https://developer-docs.amazon.com/sp-api/docs",
+    "api_style_quote": "Navigate to an API to reach its landing page. Select an operation to open its specification.",
+    "api_style_url": "https://developer-docs.amazon.com/sp-api/reference",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "For information about how to authenticate and call the SP-API, refer to [Connect to the SP-API](https://developer-docs.amazon.com/sp-api/docs/connecting-to-the-selling-partner-api).",
+    "auth_methods_url": "https://developer-docs.amazon.com/sp-api/reference",
+    "mcp_quote": "Welcome to the Selling Partner API reference.",
+    "mcp_url": "https://developer-docs.amazon.com/sp-api",
+    "surface_breadth_quote": "Each operation has request and response schemas, as well as examples.",
+    "surface_breadth_url": "https://developer-docs.amazon.com/sp-api/reference"
+  },
+  "mcp": "official",
+  "name": "Amazon Selling Partner",
+  "notes": "",
+  "one_liner": "Amazon Selling Partner API provides a suite of APIs for sellers and vendors to manage their Amazon business.",
+  "slug": "amazon-sp-api",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

@@ -1,0 +1,106 @@
+{
+  "_ndocs": 3,
+  "access": "trial_only",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "app_review",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "blocker": "App review is required before accessing the API.",
+  "category": "Marketing, Ads, Email and Social",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "all",
+      "quote": "Once you've connected your app to Pinterest, you'll get access to all of our most popular API features.",
+      "reason": "The claim that access is 'trial_only' is incorrect as the text states that once connected, you get access to all popular API features.",
+      "url": "https://developers.pinterest.com/docs/authentication"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "['oauth2', 'api_key']",
+      "quote": "You must contact sales to get a production API key.",
+      "reason": "The claim that auth_methods is only ['oauth2'] is incomplete as it does not mention the availability of 'api_key'.",
+      "url": "https://developers.pinterest.com/docs/authentication"
+    },
+    {
+      "field": "mcp",
+      "new_value": "none",
+      "quote": "For breaking changes we'll send an email notification to the contacts provided under your app's details.",
+      "reason": "The claim that mcp is 'unknown' is misleading as it implies a lack of information, while the text indicates a structured notification process.",
+      "url": "https://developers.pinterest.com/docs/authentication"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Create a developer account, tell us about your app, then submit it for review.",
+    "access_url": "https://developers.pinterest.com/docs/authentication",
+    "api_style_quote": "One API to seamlessly integrate with Pinterest",
+    "api_style_url": "https://developers.pinterest.com",
+    "auth_extra_gate_quote": "Create a developer account, tell us about your app, then submit it for review.",
+    "auth_extra_gate_url": "https://developers.pinterest.com/docs/authentication",
+    "auth_methods_quote": "Connect your app to the Pinterest API today. Create a developer account, tell us about your app, then submit it for review.",
+    "auth_methods_url": "https://developers.pinterest.com/docs/authentication",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Securely plan content, manage ads, upload product feeds, and more.",
+    "surface_breadth_url": "https://developers.pinterest.com"
+  },
+  "gate": {
+    "access": {
+      "quote": "Create a developer account, tell us about your app, then submit it for review.",
+      "reason": "",
+      "url": "https://developers.pinterest.com/docs/authentication",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "One API to seamlessly integrate with Pinterest",
+      "reason": "",
+      "url": "https://developers.pinterest.com",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "Create a developer account, tell us about your app, then submit it for review.",
+      "reason": "",
+      "url": "https://developers.pinterest.com/docs/authentication",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Connect your app to the Pinterest API today. Create a developer account, tell us about your app, then submit it for review.",
+      "reason": "",
+      "url": "https://developers.pinterest.com/docs/authentication",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "Securely plan content, manage ads, upload product feeds, and more.",
+      "reason": "",
+      "url": "https://developers.pinterest.com",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 0,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "unknown",
+  "name": "Pinterest",
+  "needs_human": [
+    "access",
+    "auth_methods",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Pinterest API allows developers to build experiences and apps for creators, advertisers, and merchants.",
+  "slug": "pinterest",
+  "surface_breadth": "broad",
+  "verdict": "buildable_with_caveat"
+}

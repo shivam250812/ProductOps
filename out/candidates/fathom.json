@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://fathom.video/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://fathom.video/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://fathom.video/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://fathom.video/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://fathom.video/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://fathom.video/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://fathom.video/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://fathom.video/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://fathom.video/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://fathom.video"
+    }
+  ],
+  "name": "Fathom",
+  "search_backend": "tavily",
+  "slug": "fathom"
+}

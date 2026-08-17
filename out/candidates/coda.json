@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://coda.io/developers/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://coda.io/developers/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://coda.io/developers/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://coda.io/developers/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://coda.io/developers/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://coda.io/developers/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://coda.io/developers/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://coda.io/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://coda.io/developers/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://coda.io/developers/developer"
+    }
+  ],
+  "name": "Coda",
+  "search_backend": "tavily",
+  "slug": "coda"
+}

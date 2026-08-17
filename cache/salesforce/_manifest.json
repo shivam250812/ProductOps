@@ -1,0 +1,78 @@
+{
+  "https://salesforce.com": {
+    "bytes": 265,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://salesforce.com/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://salesforce.com/api-reference": {
+    "bytes": 2877,
+    "fetched_at": "2026-08-17T12:49:17Z",
+    "fetcher": "firecrawl",
+    "key": "98dc6419c03c200e",
+    "status": 200
+  },
+  "https://salesforce.com/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 403
+  },
+  "https://salesforce.com/developers": {
+    "bytes": 2874,
+    "fetched_at": "2026-08-17T12:49:19Z",
+    "fetcher": "firecrawl",
+    "key": "50977f963b8e1c68",
+    "status": 200
+  },
+  "https://salesforce.com/docs": {
+    "bytes": 46,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx+trafilatura",
+    "key": "",
+    "status": 200
+  },
+  "https://salesforce.com/docs/api": {
+    "bytes": 2872,
+    "fetched_at": "2026-08-17T12:49:10Z",
+    "fetcher": "firecrawl",
+    "key": "b27007898722b52d",
+    "status": 200
+  },
+  "https://salesforce.com/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://salesforce.com/pricing": {
+    "bytes": 5448,
+    "fetched_at": "2026-08-17T12:49:21Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "b7523d068812c07c",
+    "status": 200
+  },
+  "https://salesforce.com/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

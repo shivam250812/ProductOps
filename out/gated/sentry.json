@@ -1,0 +1,79 @@
+{
+  "_ndocs": 1,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Developer, Infra and Data platforms",
+  "evidence": {
+    "access_quote": "The Sentry web API is used to access the Sentry platform programmatically.",
+    "access_url": "https://docs.sentry.io/api",
+    "api_style_quote": "The current version of the Sentry's web API is considered v0.",
+    "api_style_url": "https://docs.sentry.io/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "You can use the APIs to manage account-level resources, like organizations and teams, as well as manage and export data.",
+    "auth_methods_url": "https://docs.sentry.io/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "You can use the APIs to manage account-level resources, like organizations and teams, as well as manage and export data.",
+    "surface_breadth_url": "https://docs.sentry.io/api"
+  },
+  "gate": {
+    "access": {
+      "quote": "The Sentry web API is used to access the Sentry platform programmatically.",
+      "reason": "",
+      "url": "https://docs.sentry.io/api",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "The current version of the Sentry's web API is considered v0.",
+      "reason": "",
+      "url": "https://docs.sentry.io/api",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "You can use the APIs to manage account-level resources, like organizations and teams, as well as manage and export data.",
+      "reason": "",
+      "url": "https://docs.sentry.io/api",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "You can use the APIs to manage account-level resources, like organizations and teams, as well as manage and export data.",
+      "reason": "",
+      "url": "https://docs.sentry.io/api",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 0,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "unknown",
+  "name": "Sentry",
+  "needs_human": [],
+  "notes": "",
+  "one_liner": "Sentry provides a web API for programmatic access to its platform, managing resources and exporting data.",
+  "slug": "sentry",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

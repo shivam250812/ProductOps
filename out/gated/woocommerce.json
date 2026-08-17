@@ -1,0 +1,81 @@
+{
+  "_ndocs": 5,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Ecommerce",
+  "evidence": {
+    "access_quote": "Most integrations require you to generate API keys in WooCommerce and enter them in the external service to establish the connection.",
+    "access_url": "https://woocommerce.com/document/woocommerce-rest-api",
+    "api_style_quote": "The WooCommerce REST API connects your store to external systems and services.",
+    "api_style_url": "https://woocommerce.com/document/woocommerce-rest-api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "The WooCommerce REST API uses a key system to control access. Each set of keys is linked to a WordPress user on your site.",
+    "auth_methods_url": "https://woocommerce.com/document/woocommerce-rest-api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "gate": {
+    "access": {
+      "quote": "Most integrations require you to generate API keys in WooCommerce and enter them in the external service to establish the connection.",
+      "reason": "",
+      "url": "https://woocommerce.com/document/woocommerce-rest-api",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "The WooCommerce REST API connects your store to external systems and services.",
+      "reason": "",
+      "url": "https://woocommerce.com/document/woocommerce-rest-api",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "The WooCommerce REST API uses a key system to control access. Each set of keys is linked to a WordPress user on your site.",
+      "reason": "",
+      "url": "https://woocommerce.com/document/woocommerce-rest-api",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "",
+      "reason": "value asserted with no evidence",
+      "url": "",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 1,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "none",
+  "name": "WooCommerce",
+  "needs_human": [
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "WooCommerce provides a REST API for integrating eCommerce functionalities with external systems.",
+  "slug": "woocommerce",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

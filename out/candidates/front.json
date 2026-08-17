@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://front.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://front.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://front.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://front.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://front.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://front.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://front.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://front.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://front.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://front.com"
+    }
+  ],
+  "name": "Front",
+  "search_backend": "tavily",
+  "slug": "front"
+}

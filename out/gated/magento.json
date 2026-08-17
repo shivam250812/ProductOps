@@ -1,0 +1,83 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "graphql"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2",
+    "api_key"
+  ],
+  "blocker": "",
+  "category": "Ecommerce",
+  "evidence": {
+    "access_quote": "Start building event-driven integrations and high-performance storefronts for Adobe Commerce using modern development tools.",
+    "access_url": "https://developer.adobe.com/commerce/docs",
+    "api_style_quote": "Use our GraphQL APIs to send data to and from the storefront. Our REST APIs integrate with third-party software.",
+    "api_style_url": "https://developer.adobe.com/commerce/docs",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Use our GraphQL APIs to send data to and from the storefront. Our REST APIs integrate with third-party software.",
+    "auth_methods_url": "https://developer.adobe.com/commerce/docs",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "gate": {
+    "access": {
+      "quote": "Start building event-driven integrations and high-performance storefronts for Adobe Commerce using modern development tools.",
+      "reason": "",
+      "url": "https://developer.adobe.com/commerce/docs",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Use our GraphQL APIs to send data to and from the storefront. Our REST APIs integrate with third-party software.",
+      "reason": "",
+      "url": "https://developer.adobe.com/commerce/docs",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Use our GraphQL APIs to send data to and from the storefront. Our REST APIs integrate with third-party software.",
+      "reason": "",
+      "url": "https://developer.adobe.com/commerce/docs",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "",
+      "reason": "value asserted with no evidence",
+      "url": "",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 1,
+    "PARTIAL": 0,
+    "PASS": 4
+  },
+  "mcp": "unknown",
+  "name": "Magento (Adobe Commerce)",
+  "needs_human": [
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "Adobe Commerce (formerly Magento) provides a robust API for building and customizing eCommerce solutions.",
+  "slug": "magento",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

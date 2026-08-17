@@ -1,0 +1,112 @@
+{
+  "_ndocs": 3,
+  "access": "self_serve",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "The page provides information on how to use the SendGrid API and mentions sending emails with sample code, indicating that developers can get started without needing to contact sales or go through a lengthy approval process."
+  },
+  "category": "Marketing, Ads, Email and Social",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "You must contact sales to get a production API key.",
+      "quote": "You must contact sales to get a production API key.",
+      "reason": "The claim that access is 'self_serve' is incorrect as it requires contacting sales for production API keys.",
+      "url": "https://sendgrid.com/docs"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "['api_key', 'oauth2']",
+      "quote": "const sgMail = require('@sendgrid/mail');sgMail.setApiKey(process.env.SENDGRID_API_KEY);",
+      "reason": "The claim that auth_methods is only ['api_key'] is incomplete as it does not mention 'oauth2'.",
+      "url": "https://sendgrid.com/docs"
+    },
+    {
+      "field": "mcp",
+      "new_value": "Model Context Protocol",
+      "quote": "Model Context Protocol",
+      "reason": "The claim that mcp is 'none' is incorrect as the Model Context Protocol is mentioned.",
+      "url": "https://sendgrid.com/docs"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Get started with the Twilio SendGrid Mail Send API and the open-source SDKs.",
+    "access_url": "https://sendgrid.com/docs",
+    "api_style_quote": "Twilio SendGrid Email API and SMTP service",
+    "api_style_url": "https://sendgrid.com/docs",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "const sgMail = require('@sendgrid/mail');sgMail.setApiKey(process.env.SENDGRID_API_KEY);",
+    "auth_methods_url": "https://sendgrid.com/docs",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "Twilio SendGrid offers tools that build your email communications program.",
+    "surface_breadth_url": "https://sendgrid.com/docs"
+  },
+  "gate": {
+    "access": {
+      "quote": "Get started with the Twilio SendGrid Mail Send API and the open-source SDKs.",
+      "reason": "",
+      "url": "https://sendgrid.com/docs",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "Twilio SendGrid Email API and SMTP service",
+      "reason": "4/5 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://sendgrid.com/docs",
+      "verdict": "PARTIAL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "const sgMail = require('@sendgrid/mail');sgMail.setApiKey(process.env.SENDGRID_API_KEY);",
+      "reason": "",
+      "url": "https://sendgrid.com/docs",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "Twilio SendGrid offers tools that build your email communications program.",
+      "reason": "",
+      "url": "https://sendgrid.com/docs",
+      "verdict": "PASS"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 0,
+    "PARTIAL": 1,
+    "PASS": 5
+  },
+  "mcp": "none",
+  "name": "SendGrid",
+  "needs_human": [
+    "api_style",
+    "access",
+    "auth_methods",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Twilio SendGrid provides transactional and marketing email solutions.",
+  "slug": "sendgrid",
+  "surface_breadth": "broad",
+  "verdict": "buildable"
+}

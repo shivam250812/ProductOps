@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://waterfall.io/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://waterfall.io/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://waterfall.io/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://waterfall.io/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://waterfall.io/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://waterfall.io/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://waterfall.io/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://waterfall.io/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://waterfall.io/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://waterfall.io"
+    }
+  ],
+  "name": "Waterfall.io",
+  "search_backend": "tavily",
+  "slug": "waterfall"
+}

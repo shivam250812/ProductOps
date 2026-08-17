@@ -1,0 +1,82 @@
+{
+  "_ndocs": 5,
+  "access": "self_serve",
+  "api_style": [
+    "rest",
+    "webhooks_only"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "oauth2"
+  ],
+  "blocker": "",
+  "category": "CRM and Sales",
+  "evidence": {
+    "access_quote": "Start today, no credit card required.",
+    "access_url": "https://attio.com/pricing",
+    "api_style_quote": "This allows developers to build apps that read and write information to and from Attio workspaces.",
+    "api_style_url": "https://attio.com/docs",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Authenticate and authorize access with OAuth 2.0.",
+    "auth_methods_url": "https://attio.com/developers",
+    "mcp_quote": "Manage Attio via AI.",
+    "mcp_url": "https://attio.com/docs",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "gate": {
+    "access": {
+      "quote": "Start today, no credit card required.",
+      "reason": "",
+      "url": "https://attio.com/pricing",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "This allows developers to build apps that read and write information to and from Attio workspaces.",
+      "reason": "",
+      "url": "https://attio.com/docs",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Authenticate and authorize access with OAuth 2.0.",
+      "reason": "",
+      "url": "https://attio.com/developers",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "Manage Attio via AI.",
+      "reason": "",
+      "url": "https://attio.com/docs",
+      "verdict": "PASS"
+    },
+    "surface_breadth": {
+      "quote": "",
+      "reason": "value asserted with no evidence",
+      "url": "",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 0,
+    "FAIL": 1,
+    "PARTIAL": 0,
+    "PASS": 5
+  },
+  "mcp": "official",
+  "name": "Attio",
+  "needs_human": [
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "Attio is a CRM platform that offers a REST API and App SDK for developers to build custom integrations and applications.",
+  "slug": "attio",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

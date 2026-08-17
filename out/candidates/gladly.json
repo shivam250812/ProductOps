@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://gladly.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://gladly.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://gladly.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://gladly.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://gladly.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://gladly.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://gladly.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://gladly.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://gladly.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://gladly.com"
+    }
+  ],
+  "name": "Gladly",
+  "search_backend": "tavily",
+  "slug": "gladly"
+}

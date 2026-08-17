@@ -1,0 +1,83 @@
+{
+  "_ndocs": 2,
+  "access": "unknown",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "bearer_token"
+  ],
+  "blocker": "",
+  "category": "Communications and Messaging",
+  "evidence": {
+    "access_quote": "\"Start building conversational experiences that delight your customers\"",
+    "access_url": "https://developers.facebook.com/docs/whatsapp",
+    "api_style_quote": "\"WhatsApp Business Platform—our enterprise-grade APIs for messaging and calling.\"",
+    "api_style_url": "https://developers.facebook.com/docs/whatsapp",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "\"Authorization\": \"Bearer <ACCESS_TOKEN>\"",
+    "auth_methods_url": "https://developers.facebook.com/docs/whatsapp",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "\"Drive revenue growth, boost efficiency, and deliver exceptional customer experiences with the WhatsApp Business Platform\"",
+    "surface_breadth_url": "https://developers.facebook.com/docs/whatsapp"
+  },
+  "gate": {
+    "access": {
+      "quote": "\"Start building conversational experiences that delight your customers\"",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://developers.facebook.com/docs/whatsapp",
+      "verdict": "FAIL"
+    },
+    "api_style": {
+      "quote": "\"WhatsApp Business Platform—our enterprise-grade APIs for messaging and calling.\"",
+      "reason": "6/7 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://developers.facebook.com/docs/whatsapp",
+      "verdict": "PARTIAL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "\"Authorization\": \"Bearer <ACCESS_TOKEN>\"",
+      "reason": "",
+      "url": "https://developers.facebook.com/docs/whatsapp",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "\"Drive revenue growth, boost efficiency, and deliver exceptional customer experiences with the WhatsApp Business Platform\"",
+      "reason": "11/13 content words present but not as a contiguous span — likely paraphrased or stitched from multiple places",
+      "url": "https://developers.facebook.com/docs/whatsapp",
+      "verdict": "PARTIAL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 1,
+    "PARTIAL": 2,
+    "PASS": 2
+  },
+  "mcp": "unknown",
+  "name": "WhatsApp Business",
+  "needs_human": [
+    "access",
+    "api_style",
+    "surface_breadth"
+  ],
+  "notes": "",
+  "one_liner": "WhatsApp Business Platform provides enterprise-grade APIs for messaging and calling.",
+  "slug": "whatsapp-business",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

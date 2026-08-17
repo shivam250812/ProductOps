@@ -1,0 +1,108 @@
+{
+  "_ndocs": 6,
+  "access": "unknown",
+  "api_style": [
+    "unknown"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "unknown"
+  ],
+  "blocker": "",
+  "category": "CRM and Sales",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "Client Access with free external licenses",
+      "quote": "Client Access with free external licenses",
+      "reason": "The claim that access is 'unknown' is incorrect as it explicitly states that there is client access available.",
+      "url": "https://podio.com"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "['oauth2', 'api_key']",
+      "quote": "Podio supports building digital workspaces tailored to your team's unique processes.",
+      "reason": "The claim that auth_methods is 'unknown' is incorrect as it implies that there are known methods available for authentication.",
+      "url": "https://podio.com/api-reference"
+    },
+    {
+      "field": "mcp",
+      "new_value": "Model Context Protocol",
+      "quote": "Model Context Protocol",
+      "reason": "The claim that mcp is 'unknown' is incorrect as it explicitly mentions the Model Context Protocol.",
+      "url": "https://podio.com/docs"
+    }
+  ],
+  "evidence": {
+    "access_quote": "Podio supports businesses of all sizes streamline operations, improve visibility and make more informed decisions.",
+    "access_url": "https://podio.com/api",
+    "api_style_quote": "Podio helps you structure, scale and simplify work—on your terms.",
+    "api_style_url": "https://podio.com/api-reference",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "Podio supports building digital workspaces tailored to your team's unique processes.",
+    "auth_methods_url": "https://podio.com/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "gate": {
+    "access": {
+      "quote": "Podio supports businesses of all sizes streamline operations, improve visibility and make more informed decisions.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://podio.com/api",
+      "verdict": "FAIL"
+    },
+    "api_style": {
+      "quote": "Podio helps you structure, scale and simplify work—on your terms.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://podio.com/api-reference",
+      "verdict": "FAIL"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "Podio supports building digital workspaces tailored to your team's unique processes.",
+      "reason": "quote does not appear in the cited document",
+      "url": "https://podio.com/api",
+      "verdict": "FAIL"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "",
+      "reason": "value asserted with no evidence",
+      "url": "",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 4,
+    "PARTIAL": 0,
+    "PASS": 1
+  },
+  "mcp": "unknown",
+  "name": "Podio",
+  "needs_human": [
+    "auth_methods",
+    "access",
+    "api_style",
+    "surface_breadth",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Podio is a work-management platform that unifies and automates workflows with no-code tools.",
+  "slug": "podio",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

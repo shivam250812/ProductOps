@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developers.google.com/google-ads/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developers.google.com/google-ads/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 44,
+      "url": "https://developers.google.com/google-ads/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.google.com/google-ads/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.google.com/google-ads/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.google.com/google-ads/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 38,
+      "url": "https://developers.google.com/google-ads/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developers.google.com/google-ads"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developers.google.com/google-ads/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://developers.google.com/google-ads/developer"
+    }
+  ],
+  "name": "Google Ads",
+  "search_backend": "tavily",
+  "slug": "google-ads"
+}

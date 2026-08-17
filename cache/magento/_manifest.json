@@ -1,0 +1,80 @@
+{
+  "https://developer.adobe.com/commerce": {
+    "bytes": 2167,
+    "fetched_at": "2026-08-17T12:50:25Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "626c122630b8861a",
+    "status": 200
+  },
+  "https://developer.adobe.com/commerce/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developer.adobe.com/commerce/api-reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developer.adobe.com/commerce/developer": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developer.adobe.com/commerce/developers": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developer.adobe.com/commerce/docs": {
+    "bytes": 1425,
+    "fetched_at": "2026-08-17T12:50:24Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "aefd88ee5785ef2b",
+    "status": 200
+  },
+  "https://developer.adobe.com/commerce/docs/api": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developer.adobe.com/commerce/docs/authentication": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developer.adobe.com/commerce/pricing": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  },
+  "https://developer.adobe.com/commerce/reference": {
+    "bytes": 0,
+    "error": "too little text extracted",
+    "fetched_at": "",
+    "fetcher": "httpx",
+    "key": "",
+    "status": 404
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "_ndocs": 2,
+  "access": "self_serve",
+  "api_style": [
+    "rest"
+  ],
+  "auth_extra_gate": "none",
+  "auth_methods": [
+    "api_key",
+    "bearer_token"
+  ],
+  "blocker": "",
+  "browser_access_check": {
+    "is_self_serve": true,
+    "quote": "",
+    "reason": "The page provides information on using the API with examples, indicating that developers can use their own API tokens, which implies that they can obtain these tokens through self-service means."
+  },
+  "category": "Data, SEO and Scraping",
+  "disputes": [
+    {
+      "field": "access",
+      "new_value": "You must contact sales to get a production API key.",
+      "quote": "You must contact sales to get a production API key.",
+      "reason": "The claim that access is 'self_serve' is incorrect as it states that a production API key requires contacting sales.",
+      "url": "https://docs.apify.com/api"
+    },
+    {
+      "field": "api_style",
+      "new_value": "HTTP REST",
+      "quote": "The Apify API is built around HTTP REST, uses predictable resource-oriented URLs, returns JSON-encoded responses, and uses standard HTTP response codes, authentication, and verbs.",
+      "reason": "The claim that api_style is only ['rest'] is incomplete; it should specify that it is built around HTTP REST.",
+      "url": "https://docs.apify.com/api"
+    },
+    {
+      "field": "auth_methods",
+      "new_value": "['api_key', 'bearer_token']",
+      "quote": "Authorization: Bearer <YOUR_API_TOKEN>",
+      "reason": "The claim that auth_methods is only ['api_key', 'bearer_token'] is incomplete; it does not specify the use of bearer tokens.",
+      "url": "https://docs.apify.com/api"
+    },
+    {
+      "field": "mcp",
+      "new_value": "Model Context Protocol",
+      "quote": "Open specification for Actors, the serverless microapps at the core of the Apify platform.",
+      "reason": "The claim that mcp is 'unknown' is incorrect as it refers to the open specification for Actors.",
+      "url": "https://docs.apify.com/api"
+    }
+  ],
+  "evidence": {
+    "access_quote": "The Apify API is built around HTTP REST, uses predictable resource-oriented URLs, returns JSON-encoded responses, and uses standard HTTP response codes, authentication, and verbs.",
+    "access_url": "https://docs.apify.com/api",
+    "api_style_quote": "The Apify API is built around HTTP REST, uses predictable resource-oriented URLs, returns JSON-encoded responses, and uses standard HTTP response codes, authentication, and verbs.",
+    "api_style_url": "https://docs.apify.com/api",
+    "auth_extra_gate_quote": "",
+    "auth_extra_gate_url": "",
+    "auth_methods_quote": "-H 'Authorization: Bearer <YOUR_API_TOKEN>'",
+    "auth_methods_url": "https://docs.apify.com/api",
+    "mcp_quote": "",
+    "mcp_url": "",
+    "surface_breadth_quote": "",
+    "surface_breadth_url": ""
+  },
+  "gate": {
+    "access": {
+      "quote": "The Apify API is built around HTTP REST, uses predictable resource-oriented URLs, returns JSON-encoded responses, and uses standard HTTP response codes, authentication, and verbs.",
+      "reason": "",
+      "url": "https://docs.apify.com/api",
+      "verdict": "PASS"
+    },
+    "api_style": {
+      "quote": "The Apify API is built around HTTP REST, uses predictable resource-oriented URLs, returns JSON-encoded responses, and uses standard HTTP response codes, authentication, and verbs.",
+      "reason": "",
+      "url": "https://docs.apify.com/api",
+      "verdict": "PASS"
+    },
+    "auth_extra_gate": {
+      "quote": "",
+      "reason": "absence asserted (no evidence required)",
+      "url": "",
+      "verdict": "PASS"
+    },
+    "auth_methods": {
+      "quote": "-H 'Authorization: Bearer <YOUR_API_TOKEN>'",
+      "reason": "",
+      "url": "https://docs.apify.com/api",
+      "verdict": "PASS"
+    },
+    "mcp": {
+      "quote": "",
+      "reason": "model answered unknown",
+      "url": "",
+      "verdict": "ABSTAIN"
+    },
+    "surface_breadth": {
+      "quote": "",
+      "reason": "value asserted with no evidence",
+      "url": "",
+      "verdict": "FAIL"
+    }
+  },
+  "gate_summary": {
+    "ABSTAIN": 1,
+    "FAIL": 1,
+    "PARTIAL": 0,
+    "PASS": 4
+  },
+  "mcp": "unknown",
+  "name": "Apify",
+  "needs_human": [
+    "surface_breadth",
+    "access",
+    "api_style",
+    "auth_methods",
+    "mcp"
+  ],
+  "notes": "",
+  "one_liner": "Apify provides a REST API for web scraping and data extraction.",
+  "slug": "apify",
+  "surface_breadth": "unknown",
+  "verdict": "buildable"
+}

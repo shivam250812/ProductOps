@@ -1,0 +1,72 @@
+{
+  "https://developer.monday.com": {
+    "bytes": 3871,
+    "fetched_at": "2026-08-17T12:51:08Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "a490bdacbc8800d2",
+    "status": 200
+  },
+  "https://developer.monday.com/api": {
+    "bytes": 3871,
+    "fetched_at": "2026-08-17T12:51:07Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "c9e1f75e0e1e2e23",
+    "status": 200
+  },
+  "https://developer.monday.com/api-reference": {
+    "bytes": 1503,
+    "fetched_at": "2026-08-17T12:51:06Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "23c4c3c2f1e68d6e",
+    "status": 200
+  },
+  "https://developer.monday.com/developer": {
+    "bytes": 3871,
+    "fetched_at": "2026-08-17T12:51:08Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "17ffa7c42fa3f3b8",
+    "status": 200
+  },
+  "https://developer.monday.com/developers": {
+    "bytes": 3871,
+    "fetched_at": "2026-08-17T12:51:08Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "5e619da7c6a689a8",
+    "status": 200
+  },
+  "https://developer.monday.com/docs": {
+    "bytes": 3871,
+    "fetched_at": "2026-08-17T12:51:07Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "9884edb1fa9d32e0",
+    "status": 200
+  },
+  "https://developer.monday.com/docs/api": {
+    "bytes": 3871,
+    "fetched_at": "2026-08-17T12:51:07Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "112ef6718a0aa5db",
+    "status": 200
+  },
+  "https://developer.monday.com/docs/authentication": {
+    "bytes": 3871,
+    "fetched_at": "2026-08-17T12:51:07Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "24f83a0395f45684",
+    "status": 200
+  },
+  "https://developer.monday.com/pricing": {
+    "bytes": 3871,
+    "fetched_at": "2026-08-17T12:51:08Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "50882cc72fe43f9a",
+    "status": 200
+  },
+  "https://developer.monday.com/reference": {
+    "bytes": 3871,
+    "fetched_at": "2026-08-17T12:51:08Z",
+    "fetcher": "httpx+trafilatura",
+    "key": "7df948093afda81f",
+    "status": 200
+  }
+}

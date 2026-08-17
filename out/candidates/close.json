@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://close.com/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://close.com/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://close.com/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://close.com/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://close.com/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://close.com/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://close.com/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://close.com/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://close.com/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://close.com"
+    }
+  ],
+  "name": "Close",
+  "search_backend": "tavily",
+  "slug": "close"
+}

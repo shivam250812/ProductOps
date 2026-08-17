@@ -1,0 +1,57 @@
+{
+  "candidates": [
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://zoho.com/crm/docs/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://zoho.com/crm/developers"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://zoho.com/crm/api-reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 32,
+      "url": "https://zoho.com/crm/docs/authentication"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://zoho.com/crm/docs"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://zoho.com/crm/api"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://zoho.com/crm/developer"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://zoho.com/crm/reference"
+    },
+    {
+      "found_by": "guess",
+      "score": 26,
+      "url": "https://zoho.com/crm/pricing"
+    },
+    {
+      "found_by": "guess",
+      "score": 20,
+      "url": "https://zoho.com/crm"
+    }
+  ],
+  "name": "Zoho CRM",
+  "search_backend": "tavily",
+  "slug": "zoho-crm"
+}
