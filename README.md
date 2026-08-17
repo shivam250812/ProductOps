@@ -110,3 +110,4 @@ only on failure, which keeps the 500-credit free tier alive across many passes.
 - Five apps in `apps.json` are near-unsearchable or ambiguous (`fanbasis`,
   `ipayx`, `paygent-connect`, `twenty`, `clay`). They carry `disambiguation`
   notes, and mis-identification is expected to need a human.
+ 
